@@ -71,14 +71,14 @@ Reading order: 3, 19, 31, 5, 7, 32, 1, 25, 39, 26, 24, 2, 27, 36, 22, 10, 28, 8,
 **Memo after 5 cases (19 Dec 2026).** Two strands keep appearing. (1) Outside supports: family, a trusted professional, a medication that suits the person (Cases 3, 19). (2) The person taking charge of their own recovery: choosing it, setting its pace, finding their own tools (Cases 31, 5, 7; also Case 19 choosing activities and refusing medication). A third strand, rebuilding a valued role or purpose (study, work, writing, advocacy), appears in Cases 3, 19 and 31. No theme is fixed yet; the next batch tests whether agency, support or purpose carries across cases, and how they relate.
 
 ## 2. Open coding
-Per case read: key passages copied with the relevant words in **bold**, an annotation, and a code. Reference = Name (or Case), case number, page, paragraph on that page, first line of the quote within the paragraph. Paragraph and line numbers come from `output/tools/case_lines.py` (layout-based); check each against the PDF before it is quoted in the report.
+Per case read: key passages copied with the relevant words in **bold**, an annotation, and a code. Reference = Name (or Case), case number, page, paragraph on that page, first line of the quote within the paragraph. Paragraph and line numbers come from `output/tools/case_lines.py` (layout-based); check each against the PDF before it is quoted in the report. Batch 1 references were re-checked line by line on 19 Dec 2026 (three corrected).
 
 ### Read 1: Case 3 (pages 7-8)
 | Passage | Annotation | Code |
 |---|---|---|
 | "Finally my parents came and **"rescued" me**" (Case 3, 3, 7, 1, 18) | Family stepped in when he could no longer cope alone | Family support |
 | "Within 45 minutes of taking the stuff **my thoughts cleared up as if by magic**" (Case 3, 3, 7, 3, 3) | A medication that suited him changed his thinking quickly; earlier ones did not | Finding the right medication |
-| "Not wanting to be schizophrenic **I quit the medication**" (Case 3, 3, 7, 2, 5) | Diagnosis felt like an identity threat ("axe murderer type guy"), so he rejected treatment at first | Rejecting the label |
+| "Not wanting to be schizophrenic **I quit the medication**" (Case 3, 3, 7, 2, 4) | Diagnosis felt like an identity threat ("axe murderer type guy"), so he rejected treatment at first | Rejecting the label |
 | "I attended Okanagan College and **earned my grade 12 over again**" (Case 3, 3, 8, 2, 1) | Rebuilt education, then career and marriage | Rebuilding roles |
 | "**without the support of my loving wife, psychiatrist and medication** I would not be where I am today" (Case 3, 3, 8, 3, 1) | He credits recovery to people and treatment outside himself | Support network |
 
@@ -95,7 +95,7 @@ Per case read: key passages copied with the relevant words in **bold**, an annot
 |---|---|---|
 | "**I was told I was hopeless**... This I have proven to be false" (Tracey May, 31, 74, 3, 1) | Others predicted no recovery; she rejected the prediction | Resisting imposed hopelessness |
 | "**I chose recovery.** Throughout my illness I believed in hope" (Tracey May, 31, 74, 3, 4) | Recovery framed as her own decision, sustained by hope | Choosing recovery; hope |
-| "**a part of me could not be touched** by Schizophrenia" (Tracey May, 31, 76, 3, 15) | A preserved core self carried her through | Preserved self |
+| "**a part of me could not be touched** by Schizophrenia" (Tracey May, 31, 76, 3, 16) | A preserved core self carried her through | Preserved self |
 | "you have to be willing to enter a Schizophrenics world and **participate in a relationship**" (Tracey May, 31, 73, 2, 1) | Treatment helps only through a genuine relationship | Relational care |
 | "This part of me gives my life **purpose**" (Tracey May, 31, 77, 1, 7) | Advocacy gives purpose | Purpose through helping others |
 
@@ -111,7 +111,7 @@ Per case read: key passages copied with the relevant words in **bold**, an annot
 | Passage | Annotation | Code |
 |---|---|---|
 | "I'm glad now that **I never brought a therapeutic presence into it**" (Tess, 7, 14, 3, 2) | Chose to heal without therapy or medication | Self-directed recovery |
-| "**I allowed myself to feel** the depth of that grief and fear" (Tess, 7, 14, 3, 5) | Facing emotions rather than numbing them | Emotional processing |
+| "I felt it was necessary that **I allow myself to feel** the depth of that grief and fear" (Tess, 7, 14, 3, 5) | Facing emotions rather than numbing them | Emotional processing |
 | "**it takes as long as it takes**" (Tess, 7, 14, 4, 3) | She set her own pace | Own pace / time |
 
 ## 3. Axial coding
