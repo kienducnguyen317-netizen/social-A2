@@ -43,7 +43,7 @@ Boundaries to note: Cases 14 and 15 and Cases 22 and 23 may share an author (sim
 | 28 | 61-67 | Unnamed (Taipei) |
 | 29 | 68-69 | Unnamed (onset at 13, faith) |
 | 30 | 70-72 | Tammy Lambert |
-| 31 | 73-77 | Unnamed (article, Jack Rosberg) |
+| 31 | 73-77 | Tracey May (named by the introducer, p73 P1 L5; her own account starts at p73 P1 L7) |
 | 32 | 78-79 | Unnamed (peer support counsellor, ACT) |
 | 33 | 80 | Richard |
 | 34 | 81-82 | Unnamed ("Icarus", steps) |
@@ -62,9 +62,57 @@ Reading order: 3, 19, 31, 5, 7, 32, 1, 25, 39, 26, 24, 2, 27, 36, 22, 10, 28, 8,
 ### 1.3 Reading log
 | Read # | Case | New codes added? | Notes |
 |---|---|---|---|
+| 1 | 3 | Yes (first case) | Recovery credited to outside supports: family, a medication that worked, correct diagnosis; then rebuilt study and work |
+| 2 | 19 | Yes | New: purposeful activity (exercise, violin, research) as what made him stable; professionals dismissed his account |
+| 3 | 31 (Tracey May) | Yes | New: choosing recovery and holding hope against others' verdict of hopelessness; a core self "untouched" by illness; purpose through advocacy |
+| 4 | 5 | Yes | New: personal growth, spirituality, self-responsibility; episodes reframed as learning |
+| 5 | 7 (Tess) | Yes | Self-directed healing without therapy or medication, by choice; healing takes time; letting herself feel grief and fear |
+
+**Memo after 5 cases (19 Dec 2026).** Two strands keep appearing. (1) Outside supports: family, a trusted professional, a medication that suits the person (Cases 3, 19). (2) The person taking charge of their own recovery: choosing it, setting its pace, finding their own tools (Cases 31, 5, 7; also Case 19 choosing activities and refusing medication). A third strand, rebuilding a valued role or purpose (study, work, writing, advocacy), appears in Cases 3, 19 and 31. No theme is fixed yet; the next batch tests whether agency, support or purpose carries across cases, and how they relate.
 
 ## 2. Open coding
-(Per case read: two or three key passages copied, relevant words highlighted in **bold**, annotation, code. Reference: Name or Case, case number, page, paragraph on page, first line in paragraph.)
+Per case read: key passages copied with the relevant words in **bold**, an annotation, and a code. Reference = Name (or Case), case number, page, paragraph on that page, first line of the quote within the paragraph. Paragraph and line numbers come from `output/tools/case_lines.py` (layout-based); check each against the PDF before it is quoted in the report.
+
+### Read 1: Case 3 (pages 7-8)
+| Passage | Annotation | Code |
+|---|---|---|
+| "Finally my parents came and **"rescued" me**" (Case 3, 3, 7, 1, 18) | Family stepped in when he could no longer cope alone | Family support |
+| "Within 45 minutes of taking the stuff **my thoughts cleared up as if by magic**" (Case 3, 3, 7, 3, 3) | A medication that suited him changed his thinking quickly; earlier ones did not | Finding the right medication |
+| "Not wanting to be schizophrenic **I quit the medication**" (Case 3, 3, 7, 2, 5) | Diagnosis felt like an identity threat ("axe murderer type guy"), so he rejected treatment at first | Rejecting the label |
+| "I attended Okanagan College and **earned my grade 12 over again**" (Case 3, 3, 8, 2, 1) | Rebuilt education, then career and marriage | Rebuilding roles |
+| "**without the support of my loving wife, psychiatrist and medication** I would not be where I am today" (Case 3, 3, 8, 3, 1) | He credits recovery to people and treatment outside himself | Support network |
+
+### Read 2: Case 19 (pages 40-41)
+| Passage | Annotation | Code |
+|---|---|---|
+| "That hospitalization, and Dr. Soffer, **saved my life**" (Case 19, 19, 40, 3, 19) | A relative persuaded him to accept care | Family support |
+| "I began **regular physical exercise**... I also began **practicing my violin regularly**" (Case 19, 19, 40, 5, 1) | He chose activities that structured his days | Purposeful activity |
+| "**These three activities helped me become stable**" (Case 19, 19, 41, 1, 5) | He names the activities, not the hospital's treatment, as what worked | Purposeful activity; self-directed recovery |
+| "**he dismissed them all as paranoid**" (Case 19, 19, 41, 5, 6) | Professionals did not take his account seriously | Not being heard |
+
+### Read 3: Case 31, Tracey May (pages 73-77)
+| Passage | Annotation | Code |
+|---|---|---|
+| "**I was told I was hopeless**... This I have proven to be false" (Tracey May, 31, 74, 3, 1) | Others predicted no recovery; she rejected the prediction | Resisting imposed hopelessness |
+| "**I chose recovery.** Throughout my illness I believed in hope" (Tracey May, 31, 74, 3, 4) | Recovery framed as her own decision, sustained by hope | Choosing recovery; hope |
+| "**a part of me could not be touched** by Schizophrenia" (Tracey May, 31, 76, 3, 15) | A preserved core self carried her through | Preserved self |
+| "you have to be willing to enter a Schizophrenics world and **participate in a relationship**" (Tracey May, 31, 73, 2, 1) | Treatment helps only through a genuine relationship | Relational care |
+| "This part of me gives my life **purpose**" (Tracey May, 31, 77, 1, 7) | Advocacy gives purpose | Purpose through helping others |
+
+### Read 4: Case 5 (page 12)
+| Passage | Annotation | Code |
+|---|---|---|
+| "**personal development** plays an important part in healing" (Case 5, 5, 12, 1, 5) | Recovery as growth, not only symptom loss | Growth |
+| "I have developed **a rich spiritual life** that carries me through my day" (Case 5, 5, 12, 2, 3) | Spiritual practice as a daily resource | Spirituality |
+| "I **embrace my episodes as learning times**" (Case 5, 5, 12, 2, 5) | Illness given meaning | Meaning-making |
+| "brought me back to **self-responsibility**" (Case 5, 5, 12, 2, 9) | Recovery as taking responsibility for oneself | Taking charge |
+
+### Read 5: Case 7, Tess (page 14)
+| Passage | Annotation | Code |
+|---|---|---|
+| "I'm glad now that **I never brought a therapeutic presence into it**" (Tess, 7, 14, 3, 2) | Chose to heal without therapy or medication | Self-directed recovery |
+| "**I allowed myself to feel** the depth of that grief and fear" (Tess, 7, 14, 3, 5) | Facing emotions rather than numbing them | Emotional processing |
+| "**it takes as long as it takes**" (Tess, 7, 14, 4, 3) | She set her own pace | Own pace / time |
 
 ## 3. Axial coding
 (Open codes grouped into categories, with how they connect.)
