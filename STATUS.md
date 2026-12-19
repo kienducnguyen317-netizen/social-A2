@@ -11,11 +11,12 @@ As at 19 December 2026. Due [TO FILL: due date and time as posted on Canvas].
 | Plan | v1 done 19 Dec (`docs/A2_report_plan.md`, `docs/A2_research_map.md`); theme-dependent answers pending Stage 3 |
 | Coding (author) | Not started (`evidence-folder/`) |
 | Theme | Not locked |
-| Research | Not started (Intro/Method only until the theme is locked) |
+| Research | Intro/Method filed 19 Dec (`docs/A2_research_return.md`, status extract); 5 items on `docs/fetch_list.md`; Discussion research waits for theme lock |
 | Draft | None yet |
 | Word file | Not built |
 
 ## Author to do now
+0. Retrieve the 5 fetch-list items from RMIT Library and upload PDFs to `sources/`.
 1. Due date and submission attempts (Canvas); case-file Canvas URL (to be confirmed later; placeholder in plan).
 3. Ask the tutor: two-file or five-file evidence folder; that no participation code is needed.
 
