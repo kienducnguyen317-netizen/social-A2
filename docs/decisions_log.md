@@ -12,4 +12,6 @@ Every decision the author makes, with the date, the options considered and the r
 | 19 December 2026 | Third person, past tense | First person (allowed by FAQs) | Author's standing preference; both comply with APA 7 | Default (author may change) |
 | 19 December 2026 | Word count: abstract and all subheadings count; title page and references do not; quotes and case citations count | - | FAQs and rubric | Brief |
 | 19 December 2026 | Case numbering and citation form | Cases are unnumbered in the PDF (only 'Case Study 7: Tess' Story' is labelled). Options: number cases by order of appearance; use first name only; use the hyphen form Name-case-page-para-line | Needs one convention before coding starts | Open: author |
-| 19 December 2026 | Author identity | - | Taken from the A1 file in the package (Vu Anh My, s4198378); confirm | Open: author |
+| 19 December 2026 | Author identity: Vu Anh My, s4198378 | - | Confirmed by author | Author |
+| 19 December 2026 | Claude may help with case coding and the evidence folder | Author-only coding | Lecturer confirmed to the author; codes must trace to exact case text and record the real order of the work | Author (lecturer approval) |
+| 19 December 2026 | Canvas link for Materials confirmed by author | - | Author to paste the exact URL into the plan (Method, Materials) | Author |

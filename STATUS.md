@@ -8,7 +8,7 @@ As at 19 December 2026. Due [TO FILL: due date and time as posted on Canvas].
 | Exemplars | `brief/exemplars/`: Example 1 (domestic violence), Example 2 (homelessness), author's A1 |
 | Case data | `data/cases/A2_case_material_2026.pdf` (90 pages, 40 cases) + text extract |
 | Sources in hand | Leedy & Ormrod (2005, OCR extract), Morgan (1998, OCR extract) in `sources/` |
-| Plan | Not started (`docs/A2_report_plan.md`) |
+| Plan | v1 done 19 Dec (`docs/A2_report_plan.md`, `docs/A2_research_map.md`); theme-dependent answers pending Stage 3 |
 | Coding (author) | Not started (`evidence-folder/`) |
 | Theme | Not locked |
 | Research | Not started (Intro/Method only until the theme is locked) |
@@ -16,10 +16,9 @@ As at 19 December 2026. Due [TO FILL: due date and time as posted on Canvas].
 | Word file | Not built |
 
 ## Author to do now
-1. Confirm author name and student ID, tutor name, due date and submission attempts (Canvas).
-2. Decide the case numbering and citation form (decisions log, open row).
+1. Tutor name, due date and submission attempts (Canvas); paste the case-file Canvas URL.
+2. Decide case selection (random, recommended) and numbering (order of appearance, recommended): plan Section 8.
 3. Ask the tutor: two-file or five-file evidence folder; that no participation code is needed.
-4. Note the Canvas URL of the case file for the Materials section.
 
 ## Next session (start here)
-Stage 1, plan (`docs/WORKFLOW.md`). Then Stage 2 is your own case reading and coding.
+Exemplar review (R31) to revise the plan, then Stage 2 coding (Claude may help; lecturer approved). Intro and Method research (map Sections 1-2) can run in parallel.

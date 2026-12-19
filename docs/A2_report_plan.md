@@ -1,36 +1,147 @@
 # A2 report plan
 
-Status: draft. Lock each answer once the author agrees; change a locked answer only on new evidence, and record why.
+Status: v1, 19 December 2026 (report-planner). Lock each answer once the author agrees; change a locked answer only on new evidence, and record why. Answers that depend on the theme are deliberately pending until Stage 3 (theme lock): the rubric deducts marks for analysis guided by prior ideas, so the plan does not pre-set a theme.
+
+**Authority.** FAQs 2026 > rubric 2025 > evidence-folder brief > report-instructions skill > exemplars. The plan serves the brief; where they differ, the brief wins.
+
+**Layers run.** EMULATE (Example 1, domestic violence; Example 2, homelessness: past BESC1186 qualitative lab reports, grades unknown, FAQs say "varying quality"). SELF-REVIEW (author's A1, BESC1541 annotated bibliography, no marker feedback returned: every weakness below is `[inferred]`). Benchmark strength: moderate. Structure is well evidenced (two same-course exemplars match the rubric), but no verdict is confirmed by a grade or marker comment.
 
 ## 1. Requirement checklist
-| # | Brief requirement (verb, count, type, constraint) | Section | Met? |
+
+| # | Requirement (source) | Section | Met? |
 |---|---|---|---|
+| 1 | Topic: process of recovery from the perspective of people experiencing mental illness (FAQs) | All | |
+| 2 | Grounded Theory, inductive reasoning, open, axial and selective coding (FAQs; evidence brief) | Method, Results, folder | |
+| 3 | 2000 words maximum; abstract and all subheadings count; quotes and case citations count; title page and references do not (FAQs) | All | |
+| 4 | APA 7: bold title on title page, no running head, no "Introduction" heading, subheadings for every other section, References on new page with bold heading (FAQs) | Build | |
+| 5 | Australian spelling, clear expression (rubric) | All | |
+| 6 | Past tense; future tense only for future research (FAQs). Third person (author's preference; first person allowed) | All | |
+| 7 | Prose only, no Q&A format (FAQs) | All | |
+| 8 | Introduction: no literature review of causes of recovery; one or two references for definitions; statistics allowed (ABS fine; overseas acceptable) (rubric, FAQs) | Introduction | |
+| 9 | Aim broad, no specific disorder named (FAQs) | Introduction | |
+| 10 | Method: selection strategy (read in order, random, or inclusion/exclusion) and number of cases analysed (not read); class-set URL; inductive reasoning; use of quotes; coding; Grounded Theory explained with references; data saturation defined with a reference (rubric, FAQs) | Method | |
+| 11 | No standardised set of questions guiding the coding (rubric) | Method | |
+| 12 | Results: one major theme (two at most); one sentence on case selection; inductive path shown; quotes or paraphrases with Name, case, page, paragraph, line; explicit link of each quote to the theme; what led to stopping (saturation); brief paragraph placing the theme among other recovery factors seen (rubric, FAQs) | Results | |
+| 13 | Results: no discussion, theory, literature or statistics/percentages (rubric, FAQs) | Results | |
+| 14 | Every case cited has at least one quote; never exclude a case for not fitting; broaden the theme instead (FAQs) | Results | |
+| 15 | Discussion: summary of theme; comparison with published research (concurrent validity); implications for understanding and supporting recovery; limitations of qualitative research, never sample size; future mixed-methods study (Morgan, 1998) with rationale (triangulation + reference) and a validated quantitative tool and how it tests the theme (rubric, FAQs) | Discussion | |
+| 16 | No quotes in Discussion (FAQs) | Discussion | |
+| 17 | Case quotes not in reference list (rubric) | References | |
+| 18 | No participation code (FAQs override rubric row) | Title page | |
+| 19 | Evidence folder: grounded theory analysis file and lab report plan file (5% each); FAQ extras if tutor confirms | evidence-folder/ | |
 
 ## 2. Rubric
-| Criterion | Weight | What separates HD from CR |
+
+| Criterion | Marks | What separates Exemplary (80-100%) from Proficient |
 |---|---|---|
+| Abstract | 5 | Every element present in about one sentence each, all accurate to the report |
+| Introduction | 5 | All five elements, clearly explained; statistics that build a rationale; qual vs quant shown as a rationale, not a list; no literature on causes |
+| Method | 5 | Grounded Theory and saturation explained with references; procedure shows how codes became a theme |
+| Results | 10 | Inductive path visible case by case; every quote referenced and explicitly linked; saturation decision explained; zero discussion |
+| Discussion | 10 | Theme compared with evaluated research (support and contrast); concrete implications; relevant qualitative limitations; specific mixed-methods design with a named validated scale |
+| References and expression | 5 | APA 7 correct both ways; Australian spelling; clear prose |
+| Evidence folder | 10 | Open, axial and selective coding visibly linked; plan with four bullets per paragraph |
+
+Heaviest criteria for depth: Results and Discussion (20 of 40 report marks).
 
 ## 3. Basic-question answer sheet (Credit lock)
+
 | BQ | Question (brief's wording) | Direct answer | Where it sits |
 |---|---|---|---|
+| 1 | Abstract: broad statement of the problem | Mental illness affects a large share of the population, and how people themselves experience recovery is central to supporting it. | Abstract, sentence 1 |
+| 2 | Abstract: aim | The study aimed to understand the experiences of recovery from mental illness from the perspective of people who have lived through it. | Abstract, sentence 2 |
+| 3 | Abstract: participants, sample, procedure | [N] first-person case studies of people experiencing psychosis or schizophrenia were analysed with Grounded Theory and inductive reasoning until data saturation. | Abstract, sentence 3 |
+| 4 | Abstract: results | [ANSWER PENDING: theme, Stage 3] | Abstract, sentence 4 |
+| 5 | Abstract: discussion, previous research | [ANSWER PENDING: whether research supports the theme, Stage 5] | Abstract, sentence 5 |
+| 6 | Abstract: implications, limitations, future research | [ANSWER PENDING: Stage 5]; future research: a mixed-methods follow-up using a validated scale. | Abstract, sentences 6-7 |
+| 7 | Intro: background of the problem with statistics and why it is important | [EVIDENCE NEEDED: Australian prevalence statistic, most recent national survey]; recovery matters because it shapes treatment and support. | Introduction, paragraph 1 |
+| 8 | Intro: definitions of the topic (one or two references) | Mental illness defined (one source); recovery defined as a personal process, not only symptom remission (one source). | Introduction, paragraph 1 |
+| 9 | Intro: qualitative research compared with quantitative (references) | Qualitative research examines how people interpret their own experience in words; quantitative research tests predefined variables numerically across groups. | Introduction, paragraph 2 |
+| 10 | Intro: importance of qualitative methodology (references) | Participants define recovery in their own terms, unanticipated factors can surface, and lived experience is treated as expertise. | Introduction, paragraph 2 |
+| 11 | Intro: aim | "The aim of the current study was to understand the experiences of recovery from mental illness." | Introduction, last sentence |
+| 12 | Method, Participants: selection strategy and number of cases analysed | Cases were selected at random from the class set [default; author to confirm, decisions log]; no inclusion or exclusion criteria were applied; [N] cases were analysed. | Participants |
+| 13 | Method, Materials: case material and URL | Case material came from a class set of written recovery narratives: [Canvas URL, author to paste]. | Materials |
+| 14 | Method, Procedure: inductive reasoning, coding, quotes, Grounded Theory (references) | Grounded Theory (Leedy & Ormrod, 2005) was used: open coding of each case, axial coding into categories, selective coding into a core theme; no prior theory or question set guided coding; quotes were recorded with name, case, page, paragraph and line. | Procedure |
+| 15 | Method, Procedure: data saturation defined and how determined (reference) | Saturation is the point at which further cases add no new codes; reading stopped when [k] consecutive cases only confirmed existing codes. [EVIDENCE NEEDED: saturation reference, read in full] | Procedure, last sentences |
+| 16 | Results: one sentence on case selection | As stated in BQ12, in one sentence. | Results, sentence 1 |
+| 17 | Results: inductive path from first case to general theme | [ANSWER PENDING: which case first suggested the pattern, when it solidified, from the coding record] | Results, paragraph 1 |
+| 18 | Results: quotes or paraphrases with full case references | [ANSWER PENDING: coding]; at least one per case cited. | Results, paragraphs 2-4 |
+| 19 | Results: explain how each quote supports the theme | One linking sentence after each quote or pair of quotes. | Results, paragraphs 2-4 |
+| 20 | Results: how saturation was achieved | [ANSWER PENDING: saturation point from coding record] | Results, last paragraph |
+| 21 | Discussion: summarise theme | [ANSWER PENDING: Stage 3] | Discussion, paragraph 1 |
+| 22 | Discussion: compare with published research (concurrent validity) | [ANSWER PENDING: Stage 5 research] | Discussion, paragraph 2 |
+| 23 | Discussion: implications (rubric says "reducing discrimination": 2025 wording; read as understanding and supporting recovery, decisions log) | [ANSWER PENDING: Stage 5] | Discussion, paragraph 3 |
+| 24 | Discussion: limitations of qualitative research (not sample size) | Candidate limitations, chosen after coding: narratives were written and published by people who chose to share a recovery story (self-selection, no follow-up questions possible); a single analyst coded the data (researcher subjectivity); some texts were translated or edited. Each with its consequence for the theme. | Discussion, paragraph 4 |
+| 25 | Discussion: future mixed-methods research with rationale, validated tool and how it tests the theme | A quantitative follow-up (Morgan, 1998) would triangulate the theme [reference]; [ANSWER PENDING: validated scale measuring the theme, chosen at Stage 5]; administered to people in recovery to test the relationship the theme proposes. | Discussion, paragraph 5 |
+| 26 | References: APA 7 in text and list; Australian spelling | All in-text citations in the list and vice versa; case quotes excluded from the list. | References |
 
-## 4. Thesis and decision-maker
-- Question(s):
-- Thesis:
-- Decision-maker: the marker (academic lab report; no client)
+## 4. Aim, theme and reader
 
-## 5. Section plan and word budget (2000 (maximum; no minimum) words, ceiling 2000)
-| Section | Question it answers | Words | Tables / figures |
+- Question: How do people experiencing mental illness experience and explain their recovery?
+- Aim (locked wording, BQ11): "The aim of the current study was to understand the experiences of recovery from mental illness."
+- Theme (thesis equivalent): [ANSWER PENDING: Stage 3]. FAQs: focus on what contributed to recovery, one major theme, narrow and well described, with a short paragraph placing it among the other recovery factors seen.
+- Reader: the marker. The report reports a study already conducted ("the current study").
+
+## 5. Section plan and word budget (2000 maximum; target 1960-1990)
+
+Counts include headings. Title page excluded; References excluded.
+
+| Section | Question it answers | Words | Notes |
 |---|---|---|---|
+| Abstract | All BQ1-6 | 150 | Own page. Seven sentences, one per rubric point; written last |
+| Title restated + Introduction | BQ7-11 | 250 | P1 (~110): statistics, definitions of mental illness and recovery, why recovery is worth studying. P2 (~120): qualitative vs quantitative as a rationale, with references. Aim sentence (~20) |
+| Method (heading + Participants, Materials, Procedure) | BQ12-15 | 200 | Participants ~35, Materials ~30, Procedure ~130 |
+| Results | BQ16-20 | 650 | P1 (~110): selection sentence, inductive path (first case that suggested the pattern, codes that recurred, when the theme solidified). P2 (~60): theme defined. P3-P5 (~400 total): one paragraph per sub-dimension or stage of the theme, quote then link, two to four cases each. P6 (~80): other recovery factors seen and how they relate to the theme; saturation point and why reading stopped |
+| Discussion | BQ21-25 | 740 | P1 summary (~90); P2 concurrent validity, supporting and contrasting studies, each evaluated (~230); P3 implications for recovery support and services (~140); P4 limitations, two, each with its consequence (~120); P5 mixed-methods follow-up with named scale, its subscales and response format, sample and predicted relationship (~160) |
+| **Total** | | **1990** | 10-word buffer |
+| References | BQ26 | not counted | New page |
+
+### Section guidance (EMULATE verdicts and SELF-REVIEW guards)
+
+**Abstract.** Emulate: Example 1 gives one sentence per rubric element and states the theme plainly. Avoid: Example 2 uses "extremely" and "devastating"; keep it factual. Guard `[inferred]`: A1's numbers did not match across sections (title says ages 6-12, introduction says 5-12); the abstract's case count, theme name and saturation point must match Method and Results exactly (consistency pass).
+
+**Introduction.** Emulate: Example 1 opens with a statistic and its source, defines the concept in two sentences, then makes qual vs quant a rationale. Improve: both exemplars cite a single statistic; use one current Australian figure and say why recovery, not only illness, is the focus. Avoid: Example 2's "it is important to note" filler and dated statistics; any sentence naming causes of recovery ("research reports that recovery depends on...") loses marks (FAQs). Guard `[inferred]`: A1 used em-dashes heavily for definitions; use commas or separate sentences.
+
+**Method.** Emulate: Example 1's three subheadings and a procedure that names Grounded Theory with its reference and the stopping rule. Improve: both exemplars name Grounded Theory but do not say what the three coding steps did; add one sentence each on open, axial and selective coding, and state that no question set guided coding. Avoid: Example 2 cites Leedy as "Omrod" (spelling error); check every author name.
+
+**Results.** Emulate: Example 1 cites every quote and closes with an explicit saturation sentence with references. Improve: both exemplars show the theme but not the path to it; open with which case first suggested the pattern and when it held across further cases (FAQ example: "Once Sandy's transcript was read, the theme of x appeared"). Avoid: Example 2's quantitative wording ("significantly increased"), interpretive asides ("Evidently, she had no one"), an unfinished placeholder ("__"), quotes missing a case reference, and quotes cited with three numbers only; Example 1's "evidently seen in all the cases" (a count). Link each quote to the theme in one sentence, without theory.
+
+**Discussion.** Emulate: Example 1's order (summary, supporting research, implications, limitations, mixed-methods study with a named scale, its subscales and Likert format). Improve: both exemplars list studies that agree; evaluate each study briefly (design, sample, setting, how far it transfers to people with psychosis) and include at least one study that contrasts with or narrows the theme (report-instructions R32). Example 2's limitation "lack of support may not be the only factor" is weak; tie each limitation to a consequence for this theme. Guard `[inferred]`: A1 critiques "small samples"; that critique is banned here (FAQs). A1's strength, evaluating each study's design and generalisability, is the model for paragraph 2.
+
+**References.** Guard: APA 7 (not RMIT Harvard); Example 2 mixes title case in article titles and leaves URLs with trailing full stops; use sentence case for article titles and no full stop after DOIs.
 
 ## 6. Evidence and source plan
-| Claim | Evidence needed | Source (rank) | Course concept it connects to | Evaluation points |
+
+| Claim | Evidence needed | Source rank and recency | Course concept | Evaluation points |
 |---|---|---|---|---|
+| Prevalence of mental illness | Australian national survey statistic | Official, latest release | Rationale for the problem | Year, population, definition used |
+| Definition of mental illness | One authoritative definition | Official or peer-reviewed | Topic definition | None beyond fit (definition only) |
+| Definition of recovery (personal process) | One definition only, no factors listed | Peer-reviewed or official | Topic definition | Must not list causes of recovery |
+| Qual vs quant; value of qualitative method | Methods sources | Peer-reviewed, within 10 years; course reading | Qualitative paradigm | Brief: cite, do not evaluate at length |
+| Grounded Theory, coding steps | Leedy & Ormrod (2005), in sources/ | Course reading, base-knowledge age exception | Grounded Theory | OCR extract: verify page numbers against PDF |
+| Data saturation | Methods source on saturation | Peer-reviewed; base-knowledge exception if foundational | Saturation | Read in full before citing |
+| Concurrent validity of theme | Two to four empirical studies on the theme | Peer-reviewed, within 5 years preferred | Triangulation with literature | Design, sample, setting, transfer to psychosis; support or contrast |
+| Implications | Intervention or service evidence related to the theme | Peer-reviewed or official | Applied social psychology | Applicability to recovery services |
+| Limitations | Methods source on limitations of qualitative research | Peer-reviewed | Qualitative rigour | Must not be sample size |
+| Mixed methods and triangulation | Morgan (1998), in sources/; one triangulation source | Course reading, age exception | Mixed methods | OCR extract: verify |
+| Validated scale for the theme | Validation paper for the scale | Peer-reviewed | Measurement, triangulation | Reliability, validity, items, response format |
+
+Literature on the theme is searched only after Stage 3 (CLAUDE.md, inductive integrity). Leedy & Ormrod (2005) and Morgan (1998) are course-prescribed and recorded as age exceptions.
 
 ## 7. Format rules
-- Referencing: APA 7th edition (rubric and FAQs override the default Harvard); Australian spelling. Case material is cited in text as Name, case number, page, paragraph, first line (e.g. Julie-12-2-9-5) and is NOT added to the reference list
-- Page size: A4
 
-## 8. Genre model (exemplar review)
-- Exemplars used:
-- Changes to the plan and why:
+- Referencing: APA 7th edition (overrides RMIT Harvard in report-instructions); Australian spelling. Case quotes cited as (Name, case, page, paragraph, line); hyphen form allowed; one form throughout; not in the reference list.
+- Page size A4; Times New Roman 12; double spacing (APA student paper); no table of contents, no heading numbers, no tables in the body.
+- Title page: bold title, name, student number, school, BESC1186 Social Psychology, tutor, date, word count. No running head, no participation code.
+
+### Overrides of report-instructions (brief wins)
+RMIT Harvard → APA 7; US Letter and numbered coloured headings → A4 APA headings; R37 metrics tables and R40 recommendation tables → not used (prose lab report, FAQs); R02 thesis and decision-maker → aim and theme; R14 numeric interpretation → not applicable in Results (no statistics allowed).
+
+## 8. Open decisions before drafting
+1. Case selection strategy: random selection with a number generator (recommended: the case file asks students not to read cases in order) or reading from the start of the file.
+2. Case numbering: cases are unnumbered except "Case Study 7"; recommend numbering by order of appearance in the file and recording the case-to-page index in evidence-folder/.
+3. Canvas URL for Materials.
+4. Tutor name for the title page.
+
+## 9. Genre model (exemplar review, R31)
+- To run next (pipeline step 2), using Examples 1 and 2 plus published qualitative psychology articles on lived experience, then revise this plan.

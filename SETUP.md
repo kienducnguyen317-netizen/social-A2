@@ -13,7 +13,8 @@
 
 | Host | Status | Used for |
 |---|---|---|
-| www.abs.gov.au | to test | Australian mental health statistics (Introduction) |
+| (19 Dec 2026 test) | Shell access to every host below was refused by this session's network settings (HTTP 403 from the proxy). Research runs through Claude's web search and fetch tools instead; to fetch from the shell, allow the hosts under claude.ai Settings > Capabilities. | |
+| www.abs.gov.au | shell blocked; use web fetch | Australian mental health statistics (Introduction) |
 | www.aihw.gov.au | to test | Australian mental health statistics |
 | www.who.int | to test | definitions, global prevalence |
 | pubmed.ncbi.nlm.nih.gov, www.ncbi.nlm.nih.gov (PMC) | to test | open-access recovery research (Discussion) |
