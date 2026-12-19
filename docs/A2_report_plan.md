@@ -28,7 +28,7 @@ Status: v1, 19 December 2026 (report-planner). Lock each answer once the author 
 | 16 | No quotes in Discussion (FAQs) | Discussion | |
 | 17 | Case quotes not in reference list (rubric) | References | |
 | 18 | No participation code (FAQs override rubric row) | Title page | |
-| 19 | Evidence folder: grounded theory analysis file and lab report plan file (5% each); FAQ extras if tutor confirms | evidence-folder/ | |
+| 19 | Evidence folder: two files (5% each, requirement doc) that also contain the five FAQ items as headed sections. File 1 Grounded Theory Analysis: case reading record, open coding, axial coding, outline/mind map, selective coding. File 2 Lab Report Plan: paragraph plan (four bullets), research log, dated rough draft. Each file opens with a contents list using the FAQ wording | evidence-folder/ | |
 
 ## 2. Rubric
 
