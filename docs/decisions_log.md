@@ -12,6 +12,7 @@ Every decision the author makes, with the date, the options considered and the r
 | 19 December 2026 | Third person, past tense | First person (allowed by FAQs) | Author's standing preference; both comply with APA 7 | Default (author may change) |
 | 19 December 2026 | Word count: abstract and all subheadings count; title page and references do not; quotes and case citations count | - | FAQs and rubric | Brief |
 | 19 December 2026 | Case numbering: by order of appearance in the file; index in File 1 | Name and page only | Gives every case, including unnamed narrators, a stable number for (Name, case, page, paragraph, line) | Author |
+| 19 December 2026 | Case index fixed (40 cases; Tess = 7 matches file label) and reading order drawn with seed 20261219 (evidence-folder File 1, section 1) | - | Done before any case was read for coding | Claude, author to review |
 | 19 December 2026 | Case selection: random, by number generator | Read in order from the start | Case file asks students not to read in order; Method states it in one sentence | Author |
 | 19 December 2026 | Tutor: Dr Rahul Sambaraju | - | Confirmed by author | Author |
 | 19 December 2026 | Author identity: Vu Anh My, s4198378 | - | Confirmed by author | Author |
