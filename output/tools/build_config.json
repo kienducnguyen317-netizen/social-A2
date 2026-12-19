@@ -1,0 +1,16 @@
+{
+  "page_size": "A4",
+  "font": "Times New Roman",
+  "heading_colour": "000000",
+  "author": "Vu Anh My",
+  "title": "Qualitative Lab Report: Processes of Recovery from the Perspective of People Experiencing Mental Illness",
+  "cover_image": null,
+  "cover_sheet_marker": false,
+  "blank_toc_page": false,
+  "new_page_headings": [
+    "Abstract",
+    "References"
+  ],
+  "new_page_prefix": "Appendix",
+  "landscape_from_heading": null
+}

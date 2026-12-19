@@ -1,0 +1,305 @@
+BESC1186 2026
+Qualitative Lab Overview and sFAQs
+
+
+Overview of Assignment 2.2: Qualitative Lab Report
+During the second half of semester you are required to complete a qualitative laboratory report revolving around the topic the process of recovery from the perspective of people experiencing mental illness.
+The research you will be reporting this time is qualitative, rather than quantitative, so please ensure you attend lectorials to understand how to write a qualitative lab report.
+This document is designed to provide a basic overview of the report, and pre-emptively answering some questions you might find yourself asking about the report at various points along the way.
+Any questions you still have after reading through it thoroughly should be directed to your tutor, discussion board (please use @freya) or to course coordinator Merv Jackson (merv.jackson@rmit.edu.au). We will then add and update this document.
+
+Aim of the Qualitative Lab Report
+Essentially, the main aim of this exercise is to provide you with experience associated with analysing and reporting qualitative research. As a rule, qualitative research differs from the quantitative research which is more common in psychology with respect to its exploratory nature. To date, all lab reports in undergraduate psychology have been quantitative. We want to provide you with experience in conducting and reporting qualitative research. We are aiming to simulate the “authentic” experience of undertaking exploratory qualitative research.
+
+Differences of Qualitative and Quantitative Research
+While quantitative research frequently aims to test a specific hypothesis or hypotheses relating to an area of study about which much is already known, qualitative research is more often used in previously unexplored realms or perspectives, to provide a grounding [or theoretical perspective] on which future research (be it qualitative or quantitative) can build upon.
+
+Why Qualitative Research for this Topic?
+The topic of this lab report, the process of recovery from the perspective of people experiencing mental illness. This topic is one where a substantial body of literature exists. Why, then, are we using qualitative methods for this research?
+
+Qualitative methods look at how people themselves understand and make sense of an experience, rather than measuring it against categories the researcher has chosen in advance.
+Participants define the phenomenon in their own terms
+Unanticipated ideas can arise given that standardised measures only capture the existing items.
+Lived experience is treated as a legitimate form of expertise, quantitative research often uses group data, which can minimise the experiences of individuals.
+Findings can generate hypotheses and improve the content of future measures, which benefits the quantitative literature as well.
+
+For this reason, we ask that you refrain from reviewing the related literature on the topic itself until the latter stages of the assignment, that is, until after you have finished coding and analyzing your data [hence the limited word count for the Introductory section of this report].
+
+Assessment Details
+This assessment is worth 50% of your grade in this course (40% Lab Report; 10% Process/evidence folder).
+Students will analyse existing case studies regarding the experience of recovery from mental illness. You can access the case study files on Canvas under assignment 2.2.
+Students will analyse the existing case files via grounded theory; a qualitative research method involving open coding, theme development, and theoretical integration.
+You will read and code the narratives, identify key themes, and then write a qualitative lab report (2000 words).
+Due date for this assignment is posted on Canvas.
+
+Answers to Frequently Asked Questions
+
+Theme Development and Data Saturation
+How specific or broad themes are and how many
+Q: Should my theme focus on recovery itself or on the broader impacts of mental illness? A: Focus primarily on factors that contributed to recovery rather than the broader impacts of illness alone.
+
+Q: How broad should my theme be?
+A: Themes can be broadened when needed, but the overall focus should remain on recovery and participants' experiences of recovery.
+
+Q: Should my theme focus on recovery from mental illness or on the impacts of schizophrenia/mental illness more generally?
+A: Focus primarily on what contributed to recovery
+
+Q: I'm just worried that my theme is too broad. Is it better to choose one that applies to every case but is quite broad or is it better to narrow it down a bit and only focus on the cases that apply?
+A: It is unrealistic to read/use all case studies, there are too many unique causes. It is expected students would continue analysing and reading cases until they reach 'data saturation': the confirmation of subsequent codes and themes and no new information will add to the theory. A narrow theme [well-articulated/described] is what is expected - but with an appreciation/brief paragraph contextualising this theme with the other causes you have read in the other cases you have read.
+
+Q: How many themes should I have?
+A: One major theme is recommended. Two is acceptable. More than two becomes difficult within the word limit
+
+Q: My theme started as medication side effects, but some participants do not discuss medication. Is it acceptable to broaden the theme?
+A: Yes. Broadening the theme is appropriate if additional data suggest a wider pattern. However, the focus should ideally remain related to recovery processes.
+Excluding cases for theme 
+
+Q: If I identify a theme but then find a case that does not fit it, can I exclude that case? A: No. Do not exclude cases simply because they do not fit your original theme. Instead, broaden or refine the theme so it accounts for the new information. Where possible, keep the focus on recovery.
+
+Process Folder
+Not required to be formal or digital
+Q: Can it be photos of hand written or drawn things or does it have to be digital? A: No, it can be any format you like, any files and whatever shows your process.
+
+Q: What do I need and how formal does it need to be?
+-File 1: Outline/Mind Map
+-File 2: Grounded Theory Analysis
+-File 3: Research Log
+-File 4: Lab Report Plan
+-File 5: Rough draft
+A: It’s all just showing your working so all of this is totally fine. No formal structure and no dates (except for your rough draft). Dot points are fine, tables, drawings, whatever.
+Not required to be APA
+Q: Does the folder have to be APA formatted?
+A: No
+
+Q: do we need to include dates for all evidence components? A: No
+How much detail is needed for each folder/file
+
+Q: How detailed do my files need to be?
+A: Just needs to show your working. Doesn’t have to be neat or super in-depth, bullet points fine. The idea is that you will already be doing this work to get to your theme anyway; we just want you to show how you got there and the steps along the way.
+Outline/Mind Map
+Q: Can it be photos of hand written or drawn things or does it have to be digital? Can I use software to make the mindmap
+A: No, it can be any format you like, any files and whatever shows your process and how your ideas link together.
+Grounded Theory Analysis Coding
+Q: It’s a lot of work to make tables and show each step of the coding eg. open, axial, selective, etc. Can I just make tables like in the slides?
+
+A: Yes. Just needs to show your working. The idea is that you will already be doing this work to get to your theme anyway; we just want you to show how you got there and the steps along the way
+Research Log
+Q: Do I have to include a PDF of every single thing I looked at? How do I document the relevance?
+A: Just needs to show your working. No need to be extensive and annotate. Can literally just be folders/search terms and then what references ended up in final report and what didn’t. Bullet points, folder is so okay.
+Lab Report Plan
+Q: Do I have to include a full plan and tracked changes of paragraphs?
+A: No, just dot point out what you’d include in each section as per the rubric/components required + what you’re going to put in there. Should be same process as making a plan initially, not extra work. No need to explain.
+Final Rough Draft
+Q: How detailed does my plan or rough draft need to be?
+A: Just needs to show your working. Doesn’t have to be neat or super in-depth, bullet points fine. The idea is that you will already be doing this work to get to your theme anyway; we just want you to show how you got there and the steps along the way. This is the only file that I’d include the date of.
+
+Introduction
+Defining mental health, literature reviews and specific disorders
+
+Q: Should I complete an extensive literature review in the introduction about schizophrenia + mental illness and recovery rates?
+A: You should not read widely in the area nor try to develop pre-conceived notions of what are the causes of mental ill health or recovery. The idea of this lab exercise is to build on this concept with exposure to the thoughts of people who have experienced recovery from mental illness. When you have a clear conception of the topic and causes (through your theme), for your discussion THEN you can begin to research into the research of others in the area of the topic [eg., academics/ professionals]. This is another form of triangulation.
+
+Q: Can I briefly explain what "mental illness" is, or should I get straight to the topic? A: The topic itself is about mental illness and understanding how individuals experience recovery from it, so you should briefly indicate what mental illness can encompass and statistics (eg. build rationale for why should look at this problem). However, we strongly
+advise against an in-depth literature review on mental illness, specific mental illnesses, or
+rates of recovery. Statistics from for example the ABS are fine.
+
+Q: When mentioning statistics of mental health. Does it have to be from Australia ? A: While that would be ideal to have Australian data, if you can only find statistics from overseas, then it is fine to use that.
+
+
+Q: In the rubric under introduction, it is mentioned that "marks will be deducted if there is evidence of an extensive literature review of the topic" what is meant by this?
+A: If you present past research and past themes in your Introduction, then this material will form part of your analysis: and this is deductive reasoning [basing research on previous knowledge] and not inductive reasoning [creating your own theme without being influenced by previous research]. This report is evaluating your ability to use inductive reasoning to create your own theme
+
+Q: Would I lose marks for my introduction If I include a sentence like "research reports that reasons for recovery include: x, x? Does this mean I am summarising findings from literature?
+A: Yes. This sentence indicates that you have read wider than definitions and that you have introduced causes which is going to change your perspective and you will begin to look for case material that reflects these causes, hence deductive reasoning rather than qualitative/inductive reasoning
+
+Qualitative and quantitative, rationale for qualitative study
+
+Q: When introducing qualitative research, would this involve just describing what it is or do we need to phrase it to something like, "qualitative research was used in this report"? A: Both: Just a simple definition/explanation and yes, then indicate that this laboratory report used qualitative research methodology. Specifically ensure you include information in the method about Grounded Theory and references.
+
+Q: Do I just list what the differences between qual and quant are?
+A: No, you’re showing the differences and how qual research (build a rationale) can help look at this topic more in depth. Use references.
+
+Specific or broad aim?
+
+Q: Should the aim be broad or highly specific?
+A: Keep the aim relatively broad. For example, "To understand the experiences of recovery from mental illness." Do NOT include specific disorders. In qualitative research, you would not have read cases yet when writing the introduction, so you would not know what types of mental disorders the individuals have.
+
+Q: For the content of my Introduction, should I follow the order listed in the rubric or should I stick to what the rubric says?
+A: The rubric is a checklist of what is to be covered, there is no set order. Write your introduction in the order that flows best for you, the marker will look at content and logical flow, irrespective of order.
+
+Case Study Selection and Data Saturation
+Inclusion and Exclusion Criteria Clarification
+Q: Do I need inclusion and exclusion criteria when selecting case studies?
+A: No. You do not need formal inclusion or exclusion criteria. You can simply state that you read the case studies in order.
+Q: Im confused. A sentence explaining the strategy you employed to select the case studies you used in this research report. One of the following three strategies should be named - with relevant details included:
+Random – all case studies were available and equally likely to be chosen
+Inclusion criteria – eg, only included case studies that were written by one gender Exclusion criteria – eg, all cases except those specifically mentioning x
+A: No need to use inclusion or exclusion criteria.
+IC may be that you only wanted to read from cases from a specific gender or age group, and excluded those who did not meet that gender criteria.
+If you read the cases randomly, this would mean that you just picked random cases to read from the file and kept going.
+If you used nothing to select cases, you can simply state you read them chronologically from the start of the case file.
+Q: Can I exclude cases that don't fit my theme?
+A: No. Adapt or broaden your theme rather than excluding cases simply because they don't fit your initial idea. Focus on recovery where appropriate.
+
+Q: I chose cases at random with a number generator is people experiencing psychosis/schizophrenia technically an inclusion criteria?
+A: No. The idea is you would have applied IC/EC before analysing the cases, and you’d only find out this commonality after reading. You can however narrow to the specific disorder in the discussion if it’s appropriate.
+How many cases
+Q: How many case studies should I analyse?
+A: There is no set number of cases that you 'should' include. The idea is to reach data saturation and that number is really determined by you and what point you begin to notice the theme recurring consistently in the subsequent cases you read. Once that theme is consistently confirmed, you determine that you've reached saturation. Doesn't matter how many cases it is.
+
+Data saturation
+
+Q: How do I explain how data saturation was achieved.
+A. For data saturation, explain how many cases you needed to read until you didn't need to read anymore because it just kept confirming the same pattern. Indicate how many and also provide a reference for data saturation.
+Q: Is it necessary to explain data saturation in both the procedure and the results (it is
+
+listed in both sections of the rubric)?
+A: In the procedure, data saturation should be defined and explained. In the results section, the student should just indicate what led to the decision to stop reading more case material.
+Explaining inductive reasoning and grounded theory Q: Not sure how to demonstrate inductive reasoning
+A: You need to show the process eg. the initial patterns and then the theme eg. what were the things that were standing out to you that linked the cases, and when did it start to solidify. eg. 'Once Sandy's transcript was read, the theme of x appeared'. You can refer to your evidence folder too with coding etc.
+
+Q: In the method section, should we be explaining that we are using grounded theory analysis/describing what grounded theory is? Or is it implied that we are using grounded theory as we have used inductive reasoning to determine a theme and reached theoretical saturation?
+A: No, you must explain that you are using Grounded theory. You need to understand the following logic. All qualitative approaches use inductive reasoning and data saturation but Grounded theory is only one approach to qualitative research/analysis. For instance, feminist theory is another approach to qualitative research – and it too uses inductive reasoning.
+
+Q: I was wondering when describing grounded theory and data saturation are we to use references?
+A: Yes. Any/all information you use for this lab [that is not general knowledge], should be referenced and certainly you can use references in the Method section
+Link for case studies
+Q: Which URL are we supposed to use to link to the case studies
+A: Just copy the link that opened the file to the case studies – it will be a Canvas website
+Q: Where is the link to the actual/individual case studies so I can cite these in the Method section under participants
+A: To simplify referencing, please just use the Canvas link that you used to access the class list
+
+Results
+How many cases and quotes
+
+Q: Approximately how many cases should I analyse?
+A: There is no clear answer to this question. Qualitative researchers recommend data collection/analysis until you reach data saturation – that is, you are not learning anything new about your theme by continuing to read more cases. Given you are required to develop a theme, then you should continue to read and analyse until you have a complete
+
+understanding of that theme
+
+Q: Should I include quotes from every single case? How long should quotes be.
+A: Quotes from every case you analysed yes, up to you. You shouldn’t use super lengthy quotes and if you need to reduce the quote material you can also start with one line + use part of the ending of it elsewhere with ‘…’. eg “I was happy…so that’s why I thought it was good for me (Brenda, 3,4,6).
+
+Q: How many case studies do you recommend using for the assignment?
+A: There is no set number – You just need to read enough relevant cases to get enough information to answer the topic – what is the cause [theme] and what information can I quote to explain the theme. You also need to have a comprehensive answer, so you need to read enough cases to be convinced you have enough information [data saturation]. Finally, be realistic, [and remember you should take at least one quote from all cases you cite]
+
+Q: Do I need to transcribe the case material?
+A: As these cases are already in written form, there is no need to transcribe cases. You are required to take note as you collect material that supports your theme – this involves either paraphrasing or providing direct quotes from case material. Note: you need to cite case, page, paragraph and starting line for each paraphrase/quote
+
+Referencing case material
+
+Q: When writing up our reports, how do we reference case material? … and does this material form part of the word count?
+A: Yes, you need to reference your case material; note, to reference this material you will need to provide the person’s name or case number, the page number, the paragraph number and the beginning line number. This can be abbreviated as “Julie, 2, 9, 5” or “Case 51, 2, 7, 1”. All material [paraphrasing or quotes] are part of the word count, hence you need to be selective in your quotes to ensure that they contribute to and clarify your theme. Of course, you should explain how each quote helps illustrate/contribute to your theme
+
+Q: The assignment indicates that case citations can be abbreviated as but that's still four words. Can we do our citation instead as dots in-between or dashes so that the reference itself is one word? Eg. Julie-2-9-5.
+A: Yes, all three versions of this citation are acceptable
+
+Q: If I use a case study quotation once and I reference it (e.g. Freya stated "I love Social Psychology" (Freya,5,6,7), do I need to do the reference (Freya,5,6,7) for the same quotation in a later paragraph if I want to use it twice or more? Or can I just write it once? A: You can just write it once, but i'd suggest not repeating the same quote, you can just use linking language eg. additionally another person said x. or similar to Freya, Merv indicated "
+
+Q: When referencing line number do we reference the number of the paragraph or the
+
+line number of the overall case study?
+A: The convention to follow is Case study number and pseudonym/name, page number , paragraph number of that page, line number within that paragraph
+Inductive Reasoning
+
+Q: How are we supposed to use inductive reasoning in our data analysis?
+A: Inductive reasoning involves the process of building ideas about things that are generally true from whatever knowledge is available to you (by contrast to deductive reasoning, where general principles are used to derive certain conclusions). In the context of the case material for this exercise, this could be something as simple as trying to make inferences by comparing different people’s perspectives on similar issues, or seeing what factors are particularly important to one or another person and theorizing about why this might be the case. However, exactly how you use inductive reasoning is up to you.
+
+Q: How does one write a results section using qualitative data? Is it structured the same way as the results section of a quantitative lab report?
+A: Qualitative data can be presented in several ways. Further information about exactly what to include in your results section should be available in the marking rubric which relates to that portion of the assignment, and this will also be discussed during tutorials in subsequent weeks. You may also wish to compare the rubrics for the results and discussion sections; this should help you work out exactly what belongs where. The key is that the results section is your attempt of creating a theme that and using case material and quotes to support your theme. The generality [and implications] of your findings is covered in the discussion and is supported by looking at previous research.
+How many themes
+
+Q: How many themes are we allowed to for results section ?
+A: The design of the laboratory was for students to focus on just one main theme – mainly because of the limited word count [no more than 2000 words]. However, some students will choose more than one theme and this is acceptable – the challenge will be the word count - more than one theme means more quotes to support your theme and more literature to cite in your discussion to illustrate whether your theme is unique or has been previously identified
+
+Q: How many themes are we expected to use in our report, is there one overarching theme we need to use throughout or are we meant to have multiple e.g., three
+A: You should try to replicate Assignment 2.1 methodology - you are only required to identify and analyse one major theme – but certainly no more than two
+
+Do not use literature defining your theme in the results
+
+Q: In the document it says "marks will be deducted if there is any discussion added to the results section" however, are we still expected to explain the quote we have used and
+
+then link it to them?
+A: Under results you are required to link the quotes as they related to your nominated theme - but you should not discuss how this material is related to a particular theory or previous published research [this is discussion]
+
+Q: Is it OK if I use stats in the Results section?
+A: It is not acceptable to use descriptive or inferential statistics in this qualitative exercise – for instance, you will be marked down if you report that 87% of participants in these 40 cases found their partner…. ”
+
+Discussion
+Using quotes and themes in discussion
+
+Q: In the discussion section, are we meant to refer back to specific quotes from the result section in order to link them to literature found?
+A: Actual quotes are restricted to the Results section, there should not be actual quotes in the discussion. In the discussion, there should be a short summary the theme[s] that you have identified and then link this theme to previous relevant literature/research
+
+Q: When suggesting quantitative study does it has to involve all themes?
+A: Most students will restrict their explanation to one theme – and the proposed quantitative study should focus on evaluating that theme. If a student has more than one theme, the quantitative study does not have to focus on both themes – evaluating one theme is enough.
+Using literature in the discussion to support theme Q: What if literature doesn’t support my theme?
+A: That’s great! You have a novel finding, generated from qual analysis. You can use peer reviewed research to show the general area it might contribute to + show the absence of your theme.
+
+Q: If we find literature that indicates a causal relationship for our theme, do we can use this?
+A: You can use all published literature that you have found – whether it supports your choice of theme or whether it indicates causality – try to ensure most references are from high quality academic research sources – rather than opinions from web sites
+
+Q: Are we allowed to use quantitative designs in our discussion section when comparing against previously published research, or should it only be qualitative?
+A: You can use all types of designs and research in the discussion
+Follow up quantitative study
+
+Q: Do we have to state why a follow-up quantitative study is necessary or what it will help
+
+with? Or can we just state in future a quantitative study should be undertaken and then go into the null hypothesis etc?
+A: Students include one or two sentences providing a rationale for suggesting a follow up quantitative study (eg. triangulation + reference), it could be a mention of mixed methods and the notion of validating your theme, but similar to your assignment 2.1, try to come up with a quantitative validated tool that could evaluate your theme + explain how it could do that.
+Limitations
+Q: I am in the process of writing up my discussion and having difficulty coming up with limitations of the study.
+A: All research [whether it is qualitative or quantitative research] has limitations. I suggest that you look up “limitations of qualitative research” in the research literature, you will find many, but just need to choose a couple that you feel are relevant to this particular lab.
+Make sure you do not say sample size.
+
+References
+Q: What is the expected number of references for this laboratory report?
+A: There is never a set number [or even a range]. What you should ensure is that every major point that you make that has come from the literature should be referenced - for instance and definitions re the social but also once you have generated your theme, then in the discussion you need to determine if this theme has been identified and researched in the literature - and if so, then that material needs to be referenced. As a guide – there should be references in the Introduction, in Method [eg explaining concepts such as saturation] and references in the Discussion to cover previous research re your theme and a couple to cover mixed method and your proposed next quantitative study
+
+There Is No Participation Code
+There is no participation code for this assignment. Please only use the information provided in lectorial weeks 7 and 8 and the assignment page only.
+
+General FAQs
+Abstract is part of word count
+
+Q: Is abstract part of word count?
+A: Yes.
+Tense
+Q: Can I write in the first person?
+A: While most lab reports are written in the third person past tense, it is acceptable to write this report in the first person [and complies with APA7].
+
+Q: What tense should I use in this report?
+A: This laboratory report is to provide the reader with a past account of a piece of research. Therefore, while it may feel uncomfortable and artificial, the report should be written in the past tense. The only part of the report that can be written in the future tense is at the end of the discussion where there are suggestions for future research.
+
+What format
+
+Q: Do I need to use academic references as in other assignments?
+A: All written assignments [including this one] should follow APA 7th Edition guidelines in terms of headings and referencing. You will need to provide limited references in the Introduction [statistics] and extensive reference material in the Discussion when you are linking your original findings with what is known in the [past] literature
+
+Q: For this assignment, can I use a Q&A format?
+A: No, this assignment is a lab report. You are expected to use an essay/prose style of writing.
+
+Q: What format should I use for this lab report, for example, should The title be bolded on the title page
+There be a subheading “Introduction” or just begin the actual lab report with text. is the “References” title bolded
+A: All psychology assignments should adhere to APA7 style guidelines. There are many good summaries of this formatting style including the RMIT library – link: https://www.lib.rmit.edu.au/easy-cite/?styleguide=styleguide-3
+Specific answers to the question are:
+There is no running head
+The title is bolded on the title page.
+There is no introduction subheading, but you need subheadings for every other section and all of these are included in the word count.
+Reference section begins on a new page and the Reference title is bolded.
+Other general questions
+
+Q: I am completely lost with this assignment. Can we be provided with examples of how this assignment should be formatted and written up? I've been reading the case studies and have no idea where to start.
+A: To help as an overall guide, there are two examples of previous student qualitative lab reports under Assignments, note, they are on different topics, are of varying quality, but will provide an overview of how to complete the research and write up this report
+
+Q: Just confirming that the maximum word count for the qualitative lab report is 2000?
+A: Yes, the maximum word count is 2000 words and there is no minimum word count
+Suggested word count | Marks
+1.  Abstract (150 words) | 5
+2.  Introduction (~250 words) | 5
+3.  Method (~200 words) | 5
+4.  Results (~650 words) | 10
+5.  Discussion (~750 words) | 10
+6.  References (no word count) | 5
+7.  Process/Evidence folder (no word count) | 10
+Total: 2000 words | 50

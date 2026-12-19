@@ -1,0 +1,122 @@
+Rubric: Qualitative lab 2025
+
+Topic: Understanding experiences of discrimination
+
+Due date: See Canvas
+
+
+Rubric: Next page
+
+Please consult this rubric to ensure you can included everything required in this qualitative lab report. 
+
+
+
+
+
+
+
+
+
+
+
+
+
+Rubric
+
+
+
+
+Results
+
+
+
+Discussion/References/Inclusion of Code
+
+
+Suggested word count  | Marks
+Abstract (150 words) | 5
+Introduction (~250 words)  | 5
+Method (~200 words) | 5
+Results (~650 words) | 10
+Discussion (~750 words) | 10
+References (no word count) | 5
+Inclusion of code from participation (no words) | 10
+Total:   2000 words | 50
+CATEGORY | Exemplary  | Proficient  | Incomplete | Not competent 
+Knowledge of key aspects of task [for each section]
+ |       80 – 100%  |       70 – 79%  |       50 – 69% |       < 50% 
+Knowledge of key aspects of task [for each section]
+ | Identified and clearly explained all significant aspects of requirements | Identified the majority of significant aspects and were generally clear | Identified some significant aspects and were unclear on explanations | Could not identify nor clearly explain any significant aspects 
+CATEGORY | Description
+Knowledge of key aspects of task 
+ | Sections
+Knowledge of key aspects of task 
+ | Abstract [typically only one sentence each point] - 5 marks
+
+Broad statement of the problem
+Aim of the laboratory report
+Participants, sample, procedure
+Results
+Discussion
+Implications
+Relate to previous research
+Implications for intervention/prevention, limitations, future research
+
+Introduction - 5 marks
+
+Background of the problem – including statistics regarding the problem and why it is important to study this problem
+Expanded definitions/explanations of the topic (use one or two references only)
+Introduction to qualitative research 
+Compared to quantitative research) (use references)
+The importance of using qualitative methodology (use references)
+Clearly state the aim of the laboratory report
+
+Note, marks will be deducted if there is evidence of an extensive literature review of the topic – that is, what do published academics and professionals think about this issue
+Method - 5 marks
+Participants
+List inclusion and exclusion criteria for participant selection [who did you analyse] – plus information on number of case studies used [not read] 
+Materials
+Just indicate that you analysed case material [direct reader to the URL you used to access the data set – note, just indicate it is a class set of case studies]
+Procedure
+Describe how you used inductive reasoning to create your theme and how you intend to use quotes etc to support your analysis
+Include coding
+Discuss data saturation and how you determined this
+Note, it is expected students will use the Grounded theory approach, 
+
+Note, marks will be deducted if there is evidence of a standardised set of questions that guided your data collection/analysis/ formulation of your theme[s]
+CATEGORY | Description
+Knowledge of key aspects of task 
+ | 
+Knowledge of key aspects of task 
+ | Results - 10 marks
+
+One sentence on inclusion or exclusion criteria – that is, any active selection of cases 
+Need to clearly demonstrate the use of inductive reasoning to achieve your themes (that is, how did you move from individual observations of the first case study you read to a general universal theme)
+Need to provide paraphrased material or use direct quotes to support the theme [note: quotes need participant name, page number, paragraph number, beginning line number]
+Need to explain how this evidence supports your theme [that is, what is the theme, what is the quote, a specific statement by you on the link between theme and quote]
+Need to explain how data saturation was achieved
+
+Note, 
+marks will be deducted if there is any discussion added to the results section
+
+APA style applies, all quotes are included in word count
+
+Quotes are referenced in the text, but do not need to be added to the final [academic] reference list at the end of the lab report
+Knowledge of key aspects of task | Description
+Knowledge of key aspects of task | Discussion - 10 marks
+Summarise your theme
+Compare and comment on your themes with previous published research [concurrent validity]
+Discuss the implications of your findings in terms of understanding and reducing/eliminating discrimination in society
+Discuss the limitations of this (qualitative) research 
+Suggest future research – (including a mixed method study [adding a quantitative aspect that would complement your research (see Morgan (1998) from lecture 3) and to possibly validate your findings through triangulation])
+
+Note, Marks will be deducted if there is a limitation/criticism re the number of participants
+
+Reference list [and overall expression/spelling] - 5 marks
+Correct in-text citations (see APA 7th Ed. style)
+Ensure complete reference list (using APA 7th Ed. Style)
+Correct spelling [Australian]
+Clear expression
+
+Inclusion of code from Qualtrics 10 marks
+Students have copied and pasted the randomly generated code from Qualtrics into your Lab Report on the Title Page to obtain the 10% participation marks

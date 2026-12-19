@@ -1,0 +1,2176 @@
+=== p-01.pgm
+ul D. Leedy
+
+Late of American University
+
+Jeanne Ellis Ormrod
+University of Northern Colorado (Emerita)
+
+University of New Hampshire
+
+(0) L005
+
+PEARSON
+
+Merrili
+Prentice Hall
+
+Upper Saddle River, New Jersey
+Columbus, Ohio
+
+=== p-02.pgm
+Qualitative Research
+
+To answer some research questions, we cannot skim across the
+surface. We must dig deep to get a complete understanding of
+the phenomenon we are studying. In qualitative research, we do
+indeed dig deep: We collect numerous forms of data and examine
+them from various angles to construct a rich and meaningful
+picture of a complex, multifaceted situation.
+
+The term qualitative research encompasses several approaches to research that are, in some te-
+spects, quite different from one another. Yet all qualitative approaches have two things in common.
+First, they focus on phenomena that occur in natural settings—that is, in the “real world.” And sec-
+ond, they involve studying those phenomena in all their complexity. Qualitative cesearchers rarely
+try to simplify what they observe. Instead, they recognize that the issue they are studying has many
+dimensions and layers, and so they try to portray the issue in its multifaceted form.
+
+As noted in Chapter 2, most researchers strive for objectivity in their research. They believe
+that their observations should be influenced as little as possible by any perceptions, impressions,
+and biases they may have. By maintaining objectivity, they hope to maximize their chances of de-
+termining the ultimate Truth we spoke of in Chapter 5. But some qualitative researchers are an
+exception in this regard. They argue that, although objective methods may be appropriate for
+studying physical events such as electricity, chemical reactions, and black holes, an objective ap-
+proach to studying human events—interpersonal relationships, social structures, creative prod-
+ucts, and so on—is neither desirable nor, perhaps, even possible (Eisner, 1998; Moss, 1996;
+Wolcott, 1994). Qualitative researchers believe that the researcher's ability to interpret and make
+sense of what he or she sees is critical for understanding any social phenomenon. In this sense, the
+researcher is an instrument in much the same way that a sociogram, rating scale, or intelligence test
+is an instrument.
+
+Furthermore, some qualitative researchers believe that there isn't necessarily a single, ulti-
+mate Truth to be discovered. Instead, there may be multiple perspectives held by different indi-
+viduals, with each of these perspectives having equal validity, or truth (Creswell, 1998; Guba &
+Lincoln, 1988). One goal of a quality study, then, might be to reveal the nature of these multi-
+ple perspectives.
+
+We see qualitative studies in many academic disciplines, including anthropology, sociology,
+history, political science, medicine, psychology, and education. In some disciplines, such as psy-
+chology and education, qualitative approaches were once frowned upon (due largely to their sub-
+jective nature) and have only recently gained wide acceptance as legitimate research.
+
+133
+
+=== p-03.pgm
+134 Part Iii Qualitative Research Methodologies
+
+Yet we should hardly chink of qualitative research as being “new” or “modern.” In fact, many
+researchers believe that all inquiry starts out in a qualitative form (e.g., Lauer & Asher, 1988).
+When little information exists on a topic, when variables are unknown, when a relevant theory
+base is inadequate or missing, a qualitative study can help define what is important—that is,
+what needs to be studied. The field of medicine, as one example, makes extensive use of qualitative
+methods when unique or puzzling cases are first observed. Early efforts in biology to classify
+species and to create taxonomies were certainly qualitative efforts. The analysis of historical data
+is almost completely qualitative. And social scientists often look subjectively for patterns in the
+complex phenomena they observe.
+
+In this chapter, we give you a general idea of what qualitative research is and what it strives
+to accomplish. Included in the chapter are descriptions of five kinds of qualitative studies: case
+studies, ethnographies, phenomenological studies, grounded theory studies, and content analy-
+ses. We will describe a sixth kind, historical research, in Chapter 8.
+
+THE NATURE OF THE RESEARCH PROBLEM AND PLANNING
+IN QUALITATIVE RESEARCH
+
+In Chapter 3, we emphasized the importance of pinning down the problem with utmost preci-
+sion. Here, too, we sometimes find an exception in qualitative research. Qualitative researchers
+often formulate only general research problems and ask only general questions about the phe-
+nomenon they are studying. For example, they might ask, What is the nature of the culture of
+people living in Samoa?, or What is it like to live with someone who has Alzheimer’s disease?,
+or How can a teacher use principles from behaviorist psychology to help a student with autism
+succeed in an elementary school classroom? Such research problems and questions do not remain
+so loosely defined, however. As a study proceeds, the qualitative researcher gains increasing un-
+derstanding of the phenomenon under investigation and so becomes increasingly able to ask spe-
+cific questions and formulate specific hypotheses.
+
+Because qualitative researchers tend to ask open-ended questions at the beginning of an in-
+vestigation, they sometimes have difficulty identifying ahead of time the exact methods they will
+use. Initially, they may select only a general approach suitable for their purpose, perhaps select-
+ing a case study, ethnography, or content analysis. As they learn more about what they are study-
+ing and so can ask more specific questions, so, too, can they better specify what methods they
+should use to answer those questions.
+
+The methodology in a qualitative study, then, continues to evolve over the course of the in-
+vestigation. Despite this fact, we must emphasize that qualitative research requires considerable prepa-
+ration and planning. The researcher must be well trained in observation techniques, interview
+strategies, and whatever other data collection methods are likely to be necessary to answer the re~
+search problem. ‘The researcher must have a firm grasp of previous research related to the prob-
+lem so that he or she knows what to look for and can separate important information from
+unimportant details in what he or she observes (a grounded theory study is an exception here, for
+reasons you will discover shortly). And the researcher must be adept at wading through huge
+amounts of data and finding a meaningful order in what, to someone else, may seem like chaos.
+For these reasons, a qualitative study can be a challenging task indeed. It is definitely mor the ap-
+proach to take if you're looking for quick results and easy answers.
+
+WHEN TO CHOOSE A QUALITATIVE APPROACH
+
+Qualitative research studies typically serve one or more of the following purposes (Peshkin, 1993):
+
+Description, They can reveal the nature of certain situations, settings, processes, rela-
+tionships, systems, or people.
+
+© Interpretation. They enable a researcher to (a) gain new insights about a particular phe-
+nomenon, (b) develop new concepts or theoretical perspectives about the phenomenon,
+and/or (c) discover the problems that exist within the phenomenon.
+
+=== p-04.pgm
+Chapter 7
+
+Qualitative Research 145
+
+© Verification. They allow a researcher to test the validity of certain assumptions, claims,
+theories, or generalizations within real-world contexts.
+
+Evaluation. They provide a means through which a researcher can judge the effective-
+ness of particular policies, practices, or innovations.
+
+Asa general rule, qualitative studies do not allow the researcher to identify cause-effect relationships—
+to answer questions such as What caused what? or Why did such-and-such happen? You will need
+quantitative research, especially experimental studies, to answer questions of this kind.
+
+QUALITATIVE RESEARCH DESIGNS
+
+CASE STUDY
+
+In this section, we describe five common qualitative research designs. We give you enough in-
+formation to help you determine whether one of these approaches might be suitable for your re-
+search question, and we briefly describe the specific nature of the method, data analysis, and
+research report. Later in the chapter, we discuss data collection strategies and data analysis strate-
+gies that are more broadly applicable to qualitative designs.
+
+A single chapter cannot cover everything you would need to know to catry out a solid
+qualitative research project. Should you choose to conduct a qualitative study, we urge you to
+take advantage of the resources listed in the “For Further Reading” section at the end of the
+chapter.
+
+Remember, oo, that of all the designs we describe in this book, qualitative research meth-
+ods are the least prescriptive (Eisner, 1998). There are no magic formulas, no cookbook recipes
+for conducting a qualitative study. This book, as well as any others that you may read, can give
+you only general guidelines based on the experiences of those qualitative researchers who have
+gone before you. In a qualitative study, the specific methods that you use will ultimately be con-
+strained only by the limits of your imagination.
+
+In a case study, a particular individual, program, or event is studied in depth for a defined pe-
+tiod of time. For example, a medical researcher might study the nature, course, and treatment of
+a rare illness for a particular patient. An educator might study and analyze the instructional
+strategies that a master teacher uses to teach high school history. A political scientist might study
+the origins and development of a politician’s campaign as he or she runs for public office. Case
+studies are common not only in medicine, education, and political science, but also in law, psy-
+chology, sociology, and anthropology.
+
+Sometimes researchers focus on a single case, perhaps because its unique or exceptional qual-
+ities can promote understanding or inform practice for similar situations. In other instances, re-
+searchers study two or more cases—often cases that are different in certain key ways—to make
+comparisons, build theory, or propose generalizations; such an approach is called a medtiple or coll-
+ective case study. -
+
+A case study may be especially suitable for learning more about a little known or poorly un-
+derstood situation. It may also be useful for investigating how an individual or program changes
+over time, perhaps as the result of certain circumstances or interventions. In either circumstance,
+it is useful for generating or providing preliminary support for hypotheses. Its major weakness is
+that, especially when only a single case is involved, we can’t be sure that the findings are gener-
+alizable to other situations.
+
+METHOD. Inacase study, the researcher collects extensive data on the individual(s), program(s), or
+event(s) on which the investigation is focused. These data often include observations, interviews, doc-
+uments (e.g., newspaper articles), past records (e.g., previous test scores), and audiovisual materials
+(e.g., photographs, videotapes, audiotapes). In many instances, the researcher may spend an extended
+period of time on site and interact regularly with the people who are being studied.
+
+The researcher also records details about the context surrounding the case, including infor-
+mation about the physical environment and any historical, economic, and social factors that have
+
+=== p-05.pgm
+Part Il Qualitative Research Methodologies
+
+bearing on the situation. By identifying the context of the case, the researcher helps others who
+read the case study draw conclusions about the extent to which its findings might be generaliz-
+able to other situations.
+
+DATA ANALYSIS. Data analysis in a case study typically involves the following steps (Creswell, 1998;
+Stake, 1995):
+
+1. Organization of details about the case, ‘The specific “facts” about the case are arranged in
+a logical (e.g., chronological) order.
+
+2. Categorization of data. Categories are identified that can help cluster the data into
+meaningful groups. (For instance, a researcher studying the course of a political cam-
+paign might think in terms of “campaign strategies,” “fund-raising activities,” “news
+media accounts,” “setbacks,” etc.)
+
+3. Interpretation of single instances. Specific documents, occurrences, and other bits of data
+are examined for the specific meanings they might have in relation to the case.
+
+4. Identification of patterns. The data and their interpretations are scrutinized for underly-
+ing themes and other patterns that characterize the case more broadly than a single piece
+of information can reveal.
+
+5. Synthesis and generalizations. An overall portrait of the case is constructed. Conclu-
+sions are drawn that may have implications beyond the specific case chat has been
+studied.
+
+Particularly when only a single case is studied, any generalizations made are, of course, tentative
+and must await further support from other studies—perhaps support from additional case stud-
+ies, other kinds of qualitative studies, or experimental research.
+
+A case study researcher often begins to analyze the data during the data collection process;
+preliminary conclusions are likely co influence the kind of data he or she seeks out and collects
+in later parts of the study. Ultimately the researcher must look for convergence (triangulation) of
+the data: Many separate pieces of information must all point to the same conclusion.
+
+THE RESEARCH REPORT. If you conduct a case study, you will probably want to include the follow-
+ing in your report:
+
+1, A rationale for studying the case, Explain why the case was worthy of in-depth
+study—in other words, how it will contribute to human beings’ knowledge about the
+world.
+
+2. A detailed description of the facts related to the case. Describe the specific individual(s), pro-
+gtam(s), or event(s) you studied, as well as the setting and any other uncontested facts
+about the case. At this point, you should be as thorough and as objective as possible.
+
+3. A description of the data you collected. Tell your readers what observations you made,
+whom you interviewed, what documents you examined, and so on.
+
+4. A discussion of the patterns you found. Describe any trends, themes, personality charac-
+teristics, and so on, that the data suggest. At this point, you are going beyond the facts
+themselves to your interpretation of the facts. Support each pattern you identify with suf-
+ficient evidence to convince the reader that the pattern does, in fact, accurately portray
+the data. If some data contradict the patterns you propose, however, you should describe
+those as well. Even though you ave interpreting as well as reporting data, you want to present as
+complete and unbiased an account of the case as you possibly can.
+
+5. A connection to the larger scheme of things, In some way, you need to answer the question,
+So what? In what way does the case study contribute to our knowledge about some as-
+pect of the human experience? The connection(s) you make here might take one or more
+of several forms. You might compare the case with other, previously reported cases and
+note similarities and dissimilarities. You might argue that the case either supports or
+disconfirms an existing hypothesis or theory. Or you might use the case to support your
+contention that a particular intervention—-perhaps a medical treatment, teaching
+method, or campaign strategy—can be a highly effective one.
+
+=== p-06.pgm
+Chapter 7
+
+ETHNOGRAPHY
+
+Qualitative Research 137
+
+na case study, the researcher looks at a particular person, program, or event in considerable
+depth. In an ethnography, the researcher looks at an entire group-—-more specifically, a group
+that shares a common culture—in depth. The researcher studies the group in its natural setting
+‘or a lengthy period of time, often several months or even several years. The focus of investiga-
+tion is on the everyday behaviors (e.g., inceraccions, language, rituals) of the people in the
+group, with an intent to identify cultural norms, beliefs, social structures, and other culcural
+patterns.
+
+Echnographies were first used in culeural anchropology, but they are now seen in sociology,
+psychology, and education as well. The conception of the type of “culture” that can be studied
+has also changed over time: Whereas ethnographies once focused on large cultural units (e.g., the
+island of Samoa), in recent years they have been used to scudy such “cultures” as massage parlors,
+indergartens, and homeless shelters (Bateman, 1990),
+
+An ethnography is especially useful for gaining an understanding of the complexities of a
+particular, intact culture. It allows considerable flexibility in che choice of methods used to ob-
+tain information about the culture. Such flexibility can be either an advantage (to the astute re-
+searcher who knows what to look for) or a disadvantage (to the novice who may be overwhelmed
+and distracted by unimportant details). Hence, if you decide that an ethnography is the approach
+most suitable for your research problem, we urge you to get a solid grounding in cultural an-
+thropology before you venture into the field (Creswell, 1998).
+
+ETHOD.  Site-based fieldwork is the sine qua non-——the essence—of any ethnography. Prolonged en-
+gagement in the cultural group’s natural setting gives the researcher time to observe and record
+processes that would be almost impossible co learn about by using any other approach.
+
+The first step in an ethnographic study is to gain access to a site appropriate for answering
+the researcher's general research problem or question. Ideally, the site should be one in which the
+researcher is a “stranger” and has no vested interest in the outcome of the study. A site chat the
+researcher knows well (perhaps one where he or she ts acquainted with some of the group mem-
+bers) may be more accessible and convenient, but by being so close to the situation, the researcher
+may have difficulty looking at it with sufficient detachment to gain a realistic perspective of the
+processes he or she is observing (Creswell, 1998).
+
+To gain access to a site, the researcher must often go through a gatekeeper, a person who
+can provide a smooth entrance into the site. This individual might be a tribal chief in a commu-
+nity in a developing country, a principal or teacher in a school or classroom, or a program direc-
+tor in a shelter for the homeless.
+
+After gaining entry into the site, the researcher must establish rapport with the people be-
+ing studied and gain their trust. At the same time, the researcher must be open about why he or
+she is there. The principle of informed consent described in Chapter 5 is just as essential in an
+ethnography as it is in any other type of research.
+
+Initially, the researcher uses a “big net approach” (Fecterman, 1989), intermingling wich
+everyone and getting an overall sense of the cultural context. Gradually, the researcher identifies
+key informants who can provide information and insights relevant to the research question and
+can facilitate contacts with other helpful individuals.
+
+In some ethnographic studies, the researcher engages in participant observation, becom-
+ing immersed in the daily life of the people. In fact, over the course of the study, the researcher's
+role may gradually change from “outsider” to “insider.” The advantage here is that he or she may
+gain insights about the culture that could not be obtained in any other way. The disadvantage is
+that he or she may become so emotionally involved as to lose the ability to assess the situation
+accurately. In some situations, the researcher may even “go native,” joining the culcural group
+and therefore becoming unable to complete the study (Creswell, 1998).
+
+Throughout the fieldwork, the researcher is a careful observer, interviewer, and listener. Fur-
+thermore, he or she takes extensive fieldnotes (written either on site at the time or in private later
+in the day) in the form of dialogues, diagrams, maps, and so forth. Lengthy conversations and sig-
+nificant events can be recorded using audiotapes and videotapes. The researcher may also collect
+
+=== p-07.pgm
+158 Part Il] Qualitative Research Methodologies
+
+artifacts (e.g., tools, ritualistic implements, artistic creations) and records (e.g., accounting
+ledgers, personal journals, lesson plans) from the group.
+
+We must caution you that conducting a good ethnography requires both considerable patience
+and considerable tolerance. One experienced ethnographer has described the process this way:
+
+Te requires a great patience under any circumstances for me to “sit and visit.” A rather inevitable
+consequence of being inquisitive without being a calker is that my conversational queries usually
+prompt others to do the talking. During fieldwork, I make a conscious effort to be sociable, thus
+providing opportunities for people to talk to me. My work ethic takes over to help me become not
+only more social but more attentive and responsive, and out pour the informants’ stories and
+explanations so essential to good fieldwork.
+
+(Parenthetically, I note my suspicion that many fieldworkers talk too much and hear too
+little. They become their own worst enemy by becoming their own best informant. .. .)
+
+.., Enever confront informants with contradictions, blatant disbelief, or shock, but I do not
+mind presenting myself as a bit dense, someone who does not catch on too quickly and has to have
+things explained. . .. (Wolcott, 1994, p. 348)
+
+DATA ANALYSIS. As is true in case study research, data collection and data analysis in an ethno-
+graphic study often occur somewhat simultaneously. The analysis typically proceeds in the following
+fashion (Wolcott, 1994):
+
+1. Description. The information obtained is organized into a logical structure. Ethnogra-
+phers have used a variety of strategies to organize and describe the cultures they have
+observed, including the following:
+¢ Describing events in chronological order
+© Describing a typical day in the life of the group or of an individual within the group
+* Focusing on a critical event for the group
+© Developing a story, complete with plot and characters
+
+2. Analysis, The data are categorized according to their meanings. Patterns, regularities,
+and critical events are identified.
+
+3, Interpretation, The general nature of the culture is inferred from the categories, mean-
+ings, and patterns identified in step 2. Existing theoretical frameworks in the field may
+lend structure and support during the interpretation process.
+
+Experienced ethnographers readily admit that it is virtually impossible (and perhaps not
+even desirable) to analyze their data with total objectivity. Wolcott (1994) has proposed that the
+researcher should instead strive for rigorous subjectivity, to achieve this end, he has suggested, the
+researcher should aim for balance, fairness, completeness, and sensitivity in the final analysis and
+interpretation of the data.
+
+THE RESEARCH REPORT. The final report for an ethnography is rarely written in the impersonal style
+that is typical for many other forms of research. On the contrary, it is often a personal, literary narra-
+tive designed to engage the readet’s attention and interest. When writing che report, the ethnogra-
+pher may act as much like a storyteller as like a scholar and researcher.
+
+When you write about an ethnographic study, you will want to include the following infor-
+mation (Creswell, 1998, 2002):
+
+1. An introduction that provides a rationale and context for the study, Present your research
+question at the beginning of the report (at this point in the book, such a suggestion
+should hardly be a surprise!), and describe the nature of your study as it relates both to
+your question and to one or more theoretical perspectives. More generally, explain why
+the study was an important one for you to conduct and for others to read about.
+
+2. A description of the setting and methods. Describe the group you studied and the methods
+you used to study it. Go into considerable detail about what people do and say, how they
+interact with one another, what systems and rituals they have in place, and so on. In
+other words, engage in the thick description described in Chapter 5. Ideally, an ethno-
+gtaphic report should “place the reader figuratively in the setting ... transport the
+reader to the actual scene... make it real” (Creswell, 2002, pp. 491-492).
+
+=== p-08.pgm
+Chapter 7 Qualitative Research 139
+
+3. An analysis of the culture studied. Describe the patterns and themes you observed (e.g.,
+the stated or unstated norms and conventions for behavior, the social hierarchy, the be-
+lief system). Present evidence (e.g., descriptions of artifacts, conversations with group
+members) to support your claims. Use the participants’ actual words—perhaps includ-
+ing their language or dialect as well—to give your account realism and “life.”
+
+4. A conclusion. Relate your findings to your research question and to concepts and theo-
+ries in your discipline.
+
+To the extent that different group members have different perspectives, you should present
+those perspectives. Ethnographers give their research participants voice: They often use partici-
+pants’ own words to convey a sense of what it is like to live and work within the culture.
+
+Although it may be impossible for you to be completely objective when you describe the cul-
+ture you have studied, you should nevertheless try to avoid making judgments. Even small
+changes in wording can make a significant difference in this regard. For instance, rather than say-
+ing, “Only one villager had ever graduated from high school,” you might say, “One villager had
+graduated from high school” (Wolcott, 1994, pp. 352-353). And rather than saying, “Few pupils
+were at task,” you might instead say, “Five pupils appeared to be engaged in che assignment”
+(Wolcott, 1994, p. 353).
+
+Ultimately you want to construct an in-depth portrait of the culture in all its complexities.
+Your portrait should give your readers a better understanding of the culture and help them de-
+velop a sense of empathy for the group's members. And it should be sufficiently detailed that a
+stranger could join the group and have some idea of how to participate in a meaningful fashion
+
+(Creswell, 1998).
+
+PHENOMENOLOGICAL STUDY
+
+In its broadest sense, the term phenomenology refers to a person’s perception of the meaning of an
+event, as opposed to the event as it exists external to the person. A phenomenological study is
+a study that attempts to understand people's perceptions, perspectives, and understandings of a
+particular situation. In other words, a phenomenological study tries to answer the question,
+What is it like to experience such-and-such? For instance, a researcher might study the experi-
+ences of people caring for a dying relative, living in an abusive relationship, or home-schooling
+a child.
+
+In some cases, the researcher has had personal experience related to the phenomenon in ques-
+tion and wants to gain a better understanding of the experiences of others. By looking at multi-
+ple perspectives on the same situation, the researcher can then make some generalizations of what
+something is like from an insider's perspective.
+
+METHOD. Phenomenological researchers depend almost exclusively on lengthy interviews (perhaps
+one to two hours in length) with a carefully selected sample of participants. A typical sample size is
+from 5 to 25 individuals, all of whom have had direct experience with the phenomenon being stud-
+ied (Creswell, 1998).
+
+The actual implementation of a phenomenological study is as much in the hands of the par-
+ticipants as in che hands of the researcher. The phenomenological interview is often a very un-
+structured one in which the researcher and participants work together to “arrive at the heart of
+the matter” (Tesch, 1994, p. 147). The researcher listens closely as participants describe their
+everyday experiences related co the phenomenon and must be alert for subtle yet meaningful cues
+in participants’ expressions, questions, and occasional sidetracks. A typical interview looks more
+like an informal conversation, with the participant doing most of the talking and the researcher
+doing most of the listening.
+
+Throughout the data collection process, the researcher suspends any preconceived notions or
+personal experiences that may unduly influence what the researcher “hears” the participants say-
+ing. Such suspension (sometimes called bracketing or epoché) can be extremely difficult for a re-
+searcher who has personally experienced the phenomenon under study. Yet it is essential if the
+researcher is to gain an understanding of the typical experiences that people have had.
+
+=== p-09.pgm
+140
+
+GROUNDED THEORY
+
+Part Ill Qualitative Research Methodologies
+
+DATA ANALYSIS. The central task during data analysis is to identify common themes in people's de-
+scriptions of their experiences (Barritt, 1986). After transcribing the interviews, the researcher typi-
+cally takes the following steps (Creswell, 1998):
+
+1. Identify statements that relate to the topic. The researcher separates relevant from irrele-
+vant information in the interview and then breaks the relevant information into small
+segments (e.g., phrases or sentences) that each reflect a single, specific thought.
+
+2. Group statements into “meaning units.” The researcher groups the segments into categories
+that reflect the various aspects (“meanings”) of the phenomenon as it is experienced.
+
+3, Seek divergent perspectives, The researcher looks and considers the various ways in which
+different people experience the phenomenon.
+
+4. Construct a composite. The researcher uses the various meanings identified to develop an
+overall description of the phenomenon as people typically experience it.
+
+The final result is a general description of the phenomenon as seen through the eyes of people
+who have experienced it firsthand. The focus is on common themes in the experience despite di-
+versity in the individuals and settings studied.
+
+THE RESEARCH REPORT. There is no specific structure for reporting a phenomenological study. As
+is true for virtually any form of research, you will want to present che research problem or question,
+describe your methods of data collection and analysis, draw a conclusion about the phenomenon you
+have studied (in the form of a composite of your participants’ experiences), relate your findings to an
+existing body of theory and research, and discuss any practical implications of your findings. Your re-
+port should be sufficiently vivid chat your readers come away feeling chat “I understand better what
+it is like for someone co experience that” (Polkinghorne, 1989, p. 46).
+
+STUDY
+
+Of all the research designs we describe in this book, a grounded theory study is the one east
+likely to begin from a particular theoretical framework. On the contrary, che major purpose of
+a grounded theory approach is to Legin with the data and use them to develop a theory. More specif-
+ically, a grounded theory study uses a prescribed set of procedures for analyzing data and con-
+structing a theoretical model from them. The term grounded refers to the idea that che theory
+that emerges from the study is derived from and “grounded” in data that have been collected in
+the field rather than taken from the research literature. Grounded theory studies are especially
+helpful when current theories about a phenomenon are either inadequate or nonexistent
+(Creswell, 2002).
+
+Typically, a grounded theory study focuses on a process (including people’s actions and inter-
+actions) related to a particular topic, with the ultimate goal of developing a theory about that
+process (Creswell, 2002). The approach has its roots in sociology (Glaser & Strauss, 1967) but is
+now used in anthropology, education, nursing, psychology, and social work as well (Strauss &
+Corbin, 1994). It has been used effectively for such diverse topics as the interactions between
+building contractors and future homeowners, the ways in which scientists work, the management
+of a difficult pregnancy, experiences with chronic illness, remarriage following divorce, and
+spousal abuse (Strauss & Corbin, 1994).
+
+METHOD. As is true for the qualitative designs previously described, data collection is field-based,
+flexible, and likely to change over the course of the study. Interviews typically play a major role in
+data collection, but observations, documents, historical records, videotapes, and anything else of po-
+tential relevance to the research question may also be used. The only restriction is that the data col-
+lected must include the perspectives and voices of the people being studied (Charmaz, 2002; Strauss
+& Corbin, 1994).
+
+Data analysis begins almost immediately, at which point the researcher develops categories to
+classify the data. Subsequent data collection is aimed at saturating the categories—in essence,
+learning as much about them as possible—and at finding any disconfirming evidence that may
+
+=== p-10.pgm
+Chapter 7
+
+Qualitative Research 141
+
+suggest revisions in the categories identified or in interrelationships among them, This process
+of moving back and forth between data collection and data analysis, with data analysis driving
+later data collection, is sometimes called the constant comparative method. The theory that
+ultimately evolves is one that includes numerous concepts and interrelationships among those
+concepts; in other words, it has conceptual density (Schram, 2003).
+
+DATA ANALYSIS. Experts disagree about the best approach to analyzing data in a grounded theory
+study. One widely used approach is that proposed by Strauss and Corbin (1990, 1998), who suggest
+the following steps:
+
+1. Open coding. he data are divided into segments and then scrutinized for commonali-
+ties that reflect categories or themes. After the data are categorized, they are further ex-
+amined for properties—specific attributes or subcategories—that characterize each
+category. In general, open coding is a process of reducing the data to a small set of
+themes that appear to describe the phenomenon under investigation.
+
+2. Axial coding. Interconnections are made among categories and subcategories. Here the
+focus is on determining more about each category in terms of
+¢ The conditions that give rise to it
+¢ The context in which it’s embedded
+¢ The strategies that people use to manage it or carry it out
+¢ The consequences of those strategies
+The researcher moves back and forth among data collection, open coding, and axial cod-
+ing, continually refining the categories and their interconnections as additional data are
+collected. :
+
+3. Selective coding. The categories and their interrelationships are combined to form a story
+line that describes “what happens” in the phenomenon being studied.
+
+4. Development of a theory, A theory, in the form of a verbal statement, visual model, or se-
+ties of hypotheses, is offered to explain the phenomenon in question. The theory depicts
+the evolving nature of the phenomenon and describes how certain conditions lead to cer-
+tain actions or interactions, how those actions or interactions lead to other actions, and
+so on, with the typical sequence of events being laid out. No matter what form the the-
+ory takes, it is based entirely on the data collected.
+
+We've described these steps only in the most general terms. Strauss and Corbin’s Basics of Quati-
+tative Research (1998) offers more specific guidance and some helpful examples.
+
+The steps just listed provide a structured and relatively systematic way of boiling down
+a huge body of data into a concise conceptual framework that describes and explains a par-
+ticular phenomenon; as such, it has a semblance of rigor and objectivity that many researchers
+find appealing. Yet in some experts’ eyes, these steps are foo structured, to the point that they
+limit a researcher's flexibility and may predispose the researcher to identify categories pre-
+maturely (Charmaz, 2000; Glaser, 1992). Should you decide that a grounded theory study is
+the best way to tackle your research problem, we urge you to read diverse descriptions of the
+form that such a study might take (especially see Charmaz, 2000, 2002; Glaser, 1992; Strauss
+& Corbin, 1990, 1998).
+
+THE RESEARCH REPORT. The style of writing used to describe a grounded theory study is typically
+objective and impersonal, Building on Creswell’s (1998) recommendations, we suggest that you in-
+clude the following in your report:
+
+1. A description of the research question. Describe your general research problem and explain
+how you delineated it more precisely over the course of the study.
+
+2. A review of the related literature, Do not use the literature to provide concepts or theo-
+ries for your study, but do use it to provide a rationale and context for your study.
+
+3. A description of your methodology and data analysis. Describe the approach you took at the
+beginning of the study and how your approach evolved over time. Outline the nature of
+the sample and setting, as well as the specific methods (interviews, observations, etc.)
+
+=== p-11.pgm
+CONTENT ANALYSIS
+
+Part Ill Qualitative Research Methodologies
+
+you used. Explain the cacegories and properties you identified. Describe how your data
+collection was driven by your data analysis.
+
+4. A presentation of your theory. Present the theory you've developed in a verbal or visual
+form, or, even better, both verbally and visually. Use some of your actual data (¢.g., ex-
+cerpts from interviews) to illustrate and support the theory.
+
+5. A disenssion of implications. Show how your theory is similar to or dissimilar from other
+theoretical perspectives. Explain how it relates to existing knowledge about the topic.
+Discuss potential implications of the theory for practice or future research.
+
+A content analysis is a detailed and systematic examination of the contents of a particular body
+of material for the purpose of identifying patterns, themes, or biases. Content analyses are typi-
+cally performed on forms of human communication, including books, newspapers, films, television,
+art, music, videocapes of human interactions, and transcripts of conversations. For instance, a re-
+searcher might use a content analysis to determine whether television commercials reflect tradi-
+tional sex-role stereotypes, what religious symbols appear in works of arc, how teachers spend
+their time in the classroom, or what atticudes are reflected in che speeches or newspaper articles
+of a particular era in history. As you might gather from these examples, content analyses are found
+in a wide variety of disciplines, including psychology, history, art, education, journalism, and po-
+litical science.
+
+Of the five designs described in this chapter, a content analysis involves the greatest amount
+of planning at the front end of the project. The researcher typically defines a specific research
+problem or question at the very beginning (e.g., “Do contemporary television commercials re-
+flect traditional gender stereotypes?", “What religious symbols appeared in early Byzantine ar-
+chitecture, and with what frequency, during the years 527-867?”). The researcher also identifies
+the sample to be studied and the method of analysis early in the process.
+
+Content analyses are not necessarily stand-alone designs. For instance, a content analysis
+might be incorporated into a cross-sectional study (see Chapter 9) to discover developmental trends
+in children’s conceptions of history or geography (e.g., Forbes, Ormrod, Bernardi, Taylor, & Jack-
+son, 1999; Ormrod, Jackson, Kirby, Davis, & Benson, 1999). It might be used in an ex post facto
+study (see Chapter 10) to determine how people in different academic disciplines interpret and
+understand new information differently (Ormrod, Ormrod, Wagner, & McCallin, 1988). Or it
+might be used in a quasi-experimental study (see Chapter 10) to find out how different instruc-
+tional techniques affect the kinds of class notes that college students take (Jackson, 1996).
+
+METHOD. Asa general rule, a content analysis is quite systematic, and measures are taken to make
+the process as objective as possible. The following steps are typical:
+
+1. The researcher identifies che specific body of material to be studied. If this body is rel-
+atively small, it is studied in its entirety. If it is quite large (e.g., if it consists of all news-
+paper articles written during a particular time period), a sample (perhaps a random
+sample) is selected.
+
+2. The researcher defines the characteristics or qualities to be examined in precise, concrete
+terms. The researcher may identify specific examples of each characteristic as a way of
+defining it more clearly. :
+
+3. If the material to be analyzed involves complex or lengthy items (e.g., works of litera-
+ture, transcriptions of conversations), the researcher breaks down each item into small,
+manageable segments that are analyzed separately.
+
+4, The researcher scrutinizes the material for instances of each characteristic or quality de-
+fined in step 2. When judgments are entirely objective (e.g., when the study involves
+looking for the appearance of certain words in a text), only one judge, or rater, is neces-
+sary. When judgments are more subjective (e.g., when the study involves evaluating a
+teacher's behaviors for the specific activities that each behavior reflects), two or three
+raters are typically involved, and a composite of their judgments is used.
+
+=== p-12.pgm
+Chapter 7 Qualitative Research 143 :
+
+DATA ANALYSIS. Almost invariably, one crucial step in a content analysis is to tabulate the frequency
+of each characteristic found in the material being studied. Thus, a content analysis is quantitative as
+well as qualitative. In some situations, appropriate statistical analyses are performed on the frequen-
+cies or percentages obtained to determine whether significant differences exist relevant to the research
+question. The researcher then uses such tabulations and statistical analyses to interpret the data as they
+
+reflect on the problem under investigation.
+
+THE RESEARCH REPORT, If you conduct a content analysis, either as your sole methodology or in
+combination with other designs, you should include the following in your research report:
+
+1. A description of the body of material you studied. Describe the overall body of material you
+wanted to investigate and any sampling procedures that you used to select specific items
+or artifacts from it.
+
+2. Precise definitions and descriptions of the characteristics you looked for. Define each charac-
+teristic precisely enough that another researcher could replicate your study. Consider us-
+ing specific examples from your data to illustrate each characteristic.
+
+3. The coding or rating procedure. Describe the procedure that the rater(s) used to evaluate
+the material and, if applicable, how multiple ratings were combined.
+
+4, Tabulations for each characteristic, Report frequencies or percentages (or both) for each
+characteristic. Consider using tables or graphs as a way of reporting this information in
+a concise, organized fashion.
+
+5. A description of patterns that the data reflect. Identify themes or trends in the material
+(e.g., as reflected in your tabulations).
+
+Table 7.1 summarizes the nature of the five designs we've just discussed. Keep in mind, however,
+. that these designs are not necessarily as distinctly different as Table 7.1 might indicate. In fact, any
+particular study may include elements of two or more designs, Remember, much qualitative research
+is, by its very nature, flexible and open-ended, and so it continues to evolve over the course of the proj-
+ect. To the extent that your research question leads you to believe that two or more designs are equally
+relevant to your purpose, think creatively about how you might combine them into a single study.
+Such flexibility should not, however, lead you to believe that you can conduct a qualitative
+research project in a sloppy, poorly-thought-through manner. On the contrary, the flexible nature
+of a qualitative study makes it just that much more challenging, especially for the novice re-
+searcher. For anything you do in a qualitative study, you must have a definite rationale and a distinct pur-
+pose, and you must keep your overall goal—to answer your research question—clearly in sight at all times.
+
+COLLECTING DATA IN QUALITATIVE RESEARCH
+
+As you have seen, qualitative researchers often use multiple forms of data in any single study.
+They might use observations, interviews, objects, written documents, audiovisual materials, elec-
+tronic documents (e.g., e-mail messages, Web sites), and anything else that can help them an-
+swer their research question. Furthermore, many qualitative studies are characterized by an
+emerging design: Data collected early in the investigation often influence the kinds of data that the
+researcher subsequently gathers.
+
+In qualitative research, the potential sources of data are limited only by the researcher's open-
+mindedness and creativity. For example, in an educational setting, a researcher might consider
+where various students are seated in the lunch room, what announcements are posted on the
+walls, or what messages are communicated in graffici (Eisner, 1998). In an ethnography or phe-
+nomenological study, a researcher might ask one or more participants to keep a daily journal or
+to discuss the content and meaning of photographs and art objects (Creswell, 1998).
+
+Regardless of the kinds of data involved, data collection in a qualitative study takes a great
+deal of time. The researcher should record any potentially useful data thoroughly, accurately, and
+systematically, using fieldnotes, audiotapes, sketches, photographs, or any other suitable means.
+As they collect data, many qualitative researchers also begin jotting notes (sometimes called
+memos) about their initial interpretations of what they are seeing and hearing.
+
+=== p-13.pgm
+144
+
+Part Il
+
+Qualitative Research Methodologies
+
+Distinguishing characteristics of different quali
+
+Focus.
+
+tative designs
+
+Methods of Data
+Collection
+
+Methods of Data
+Analysis
+
+Case study
+
+smail number} in
+great depth
+
+To understand one
+person or situation
+(or perhaps a very
+
+One case or a few
+cases within its/their
+natural setting
+
+° Observations
+
+® Interviews
+
+© Appropriate written
+documents and/or
+audiovisual material
+
+* Categorization and
+interpretation of data in
+terms of common themes
+
+e Synthesis into an overall
+portrait of the case(s)
+
+Ethnography
+
+culture of a group
+
+To understand how
+behaviors reflect the
+
+A specific field site
+in which @ group of
+eople share a
+common culture
+
+e Participant observation
+
+® Structured or
+unstructured interviews
+with “informants”
+
+e Artifact/document
+collection
+
+* Identification of significant
+phenomena and underlying
+structures and beliefs
+
+e Organization of data into
+a logical whole (e.g.,
+chronology, typical day)
+
+Phenomenological To understand an
+study
+participants’ point
+
+of view
+
+experience from the
+
+A particular
+henomenon as it is
+typically lived and
+erceived by human
+eings
+
+¢ In-depth, unstructured
+interviews
+
+© Purposeful sampling
+of 5-25 individuals
+
+¢ Search for “meaning units”
+that reflect various aspects
+of the experience
+
+e Integration of the meaning
+units into a “typical”
+experience
+
+Grounded theory To derive a theory
+
+study
+
+from data collected
+in a natural setting
+
+A process, including
+human actions and
+interactions and how
+they result from and
+influence one another
+
+e Interviews
+e Any other relevant
+data sources
+
+e Prescribed and systematic
+method of coding the data
+into categories ani
+identifying interrelationships
+
+¢ Continual interweaving of
+data collection and data
+analysis
+
+© Construction of a theory
+from the categories and
+interrelationships
+
+Content analysis To identify the
+
+specific
+
+characteristics of a
+
+body of material
+
+Any verbal, visual, or
+behavioral form of
+communication
+
+¢ Identification and
+possible sampling of
+the specific material
+to be analyzed
+
+® Coding of the material
+in terms of
+predetermined and
+precisely defined
+characteristics
+
+¢ Tabulation of the frequency
+of each characteristic
+
+¢ Descriptive or inferential
+statistical analyses as
+needed to answer the
+research question
+
+It is essential that data collection methods are consistent with the ethical principles pre-
+
+SAMPLING
+
+sented in Chapter 5, The people being studied must know the nature of the study and be will-
+ing participants in it (this is informed consent), and any data collected should not be traceable back
+to particular individuals (thus maintaining their right to privacy). One common way of keeping
+personal data confidential is to assign various pseudonyms to different participants and to use
+those pseudonyms both during data collection and in the final research report.
+
+Common to all qualitative studies is a need co identify an appropriate sample from which to
+acquire data. Another feature that most qualitative studies share (content analyses excepted) is
+heavy reliance on observations, interviews, or both, as a source of data. Let’s look at each of these top-
+ics more closely.
+
+As we have seen, qualitative researchers draw their data from many sources—not only from a va-
+riety of people, but perhaps also from objects, textual macerials, and audiovisual and electronic
+records, The particular entities they select comprise their sample, and the process of selecting
+them is called sampling.
+
+=== p-14.pgm
+Chapter 7
+
+OBSERVATIONS
+
+Qualitative Research 145
+
+Only rarely—for instance, when a researcher conducts a content analysis of a small group of
+items—can a researcher look at everything chat has potential relevance for the research problem.
+More typically, the researcher must be choosy about che data that he or she gathers and analyzes
+and, as a result, will get an incomplete picture of the phenomenon in question. One experienced
+qualitative researcher has described the situation this way:
+
+Whether observing, interviewing, experiencing, or pursuing some combination of strategies, you
+cannot be everywhere at once or take in every possible viewpoint at che same time. Instead . . . you
+develop certain perspectives by engaging in some activities or talking to certain people rather than
+others... . You build assertions coward the never-quite-actainable goal of “getting ic right,”
+approximating realicies buc not establishing absolutes.
+Your cask, both derived from and constrained by your presence, is thus inherently interpretive
+and incomplete. The bottom line is that there is no bortom line: It is not necessary (or feasible) co
+reach some ultimate truth in order for your study to be credible and useful. (Schram, 2003, p. 97)
+
+How you identify your sample must depend on what research question(s) you want to an-
+swer. If you want to draw inferences about an entire population or body of objects, chen you must
+choose a sample that can be presumed to represent that population or body. Ideally, this sample is
+chosen through a completely random selection process or one that reflects appropriate propor-
+tions of each subgroup within the overall group of people or objects. We consider several such
+sampling strategies in our discussion of descriptive quantitative research in Chapter 9. (Truly ef-
+fective researchers often draw on methodologies from diverse research traditions.)
+
+More often, qualitative researchers are intentionally nonrandom in their selection of data
+sources. Instead, their sampling is purposeful: They select those individuals or objects that will
+yield the most information about the topic under investigation. For example, grounded theory
+researchers tend to engage in theoretical sampling, choosing data sources that are most apt to
+help them develop a theory of the process in question. Later, they may employ discriminant
+sampling, returning to those data sources that are most apt to help them validate chat theory
+(Creswell, 2002).
+
+The qualitative researcher may make observations either as a relative outsider or, especially in
+the case of an ethnography, as a participant observer. Unlike observations conducted in quanti-
+tative studies (see Chapter 9), observations in a qualitative study are intentionally unstructured
+and free-flowing: The researcher shifts focus from one thing to another as new and potentially
+significant objects and events present themselves. The primary advantage of conducting obser-
+vations in this manner is flexibility: The researcher can take advantage of unforeseen data sources
+as they surface.
+
+Such an approach has its drawbacks, of course. The researcher (especially a novice researcher)
+won't always know what things are most important to look for, especially at the beginning, and
+so may waste considerable time observing and recording trivialities while overlooking entities
+that are more central to the research question. A second disadvantage is that by bis or her very pres-
+ence, the researcher may alter what people say and do and how significant events unfold.
+
+Recording events can be problematic as well, Written notes are often insufficient to capture
+the richness of what one is observing. Yet audiotapes and videotapes aren’t always completely de-
+pendable either. Background noises may make tape-recorded conversations only partially audi-
+ble. A video camera can capture only the events happening in a particular direction. And the very
+presence of tape recorders and video cameras may make participants uncomfortable.
+
+If you decide to conduct observations as part of a qualitative study, we offer these suggestions:
+
+1. Before you begin your study, experiment with various data recording strategies (field-
+notes, audiotapes, videotapes), identify the particular methods that work best for you,
+and practice using them in other contexts.
+
+2. When you begin your observations, have someone introduce you to the people you are
+watching. At this point, you should briefly describe your study and get participants’
+
+consent.
+
+=== p-15.pgm
+146 Part Ill Qualitative Research Methodologies
+
+3. As you observe, remain relatively quiet and inconspicuous, yet be friendly to anyone
+who approaches you. You certainly don’t want to discourage people from developing re-
+lationships with you and, perhaps later, taking you into their confidence.
+
+4. If you take fieldnotes, consider dividing each page of your notebook into two columns.
+Use the left column to record your observations (making notes, drawing maps, etc.), and
+use the right column to write your preliminary interpretations.
+
+The last suggestion is a particularly important one. It is essential that you not confuse your actual ob-
+servations with your interpretations of them, for two reasons. First, you need to be as objective as you
+can in the records you keep. And second, your interpretations of what you've seen and heard are
+apt to change over the course of the study.
+
+INTERVIEWS
+
+Interviews can yield a great deal of useful information. The researcher can ask questions related
+to any of the following (Silverman, 1993):
+
+« Facts (e.g., biographical information)
+
+“People’s beliefs and perspectives about the facts
+
+Feelings
+
+Motives
+
+Present and past behaviors
+
+Standards for behavior (i.e., what people chink shold be done in certain situations)
+
+© Conscious reasons for actions or feelings (e.g., why people think that engaging in a par-
+ticular behavior is desirable or undesirable)
+
+Keep in mind, however, that, especially when a researcher asks about past events, behaviors,
+and perspectives, interviewees must rely on their memories, and human memory is rarely as ac-
+curate as a tape recorder or video recorder might be. In fact, people’s memories are subject to con-
+siderable distortion: People are apt to recall what might or should have happened (based on their
+attitudes or beliefs) rather than what actually did happen (Schacter, 1999; Schwarz, 1999).
+
+Interviews in a qualitative study are rarely as structured as the interviews conducted in a
+quantitative study (more about quantitative study interviews in Chapter 9). Instead, they are ei-
+ther open-ended or semistructured, in the latter case revolving around a few central questions.
+Unstructured interviews are, of course, more flexible and more likely co yield information that
+the researcher hadn’t planned to ask for; their primary disadvantage is that the researcher gets
+different information from different people and may not be able to make comparisons among the
+interviewees.
+
+In some cases, a researcher may want to interview several participants simultaneously in a
+focus group. To conduct a focus group, the researcher gathers several people (usually no more
+than 10 or 12) to discuss a particular issue for 1 to 2 hours. A moderator (who may or may not
+be the researcher) introduces the issues to be discussed, makes sure no one dominates the discus-
+sion, and keeps people focused on the topic. Focus groups are especially useful when
+
+Time is limited
+
+People feel more comfortable talking in a group than alone
+
+Interaction among participants may be more informative than individually conducted
+interviews
+
+The researcher is having difficulty interpreting what he or she has observed (Creswell,
+1998; Neuman, 1994)
+
+PRACTICAL APPLICATION CoNobuUcTING INTERVIEWS IN A QUALITATIVE STUDY
+
+Conducting an informative interview is not as easy as it might seem. In this section we offer guide-
+lines for the novice researcher and suggest computer technology that can make the task easier.
+
+=== p-16.pgm
+Chapter 7
+
+Qualitative Research 147
+
+The following suggestions are based partly on our own experiences and partly on guidance of-
+fered by Creswell (1998), Eisner (1998), Shank (2002), and Silverman (1993):
+
+1. Identify some questions in advance, Conducting an unstructured interview effectively requires
+considerable experience and skill: The researcher must sense when the conversation is drifting in
+an unproductive direction and gently guide it back on course. Novice researchers often have bet-
+ter success when they prepare a few questions in advance and make sure that all are addressed
+during the course of the interview. These questions should, of course, be related to the research
+questions and overall research problem. As an example, in a qualitative study she conducted for
+her doctoral dissertation, Debby Zambo examined how children with reading disabilities believe
+that their minds work when they read. She worked with and extensively studied 11 children in
+grades five through nine, interviewing them 10 to 15 times over the course of her investigation.
+Figure 7.1 presents an excerpt from her dissertation, in which she shows how her interview ques-
+tions aligned with her research questions.
+
+For any single interview, limit your list of questions to a small number, perhaps five to seven.
+(Although Debby Zambo had many more questions than this, she spread them throughout a dozen
+or so interviews with each child.) You will find that you won't necessarily need to ask every ques-
+tion explicitly, as the answers to some may emerge while a participant is responding to others.
+
+Ideally, interview questions should encourage people to talk about a topic without hinting
+that they give a particular answer. In other words, avoid leading questions. Questions such as
+“What is going on now?” “What is it like to work here?” and “What’s a typical day like?” can
+stimulate an informative conversation without suggesting that one kind of response is somehow
+more desirable than another (Shank, 2002).
+
+2. Make sure your interviewees are representative of the group. You should choose people whom you
+expect to give you typical perceptions and perspectives. In some cases, you may intentionally pick
+“extremists” or other exceptional individuals, but when you do so, you should identify them as
+such in your notes,
+
+3. Find a suitable location. In theory, you can conduct an interview anywhere that people are
+willing to talk to you. But you will probably have a more successful interview if you find a quiet
+place where you and your interviewee are unlikely to be distracted or interrupted.
+
+4. Get written permission. Explain the nature of the study and your plans for using the results.
+Ask the participant (or, in the case of a child, the participant’s parent or guardian) to sign an in-
+formed consent form. Offer to provide an abstract or copy of the research report once you have
+completed the study.
+
+5. Establish and maintain rapport. Begin the conversation with small talk that can break the ice.
+Be courteous and respectful at all times. Show genuine interest in what the person has to say.
+
+Interviews in qualitative studies are typically quite informal, to the point where they may appear
+similar to casual conversation. There is one critical difference between a qualitative interview and
+normal dialogue, however: The researcher wants to gain information from the interviewee without
+also revealing his or her own perspectives. In other words, a critical element of most intimate con-
+versations—disclosure of one’s thoughts, beliefs, and feelings—is lopsided, with only one member
+of the pair doing the disclosing. To maintain rapport and general feelings of closeness and trust,
+therefore, you must show compassion and interest in other ways, perhaps through body language
+(smiling, maintaining eye contact, leaning forward) and such neutral encouragements as “Go on”
+and “What do you mean?” (Shank, 2002).
+
+6. Focus on the actual rather than on the abstract or hypothetical. You are more likely to get reveal-
+ing information if you ask what a person does or would do in a specific situation. For example, if you
+are interviewing a teacher, ask questions about teaching strategies rather than about educational
+philosophy; otherwise, you might get nothing more than what Eisner (1998) describes as “pious,
+canned proclamations that seem as though they had been snatched from a third-rate philosophy
+of education text” (p. 183).
+
+=== p-17.pgm
+148
+
+= FIGURE 7.100
+
+Example of how a
+researcher might align
+interview questions with
+research questions
+
+From Uncovering the
+Conceptual Representations of
+Students with Reading
+Disabilities (pp. 140-142), by
+D. Zambo, 2004, unpublished
+doctoral dissertation, Arizona
+State University, Tempe
+Reprinted with permission.
+
+Part [ll
+
+Research Question
+
+Qualitative Research Methodologies
+
+Interview Question
+
+1. What do students with reading
+disabilities think about reading
+and themselves?
+
+a. What are their thoughts
+about reading?
+
+b. What are their ideas about
+themselves and reading?
+
+What do they think reading is all about?
+
+What do they find easy/difficult to read?
+
+Who do they think good/poor readers are and what do
+good/poor readers do?
+
+How do you become good/poor at reading?
+
+What are they reading?
+
+What do they think is easy/difficult to read?
+
+What goes on in their head when they read easy/difficult
+things?
+
+What is their activity level (calm/fidgety] when they
+read?
+
+What body parts do they use when they read?
+
+How do they think reading has/will impact their lives in
+the past, present, and future?
+
+. What emotions are evoked when
+they read?
+
+Do they get frustrated when they read?
+
+What other emotions may be involved when they read?
+
+Does believing they can get better at reading help them
+be a better reader?
+
+Does hoping they can get better at reading help them
+be a better reader?
+
+Does wishing they can get better at reading help them
+be a better reader?
+
+. What do children with reading
+difficulties know about the
+cognitive processes of reading?
+a. What do they know about
+
+attention?
+
+b, What do they know about
+their memory and reading?
+
+What is attention?
+
+Do they recognize that they must focus their attention
+when they read? .
+
+What do they focus on?
+
+Why do they focus on that?
+
+Do they have difficulty with attention?
+
+lf so, what do they do?
+
+is their attention easy or difficult to capture when they
+read?
+
+Can they sustain their attention enough when they
+read?
+
+What do they do to sustain their attention?
+
+How consistent is their attention?
+
+What do they do to make their attention consistent?
+
+Is their attention better on some days and when is it
+better?
+
+What do they do /f their attention is better on some
+days?
+
+What distracts them when they read?
+
+Do ideas and memories pop into their heads and
+distract them when they read?
+
+What do they know about memory in general?
+
+What do they do to put things into their memory?
+
+What do they do to keep things in their memory?
+
+How do they remember what they read?
+
+How do they remember/understand what they have
+read?
+
+=== p-18.pgm
+Chapter 7 Qualitative Research 149
+
+FIGURE 7.1 |
+
+Continued
+
+- Research Question, = Interview Question
+
+4. What do students with dyslexia Do they understand the brain is interconnected with
+know about the brain and external body parts?
+reading? Analogy--Can they create an analogy for the brain?
+
+Metacognition—Thinking About Thinking--What do they
+wonder about their mind/brain? [What do they]
+think about their thinking?
+
+Can they differentiate mental entities (thoughts,
+dreams, and memories) from close imposters?
+
+What do children with dyslexia How do their brains work when they read?
+
+know about their dysiexic mind? Are their brains like or different than other’s brains
+when they read?
+
+Do they listen/see/feel things in their brains when they
+read? How do they do this?
+
+Do they think their minds are active when they read?
+
+What happens in their minds when they read?
+
+What do they do to make this happen?
+
+Are they aware of what is in their minds as they read?
+
+Are their minds excited when they read?
+
+How do things get from a book to their brains?
+
+7. Don’t put words in people's mouths, Let people choose their own way of expressing their
+thoughts. A good interviewer is, above all, a good listener who lets people say what they want to
+say in the way they want to say it. Furthermore, a good interviewer recognizes that people may
+reveal inconsistences in their recollections, attitudes, and logic: Their perceptions won't neces-
+sarily all fit together in a neat little package (Kvale, 1996).
+
+8. Record responses verbatim. Whether you use handwritten notes, shorthand, a tape recorder, or
+laptop computer, capture everything the person says, especially if the interview is an unstructured
+one. If you suspect that an interviewee may have said something other than what he or she intended
+to communicate, read or play back the response and ask if it accurately reflects his or her thoughts.
+
+9. Keep your reactions to yourself, Although you won't necessarily want to maintain a continual
+“poker face,” you are more likely to get accurate information if you don’t show surprise or disap-
+proval of what someone tells you.
+
+10. Remember that you are not necessarily getting the facts. As confident and convincing as some of
+your participants may be, you should always treat their responses as perceptions rather than as facts.
+
+11. When conducting a focus group, take group dynamics into account. Whenever you gather two ot
+more individuals into a single interview, these individuals will rarely act as true “equals.” Some
+participants are likely to dominate the conversation. Others may be reluctance to express their
+views, perhaps because they are shy or feel uncertain that their perspectives are valid. In most
+cases, you will get more representative (and hence more useful) data if you make sure that every-
+one in the group has a chance to answer each question. Accordingly, you should keep your list of
+questions for a focus group quite short. And if you are recording the focus group session, ask par-
+ticipants co identify themselves by name at the beginning of the session; having them do so will
+help you identify different speakers when you transcribe the session later on.
+
+cyte NE IESE I TSE ELAN EIR STASIS
+
+UsING TECHNOLOGY TO FACILITATE DATA COLLECTION AND TRANSCRIPTION
+
+Some computer software lets you to turn a laptop computer into a tape recorder; it also lets you
+usimg mark key points in the interview, retrieve desired pieces of information quickly, and slow down what
+TECHNOLOGY you've recorded so that you can transcribe it more easily. Other software programs will even do your
+transcribing for you! The capabilities of this software are expanding all the time. We urge you to
+look at such software as IBM VoiceType Simply Speaking, Naturally Speaking, Power Secretary, and
+
+=== p-19.pgm
+150 Part Ill Qualitative Research Methodologies
+
+ViaVoice to see how their latest versions might make your recording and interviewing tasks easier
+and less time-consuming. :
+
+In some cases, you can conduct qualitative interviews long-distance through e-mail, two-way
+textual communication software known as fnitant messaging, or computer-based video conferencing
+(e.g., Creswell, 2002). Keep in mind, however, that ethical standards don’t fly out the window
+simply because you're conversing with people in cyberspace rather than in the same room. You
+must still seek participants’ (or parents’) informed consent, and you must protect participants’ pri-
+vacy. Furthermore, you must ensure that participants have appropriate characteristics and qualifi-
+cations for your investigation—something that may be difficult to determine if you never meet
+these individuals in the flesh (Creswell, 2002).
+
+ORGANIZING AND ANALYZING THE DATA FROM QUALITATIVE STUDIES
+
+As you have undoubtedly realized by this cime, there is usually no single “right” way to analyze
+the data in a qualitative study. The researcher begins with a large body of information and must,
+through inductive reasoning, sort and categorize it and gradually boil ic down to a small set of
+an approach that, on the surface, may
+
+abstract, underlying themes. Even in content analysis
+seem quite straightforward and matter-of-fact-—the researcher often determines the specific char-
+acteristics to be studied only after carefully scrutinizing the body of material in search of poten-
+tially meaningful characteristics to identify and count.
+
+In the quantitative designs chat we'll consider in Chapters 9 and 10, data analysis and data
+interpretation are, in large part, two separate steps, with numerical data being mathematically
+manipulated and statistically analyzed, and then the results of those manipulations and analyses
+being interpreted with respect to the original research questions and hypotheses. In most quali-
+tative research, however, data analysis and interpretation are closely interwoven, and both are of-
+ten enmeshed with data collection as well. Schram (2003) expresses this idea quite eloquently:
+
+Qualitative inquiry is fundamentally interpretive... . Experiences do not speak for themselves;
+nor do features within a research setting directly or spontaneously announce themselves as worthy
+er, you cannot view your task simply as a matter of
+
+of your attention. As a qualitative ficldworl
+gathering or generating “facts” about “what happened.” Rather, you engage in an active process of
+interpretation: noting some things as significant, noting but ignoring others as not significant, and
+missing other potentially significant things altogether. . . .
+
+Consider the deceptively straightforward task of transcribing a taped interview. Given the
+common lack of clear-cut endings in ordinary speech, how do you determine when and how to
+punctuate to indicate a completed phrase or sentence? Is it a function of bow the interviewee said
+what she said? How do you determine how something was said? How does your decision affect the
+intent or meaning of what was actually spoken? And ulcimarely, how do you determine the degree
+of trust you should attach co what was said? In other words, even a transcript is the product of
+ongoing interpretive (and ethical) decisions about the significance that you give co what other
+people convey as meaningful. (pp. 9-10)
+
+Creswell (1998) has described a data analysis spiral that is, in our view, equally applicable
+to a wide variety of qualitative studies. Using this approach, you go through the data several
+times, taking the following steps:
+
+1. Organize the data, perhaps using index cards, manila folders, or a computer database.
+You may also break down large bodies of text into smaller units, perhaps in the form of
+stories, sentences, or individual words.
+
+2. Peruse the entire data set several times to get a sense of what it contains as a whole. In
+
+the process, you should jot down a few memos (e.g., writing in the margins or using
+
+Post-It notes) that suggest possible categories or interpretations.
+
+Identify general categories or themes, and perhaps subcategories or subthemes as well,
+
+and then classify each piece of data accordingly. At this point, you should be getting a
+
+general sense of patcerns—a sense of what the data mean,
+
+4. Integrate and summarize the data for your readers. This step might include offering
+propositions or hypotheses that describe relationships among the categories. It might
+
+rex)
+
+=== p-20.pgm
+Chapter 7
+
+Qualitative Research : 15]
+
+enh CURE 72
+The data analysis spiral
+{based on Creswell, 1998)
+
+Synthesis
+* Offering hypothesis or propositions
+* Constructing tables, diagrams, hierarchies
+
+Classification
+* Grouping the data into categories or themes
+* Finding meanings in the data
+
+Perusal
+* Getting an overall “sense” of the data
+* Jotting down preliminary interpretations
+
+—~“Organization
+* Filing
+* Creating a computer database
+« Breaking large units into smaller ones
+
+also involve packaging the data into an organizational scheme such as a table, figure,
+matrix, or hierarchical diagram.
+
+We depict this spiral graphically in Figure 7.2.
+
+No matter how you proceed, the data analysis for a qualitative study is a complex and time-
+consuming process. You must wade through a great dea! of information, some of which will be
+useful and some of which will not. Furthermore, the data you obtain are multifaceted and may
+reflect several different meanings simultaneously.
+
+In a qualitative study, the interpretation of the data will inevitably be influenced by the re-
+seatcher’s biases and values to some extent, reflecting the notion of researcher as instrument that we
+spoke of earlier. Nevertheless, we urge you to do as much as you can to minimize the extent to
+which your prior expectations and opinions enter into your final analysis, perhaps by using some
+or all of the following strategies:
+
+Collect two or more different kinds of data (e.g., observations, interviews) related to any
+particular phenomenon.
+©) Get multiple and varying perspectives on any single issue or event.
+
+Make a concerted effort to look for evidence that contradicts your hypotheses.
+
+® In your final research report, acknowledge any biases you have, so that your readers can
+take them into account when reading the report.
+
+USING COMPUTER DATABASES TO FACILITATE DATA ORGANIZATION
+AND INTERPRETATION
+
+USING
+TECHNOLOGY
+
+We're guessing that you will use word processing software to record interviews and perhaps some
+of your other data as well. By storing your data on a computer, you can easily retrieve any piece of
+information using a relevant keyword, you can sort your data quickly and in multiple ways, and,
+as a precaution against some unforeseen catastrophe (e.g., a flood or fire), you can back up your
+files onto a separate computer disk and store them in a safe deposit box or other safe location.
+
+=== p-21.pgm
+152 Part Ili Qualitative Research Methodologies
+
+We suggest that you also consider using a compucer database to help you organize and in-
+terpret your data. Some computer database programs (e.g., DataBase, Ethnograph, FileMaker
+Pro, HyperQual, HyperRESEARCH, Kwalitan, NUD*IST, NVivo, WinMAX) are especially
+suited for qualitative research studies. They provide a ready means of storing, segmenting, and
+organizing lengthy fieldnotes, and they are designed to help you find patterns in your notes. Typ-
+ically, you can transfer Gin computer language, you can import) word processing files into such
+programs, Some computer database programs are easier to learn and use than others, but the easy
+ones tend to be less powerful (Fetterman, 1998). Remember that spending additional prepara-
+ton time learning how to use a program is likely to save you time in the long run.
+
+PRACTICAL APPLICATION PLANNING A Qualitative STUDY
+
+As you have seen, a qualitative research project is not something to be entered into casually. The
+flexibility of qualitative methodologies is an advantage for experienced researchers but often a
+disadvantage for novices, who may not have sufficient background or training to make wise de-
+cisions about how to proceed. Furthermore, data collection and data analysis may be far more
+complex and time consuming than the researcher anticipated.
+
+If you think that a qualitative approach may be suitable for your purposes, you may want to
+do a pilot study first to find out whether you feel comfortable with the ambiguity and lack of
+structure in the process (Creswell, 1998). We urge you, too, to learn as much as you can about
+qualitative research strategies, perhaps by reading some of the references listed at the end of the
+chapter. Once you have determined that you have both the time and skills to conduct a qualita-
+tive study, you may find the following checklist helpful in your planning.
+
+@% CHECKLIST
+PLANNING A QUALITATIVE STUDY
+
+WHAT IS THE PURPOSES OF TRE PRONCT?
+
+——- 1. What is the currenc status of knowledge pertaining to the question?
+
+———— 2, Why is che study important?
+
+ND DESION OF THE PROJECT?
+
+1S THE
+
+——— 3. Will the focus be on individuals, groups, culcures, experiences, processes, or content?
+
+—— 4. Will the design be a case study, ethnography, phenomenological study, grounded
+theory study, content analysis, a combination of two or more of these, or none of these?
+
+=== p-22.pgm
+Chapter 7
+
+Qualitative Research
+
+WHAT DATA ARE NEEDED?
+
+———. 5. How will you gain access to the site?
+
+———- 6. How much time will you need?
+
+—_ 7. What resources are needed and available?
+
+——— 8. Are there any existing constraints on data collection?
+
+HOW WILL THE DATA BE COLLECTED?
+
+—— 9. How will the participants or materials be sampled?
+
+——— 10. What role will you, as the researcher, assume?
+
+11. How will you ensure anonymity and confidentiality for the participants?
+
+——— 12. What procedures will you follow, and in what order?
+
+{LL THE ANALYSIS BE CONDUCTED?
+
+——— 13. What is the unit of analysis (person, event, story, etc.)?
+
+=== p-23.pgm
+154 Part Ill Qualitative Research Methodologies
+
+14, What methods of analysis will you use?
+
+15. How will you make sure that you and others can have confidence in your findings?
+
+HOW WILL THE FINDINGS BE COMMUNICATED?
+
+16. How will you describe the context?
+
+17. How will you convey the participants’ perspectives?
+
+18. What format(s) will you use to synthesize the data?
+
+CRITERIA FOR EVALUATING QUALITATIVE RESEARCH
+
+How do readers, reviewers, and practitioners assess the worth of a qualitative proposal or research
+study? What characteristics are essential to a “good” study? What makes one study “excellent”
+and another only “marginal”?
+
+Experienced qualitative researchers have offered a variety of standards that might be used to
+evaluate a qualitative study (Altheide & Johnson, 1994; Creswell, 1998; Eisner, 1998; Gall,
+Borg, & Gall, 1996; Glaser, 1992; Howe & Eisenhardt, 1990). We've boiled their suggestions
+down to nine general criteria:
+
+1.
+
+2.
+
+Purposefulness. The research question drives the methods used to collect and analyze
+data, rather than the other way around,
+
+Explicitness of assumptions and biases. The researcher identifies and communicates any as-
+sumptions, beliefs, values, and biases that may influence data collection and interpretation.
+Rigor. ‘The researcher uses rigorous, precise, and thorough methods to collect, record,
+and analyze data. The researcher also takes steps to remain as objective as possible
+throughout the project.
+
+Open-mindedness, The researcher shows willingness to modify hypotheses and interpre-
+tations when newly acquired data conflict with previously collected data.
+
+Completeness, The researcher depicts the object of study in all its complexity. The re-
+searcher spends sufficient time in the field to understand all the nuances of the phe-
+nomenon; describes the physical setting, behaviors, and perceptions of the participants;
+and gives readers a total, multifaceted picture of the phenomenon (ie., thick description).
+
+=== p-24.pgm
+Chapter 7 Qualitative Research {55
+
+6. Coberence, ‘The data yield consistent findings, such that the researcher can present a
+portrait chat “hangs together.” Multiple data sources converge onto consistent conclu-
+sions (triangulation), and any contradictions within the data are reconciled.
+
+7. Persuasiveness. The researcher presents logical arguments, and the weight of the evi-
+dence suggests one interpretation to the exclusion of others.
+
+8. Consensus. Other individuals, including the participants in the study and other schol-
+ars in the discipline, agree with che researcher's interpretations and explanations.
+
+9. Usefulness, The project yields conclusions that promote better understanding of the
+phenomenon, enable more accurate predictions about future events, or lead to interven-
+tions that enhance the quality of life.
+
+PRACTICAL APPLICATION EVALUATING A QUALITATIVE STUDY
+
+Drawing from the preceding criteria, as well as from guidelines presented by Good (1993), we
+offer the following checklist to help you evaluace either a proposal or a final report for a qualita-
+tive research project.
+
+@/ CHECKLIST
+EVALUATING QUALITATIVE RESEARCH STUDIES
+METHODS
+YES NO
+
+-—_—_L. Is the context/setting of the study adequately described?
+
+——— 2. Are techniques for data collection appropriate for the research
+problem? Are they thoroughly and precisely described?
+
+—— 3. Are multiple data sources used? —_——
+
+4. Are sufficient data collected from a variety of participants over
+an appropriate length of time? — —_—
+
+5. Are criteria for the selection of participants, informants, or
+materials presented? Is the sample described in sufficient detail?
+
+—_— 6, Are the roles of the researcher(s) and participants made clear?
+
+—_— _ 7. Does the researcher identify any assumptions, beliefs, values,
+or biases that might influence data collection or analysis?
+
+FINDINGS AND INTERPRETATIONS
+
+—_— _ 8. Is the data analysis appropriate for che research question,
+methodology, and theoretical framework?
+
+—_—- 9, Are data analysis techniques explicitly described?
+
+—_— 10. Do data analysis techniques allow for revision and reinterpretation
+as new data come to light?
+
+——— 11. Is triangulation of the various data sources addressed? — —_
+
+—__— 12. Ifused, are tables, figures, and other graphics easy to read and
+interpret? Do they enhance the reader's ability to understand the study?
+
+—__— 13. Are sufficient data reported to support the conclusions drawn?
+
+—— ‘V4. Are any irrelevant and unnecessary data reported? If so, what
+should be deleted?
+
+——— 15. Are discrepant data discussed and reconciled? — —_
+
+—_..._-:16, Have the setting and observations been sufficiently described to
+
+present a convincing case? — —_
+
+=== p-25.pgm
+156 Part Ill Qualitative Research Methodologies
+
+17. Are participant “voices” used to support the assertions and
+present multiple perspectives? —
+
+—— 18. Is the report detailed enough that the findings can be compared
+
+to other studies in other contexts? we
+———- 19. Is the discussion congruent with the research question and
+
+rationale for the study? ee
+——~ 20. Are implications for theory and/or practice discussed? —— —_
+——-— 21. Have other scholars in the field reviewed the proposal or report?
+
+If so, do they agree that che approach, methodology, and
+
+conclusions are appropriate? —
+——— 22. Have participants in the project read the report? Do they agree
+with ics findings? —
+
+WRITING STYLE
+——— 23. Is the writing style (e.g., expository, narrative) appropriate for
+
+the study? —
+—_ 24. Ifa narrative is used, are the stories understandable? Are
+
+they authentic? — —_
+—— 25. Is the writing style concise? Is the argument clear? —
+
+——— 26. Are the writer's arguments logical and persuasive?
+
+A SAMPLE DISSERTATION
+
+As an illustration of how the methodology of a qualitative research study might look, we pres-
+ent excerpts from Robin Smith's doctoral dissertation conducted at Syracuse University (Smith,
+1999). The study was a multiple case study that also incorporated elements of grounded theory
+research and content analysis.
+The study focused on five high school students who had significant intellectual disabilities.
+In particular, it examined the nature of the students’ involvement and participation in high
+es Now go to our school classrooms. It looked, too, at teachers’ perceptions and interpretations of the students’ dis-
+Website Companion Website at abilities and academic performance.
+The dissertation’s “Method” chapter begins with an overview of the research strategies used
+
+hetp://www.prenhall com/Jeedy to . . oe. . yo
+assess your understanding of and a rationale for selecting the individuals to be studied. It then presents more specific infor-
+
+chapter content and to complete mation about each of the five students: Gerald, ‘Irish, Nick, Tyrone, and Abe. We pick up the
+the projects chat will help you chapter at the point where it begins a discussion of data collection. As we have done in preced-
+learn how to conduct research. ing chapters of this book, we present excerpts on the left and a running commentary on the right.
+
+Data Collection Processes
+
+Data gained in the varied academic settings of the five students assisted in
+understanding the patterns of academic participation and the meanings and relationships of
+
+the five students regarding their academic participation in high school. | gathered data from
+
+the following sources:
+
+=== p-26.pgm
+Chapter 7 Qualitative Research
+
+Observations
+
+Over three school semesters, | conducted observations of five high schoo! students who
+were attending high school and enrolled in at least one academic subject in the general high
+school curriculum. These observations totaled 52 visits ranging in length .. . the shortest was
+15 minutes ... the Jongest, 6 hours. [The author continues with a detailed discussion of
+
+the kinds of observations made and the circumstances in which she made them.]
+
+Conversations and Interviews
+
+| had conversations and interviews with aduits involved and concerned with the students,
+such as general and special education teachers, assistants, and parents. | recorded and
+described these conversations in fieid notes and transcriptions.
+
+The semi-structured interviews with the parents of each student included the following
+
+kinds of questions:
+
+i Tell me about the history of your child’s schooling.
+
+What are the child's strengths? That is, what is he or she good at?
+
+Where does it get hard for the student?
+
+How does he or she like high school? How can you tell?
+
+What do you see your child learning?
+
+What are your goais and dreams for your child?
+
+What else should | know about your child to better understand what is happening
+
+~ QOS WN
+
+for him or her in school?
+
+| conducted similar interviews with the special education teachers, which included
+discussion of their educational goals for the student. | conducted one formal interview with
+each special education teacher, with further interviews as necessary to enhance my
+understanding of my data. These other interviews were often in the form of brief conversations
+during or in between class, interviews by appointment, and phone conversations.
+
+| also conducted interviews with the general education teachers in the form of formal,
+informal, or brief conversations that fit into the teachers’ schedules... . | also had some
+conversations with the general education teachers by staying a few minutes after class and
+asking them questions about what | had observed that day or how they thought the
+student was doing...
+
+| taped and had transcribed in-depth interviews, and | embedded observer comments in
+the transcribed text as | reviewed it. | wrote down informal conversations as soon as possible,
+and when possible, wrote during the conversations according to the comfort level of the
+participants with note taking. | used a Hewlett Packard 200LX-palmtop computer, which
+enabled me to take legible and detailed notes and add more detail soon after an observation.
+
+Official Records and Documents
+Official records and documents were another source of information. At the very end of my
+
+study | went to the district office of special education, which kept the official records of ail five
+of the students. | looked in each file to learn what | could about the students’ grades and
+
+progress reports, along with the professional assessments and recommendations regarding
+
+the students’ schooling. | took notes on my hand-held computer and read long quotes into
+
+Comments
+
+Here the authar provides information akout the
+amount of time she spent in the field. Her
+observations vavied considerably in duration
+depending on the situetion; we ave more apt to see
+such flexibility in a qualitative study than in a
+quetintitalive one.
+
+The interviews were presumably structured in
+this manner so thet similav kinds of information
+would be obtained about each child.
+
+The author used follow-up unstructured
+interviaws to gether additional information as
+needed. This strategy ts consistent with a
+grounded theory approach, in which the
+researcher moves back and forth between data
+collection and dati analysis.
+
+The author used ancdiotapes and transcriptions to
+capture the details of in-depth interviews; she also
+zerate nates about shorter, move informetl
+conversations as soon after they took place as
+possible, The phrase “according to the comfort
+level of the participants with note taking” might
+have been better worded as “to the extent that
+participants felt comfortable with my note
+taking.” However, the phrase reflects an
+appropriate sewsitivity about taking notes oly
+when it did not make a participant feel nrecsy.
+And notice the euthor’s use of a small computer to
+facilitate data collection!
+
+Why did the author wait yatil the end to look
+at school records and documents? Later in thix
+excerpt you will see her veason: She was worried
+thet early knowledge of these records would
+bias her interpretations of what she observed in
+the classrovin.
+
+=== p-27.pgm
+158 Part Il
+
+my tape recorder for later reference and transcription. | took notes on students’ work in class
+and from some student work | found in the files, and collected samples of their work where
+possible.
+
+Finaily, | relied heavily on very detailed field notes. At first | wrote everything | saw. As |
+narrowed my focus | consistently included the students’ interactions with adults and peers,
+their reactions to what was going on, and what other students were doing at the same time.
+Describing interactions of the nonspeaking students was challenging; due to the crowded
+conditions of several of the general education classes and my being in a wheelchair, | was
+not always able to be close enough to the student to observe facia! expressions.
+Fortunately, each student was accessible to me most of the time, especially when | was well
+into the study and a couple of sympathetic teachers invited the student to sit where | could
+be close by. Thus many of my observations were able to include whispered dialogue
+
+between the student and support person heiping with an assignment.
+
+Coding and Analysis
+. As | coliected and analyzed data from preliminary observations, { found issues to explore
+... questions arose that created a need for further observing or interviewing. Using the
+constant comparative method of analysis (Glaser & Strauss, 1967), | collected data, looked for
+emerging themes and recurrent events, categorized them, and reevaluated my themes and
+categories. As | collected more data, | wrote analytic memos about my data, and reevaluated
+my previous theories as | compared old data with new (Bogdan & Biklen, 1992, pp. 72-75).
+
+The themes of academic engagement, generated by my pilot study, continued to expand in
+
+depth and breadth, and they generated more themes that guided the development of my study.
+
+For example, Nick, one of the students | observed, sat with his assistant in the last row
+by the door, separated by another row of desks from the class; he seemed an observer in
+class lectures and discussions, When his assistant supported him to participate in hands-on
+activities, the assistant did the task for the student. The educators in the room said to me,
+“He doesn’t understand much of what's going on,” and they did not expect him to benefit
+from the actual curriculum content ("He's not getting much out of it.”). In contrast, Trish, a
+student with even less physical coordination and verbal expression, followed a full academic
+schedule, and many of her teachers considered her to be involved, interested, and learning.
+This led me to took for signs of expectations of the student and how people evaluated the
+
+students, Thus, early data codes such as “expectation,” “perception,” and “assessment” led
+to a chapter regarding expectations and another regarding types of assessments
+
+| used O.S.R. Nudist (QSR-NUD*IST, 1995) to code my data. This program enabled me
+to identify text segments in various ways, including participants’ names and roies, as well as
+assigned categories such as “engaged,” “disengaged,” and “academics,” that resulted in 98
+data codes. A few of these original codes survived my ongoing revisions and collapsing of
+categories to my final analysis. | printed categories out in groups and coded them again by
+hand, testing new coding categories by merging several categories and reexamining the
+data. For example, many of the text segments that | had labeled “expectation” evolved into
+“assessment.” Once | had determined that assessment was an important category, |
+subdivided it into “formal,” “informal,” and “professional,” each with its own set of
+
+categories which are explained in my data chapter, “Patterns of Assessment.”. . . Further
+
+hand coding yielded the categories ! finally used in the chapter on “participation.”.
+
+facilitate data eo
+
+Qualitative Research Methodologies
+
+This narrowing of focus as the stuady proceeds
+is frequently found in quelitative research.
+
+Notice how the author is looking for
+nonverbal as well as verbal informetion.
+Notice, tov, how cooperative participants (in
+this case, some “sympathetic teachers”) can
+
+The constant comparative method 7s
+central to grounded theory research,
+
+Here we see that the author conducted an
+earlier pilot study—something we urge any
+beginning researcher to do. particularly when
+planning @ qualitative study,
+
+Notice the author's attention to Nick’s
+
+physical distance from other stucdents—a clear,
+nonverbal indicator that Nick is essentially a
+nonparticipant, an outsider, in this classroom.
+
+The ability to contrast one situation with
+another is a key advantage of a multiple case
+study.
+
+Here we see open coding, the first step in
+data analysis in a grounded theary stidy.
+
+NUD®*IST is a computer database program
+especially suited for data collection in
+qualitative research,
+
+Here data analysis bas moved on to axial
+coding, where the author is vefining ber
+categories and their interconnections,
+
+=== p-28.pgm
+Chapter 7 Qualitative Research
+
+[The author continues the discussion of data coding and other issues and then turns to the
+
+subject of values. }
+
+Exposing Researcher Values
+
+During this research | have continuously inspected my expectations and values as a
+continuing reminder of the role that values have in inquiry... . Ongoing self-reflection in
+memos and discussions with mentors throughout the course of the study helped me identify
+and account for the interference of my assumptions in my study. ... For example, sometimes
+I was tempted to express findings about expectations in cause and effect terms. ...
+
+| expose my values in my narrative as playing a significant role in my inquiry. In sharing
+my values in the introduction, and further here, | have attempted to take them into account
+as | share my data and analysis. For example, as a disability rignts advocate, | have hoped
+that my research regarding students with disabilities would be a contribution toward
+achieving equality and full integration of people with disabilities. | remained aware of my
+bias against the self-contained setting, where four of the students in the study were based,
+in order to see what might actuatly benefit the students in that setting. | am aware that my
+bias is related to my advocacy stance against segregation and to the negative accounts of
+friends who have experienced segregated special education. | also had a prejudice against
+professional assessments along with the likelihood ... that | might be influenced by the
+contents if | read them early in the study. To counter inappropriate influence of this
+prejudice, | read the assessments at the end of my study and took a class in how to
+administer psychoeducational assessments. .. .
+
+As | listened to my informants, | was aware of my own assumption that students benefit
+from academic inclusion and that all students have the right to attain knowledge .. . for my
+observations and interviews, | kept an open mind to the notion that special education
+settings do not preclude learning, may even enhance it, and that observing the special
+education academic experiences could also inform me about student engagement and how
+
+they [students] participated in the academic activities
+
+Leaving the Field
+
+The process of leaving the field was gradual. | was learning less and less from observations
+by the end of spring. Completing ceasing the first school year observation was precipitated by
+the beginning of the university summer session and my assignment to spend all day in a
+suburban school as a student teacher. | was assigned to Trish’s summer school class the
+second summer session and took notes on that experience. | visited her twice in the fall but
+was excluded from her general education classes due to overcrowding. Also in the fall, | spent
+two days with Tyrone. ... By then | had been analyzing data and felt the main thing lacking
+was the assessment of material from official records. Waiting until the following summer to
+look into the records proved wise, as | was able to find them a rich source of data. | actualy
+eased my way out of the field (Bogdan & Biklen, 1992, pp. 104~—105) rather than leaving,
+keeping contacts with many of my informants and calling to find out what is going on with a
+
+student or to clarify a question.
+
+In this section, the author reveals her biases
+and the strategies she used to counteract those
+biases. Regular conversations with her
+university advisor and others helped ber
+identify assumptions she didn't initially
+realize she was making.
+
+Here the author describes her bias in favor of
+inclusion, where students with disabilities
+learn in general education classrooms
+alongside their nondtsabled peers, vather than
+self-contained classrooms, i” which
+students with disabilities are segregated from
+nondisabled students,
+
+Here we discover why the author waited until
+the end of her study to look at school records.
+
+Here the author is looking for disconfirming
+evidence, one effective strategy for minimizing
+the influence of a researcher's biases on data
+interpretation.
+
+In grounded theory terminology, the author
+has probably saturated her categories at this
+point: Any additional information is
+shedding little ov no new light on the subject
+matter,
+
+Notice that the author didn't just
+“disappear” from the scene. Instead, she
+continued to maintain contact with her
+participants after her research was completed.
+
+NOTE. Erom Academic Engagement of High School Students with Significant Disabilities: A Competence-Oriented Interpretation (pp. 18~30) by R. M. Smith, 1999, unpublished
+doctoral dissertation, Syracuse University, Syracuse, New York. Reprinted with permission.
+
+=== p-29.pgm
+160 Part Il
+
+FOR FURTHER READING
+
+Qualitative Research Methodologies
+
+Agar, M. H. (1980). The professional stranger: An informal introduction to
+ethnography. San Diego: Academic Press.
+
+Bernard, H. R. (1999). Social research methods: Qualitative and quantitative
+approaches. Thousand Oaks, CA: Sage.
+
+Chandler, S. (Ed.), (1992). Qualitative issues in educational research.
+Theory into Practice, 31, 87-186.
+
+Coffey, A., & Atkinson, P. (1996). Making sense of qualitative data:
+Complementary research strategies. Thousand Oaks, CA: Sage.
+
+Creswell, J. W. (1998). Qualitative inquiry and research design: Choosing
+among five traditions. Thousand Oaks, CA: Sage.
+
+Creswell, J. W. (2002). Educational research: Planning, conducting, and
+evaluating quantitative and qualitative research. Upper Saddle River,
+NJ: Merrill/Prentice Hall
+
+Denzin, N. K., & Lincoln, Y. S. (Eds.). (2000). Handbook of qualitative
+research (2nd ed.). Thousand Oaks, CA: Sage.
+
+Edyburn, D. L. (1999). The electronic scholar: Enhancing research productivity
+with technology. Upper Saddle River, NJ: Merrill/Prentice Hall.
+
+Eisner, E, W. (1998). The enlightened eye: Qualitative inquiry and the
+enhancement of educational practice. Upper Saddle River, NJ: Prentice Hall.
+
+Fetterman, D, M. (1989). Ethnography: Step by step. Thousand Oaks,
+CA: Sage.
+
+Fielding, N. G., & Lee, R. M. (Eds.). (1998). Computer analysis and
+qualitative research. Thousand Oaks, CA: Sage.
+
+Glaser, B. (1992). Basics of grounded theory analysis. Mill Valley, CA:
+Sociology Press.
+
+Hammersley, M., & Atkinson, P. (1995). Erbnography: Principles in practice
+(2nd ed.). New York: Routledge.
+
+Hatch, A. J. (1995). Qualitative research in early childhood settings. New
+York: Praeger.
+
+Hutchinson, S. (1988). Education and grounded theory, In
+R.R. Sherman & R. B. Webb (Eds.), Qualitative research in education:
+Focus and methods (pp. 123-140). London: Falmer.
+
+Jorgensen, D. L. (1989). Participant observation: A methodology for human
+studies. Thousand Oaks, CA: Sage.
+
+Kvale, S. (1996). InterViews: An introduction to qualitative research
+interviewing. Thousand Oaks, CA: Sage.
+
+Lather, P. (1991). Getting smart: Feminist research and pedagogy within the
+postmodern. New York: Routledge.
+
+Lincoln, Y. S., & Guba, E. G. (1985). Naturalistic inquiry. Thousand
+Oaks, CA: Sage.
+
+Locke, L. B. (1989). Qualitative research as a form of scientific inquiry in
+sport and physical education. Research Quarterly for Exercise and Sport,
+60, 1-20.
+
+Meloy, J. M. (1994). Weiting the qualitative dissertation: Understanding by
+doing. Hillsdale, NJ: Erlbaum,
+
+Merriam, S. B. (1988). Case study research in education: A qualitative
+approach. San Francisco: Jossey-Bass.
+
+Merriam, S. B. (1995). What can you tell from an N of 1? Issues of
+validity and reliability in qualitative research. PAACE Journal of
+Lifelong Learning, 4, 51-60.
+
+Miles, M. B., & Huberman, A. M. (1994). Qualitative data analysis (2nd
+ed.). Thousand Oaks, CA: Sage.
+
+Morgan, D. L. (1998). The focus group guidebook. Thousand Oaks, CA: Sage.
+
+Mortis, D. (1994). Guidelines for writing a qualitative research report.
+Chicago: American Marketing Association.
+
+Morse, J. M., & Field, P. A. (1995), Qualitative research methods. Thousand
+Oaks, CA: Sage.
+
+Moustakas, C, (1994). Phenomenological research methods, Thousand Oaks,
+CA: Sage.
+
+Muohall, P. L., & Boyd, C. O. (1993). Nursing research: A qualitative
+perspective. New York: National League for Nursing.
+
+Peshkin, A. (1988). Understanding complexicy: A gift of qualitative
+research. Anthropology and Education Quarterly, 19, 416-424. '
+
+Polkinghorne, D. E. (1989). Phenomenological research methods. In
+R.S. Valle & S. Halling (Eds.), Existential-phenomenclogical perspectives
+in psychology (pp. 41-60). New York: Plenum.
+
+Richardson, J. T. E. (1999). The concepts and methods of
+phenomenological research. Review of Educational Research, 69, 53-82.
+
+Schram, T. H. (2003). Conceptualizing qualitative inquiry: Mindword for
+fieldwork in education and the social sciences. Upper Saddle River, NJ:
+Merrill/Prentice Hall.
+
+Shank, G. D. (2002). Qualitative research: A personal skills approach. Upper
+Saddle River, NJ: Merrill/Prentice Hall.
+
+Smith, M, L. (1987). Publishing qualitative research. American
+Educational Research Journal, 24, 173-183.
+
+Stake, R. (1995). The art of case study research. Thousand Oaks, CA: Sage.
+
+Strauss, A., & Corbin, J. (1990). Basics of qualitative research: Grounded
+theory procedures and techniques. Thousand Oaks, CA: Sage.
+
+Strauss, A., & Corbin, J. (1994). Grounded theory methodology: An
+overview. In N. Denzin & Y. Lincoln (Eds.), Handbook of qualitative
+research (pp. 273-285). Thousand Oaks, CA: Sage.
+
+Strauss, A., & Corbin, J. (1998). Basics of qualitative research: Techniques
+and procedures for developing grounded theory (2nd ed.). Thousand Oaks,
+CA: Sage.
+
+Tashakkori, A., & Teddlie, C. (1998). Mixed methodology: Combining
+qualitative and quantitative approaches. Thousand Oaks, CA: Sage
+
+Weaver, A., & Atkinson, P. (1994). Microcomputing and qualitative data
+analysts. Aldershot, UK: Avebury.
+
+Weaver, A., & Atkinson, P. (1996). From coding to hypertext. In
+R. G. Burgess (Ed.), Using computers in qualitative research (pp.
+141-168), Greenwich, CT: JAIL.
+
+Weitzman, EB. A., & Miles, M. B. (1995). Computer programs for qualitative
+data analysis. Thousand Oaks: Sage.
+
+Wolcott, H. E (1994). Transforming qualitative data: Description, analysis,
+and interpretation. Thousand Oaks, CA: Sage.
+
+Yin, R. K. (1989). Case study research: Design and method. Thousand Oaks,
+CA: Sage.
+

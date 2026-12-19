@@ -1,0 +1,15 @@
+# A2 decisions log
+
+Every decision the author makes, with the date, the options considered and the reason, so later sessions do not ask again and the method section can state them. Claude records a default it chose as "default (author may change)".
+
+| Date | Decision | Options considered | Reason | Decided by |
+|---|---|---|---|---|
+| 19 December 2026 | Page size A4 | US Letter (report-instructions `formatting.md`) | Author's standing preference | Author |
+| 19 December 2026 | Referencing APA 7th, Australian spelling | RMIT Harvard (author default) | Rubric and FAQs require APA 7 for all psychology assignments | Brief |
+| 19 December 2026 | FAQs (2026) win over the rubric where they conflict | Rubric (headed 2025, topic 'discrimination') | FAQs are newer and name the 2026 topic (recovery from mental illness); rubric discrimination wording is read as 'recovery' in the Discussion implications point | Default (author may change) |
+| 19 December 2026 | No participation/Qualtrics code on the title page | Rubric row 'Inclusion of code from Qualtrics, 10 marks' | FAQs: 'There is no participation code for this assignment'. Report = 40 marks (Abstract 5, Intro 5, Method 5, Results 10, Discussion 10, References 5) + folder 10. Confirm with tutor | Default (author may change) |
+| 19 December 2026 | Evidence folder: produce the 2 required files; add the 3 FAQ files if the tutor confirms | Two files (requirement doc) vs five files (FAQs) | Requirement doc gives the marks (5% each); FAQ list costs little extra since the work exists anyway | Open: ask tutor |
+| 19 December 2026 | Third person, past tense | First person (allowed by FAQs) | Author's standing preference; both comply with APA 7 | Default (author may change) |
+| 19 December 2026 | Word count: abstract and all subheadings count; title page and references do not; quotes and case citations count | - | FAQs and rubric | Brief |
+| 19 December 2026 | Case numbering and citation form | Cases are unnumbered in the PDF (only 'Case Study 7: Tess' Story' is labelled). Options: number cases by order of appearance; use first name only; use the hyphen form Name-case-page-para-line | Needs one convention before coding starts | Open: author |
+| 19 December 2026 | Author identity | - | Taken from the A1 file in the package (Vu Anh My, s4198378); confirm | Open: author |

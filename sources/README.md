@@ -1,0 +1,1 @@
+One plain-text extract per source (.txt), PDF beside it. Leedy_Ormrod_2005.txt and Morgan_1998.txt are OCR extracts of scanned course readings: check page numbers and any quoted wording against the PDF.
