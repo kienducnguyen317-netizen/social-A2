@@ -7,7 +7,8 @@ Deliverables: Lab report (.docx, APA 7) and a coding evidence folder (grounded t
 - [ ] Page size A4 on every section
 - [ ] Word count from the .docx (counted the brief's way): ___ of 2000; the same number is on the cover
 - [ ] Every in-text citation has a reference entry, and every entry is cited; years match
-- [ ] No open markers (`[TO FILL`, `[EVIDENCE NEEDED`, `[SOURCE NOT READ`, `TODO`)
+- [ ] Canvas URL of the case file in Materials (was `[TO CONFIRM: Canvas URL]`)
+- [ ] No open markers (`[TO FILL`, `[TO CONFIRM`, `[EVIDENCE NEEDED`, `[SOURCE NOT READ`, `TODO`)
 - [ ] Every Table, Figure, Section and Appendix pointer resolves
 - [ ] Every case quote matches the PDF and carries name, case, page, paragraph, line; at least one quote per cited case
 - [ ] Results: no literature, theory or statistics; Discussion: no direct case quotes

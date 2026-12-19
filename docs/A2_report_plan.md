@@ -60,7 +60,7 @@ Heaviest criteria for depth: Results and Discussion (20 of 40 report marks).
 | 10 | Intro: importance of qualitative methodology (references) | Participants define recovery in their own terms, unanticipated factors can surface, and lived experience is treated as expertise. | Introduction, paragraph 2 |
 | 11 | Intro: aim | "The aim of the current study was to understand the experiences of recovery from mental illness." | Introduction, last sentence |
 | 12 | Method, Participants: selection strategy and number of cases analysed | Cases were selected at random from the class set [default; author to confirm, decisions log]; no inclusion or exclusion criteria were applied; [N] cases were analysed. | Participants |
-| 13 | Method, Materials: case material and URL | Case material came from a class set of written recovery narratives: [Canvas URL, author to paste]. | Materials |
+| 13 | Method, Materials: case material and URL | Case material came from a class set of written recovery narratives: [TO CONFIRM: Canvas URL of the case file, author to supply later]. | Materials |
 | 14 | Method, Procedure: inductive reasoning, coding, quotes, Grounded Theory (references) | Grounded Theory (Leedy & Ormrod, 2005) was used: open coding of each case, axial coding into categories, selective coding into a core theme; no prior theory or question set guided coding; quotes were recorded with name, case, page, paragraph and line. | Procedure |
 | 15 | Method, Procedure: data saturation defined and how determined (reference) | Saturation is the point at which further cases add no new codes; reading stopped when [k] consecutive cases only confirmed existing codes. [EVIDENCE NEEDED: saturation reference, read in full] | Procedure, last sentences |
 | 16 | Results: one sentence on case selection | As stated in BQ12, in one sentence. | Results, sentence 1 |
@@ -140,7 +140,7 @@ RMIT Harvard → APA 7; US Letter and numbered coloured headings → A4 APA head
 ## 8. Open decisions before drafting
 1. Case selection strategy: random selection with a number generator (recommended: the case file asks students not to read cases in order) or reading from the start of the file.
 2. Case numbering: cases are unnumbered except "Case Study 7"; recommend numbering by order of appearance in the file and recording the case-to-page index in evidence-folder/.
-3. Canvas URL for Materials.
+3. Canvas URL for Materials: to be confirmed later by the author (placeholder `[TO CONFIRM: Canvas URL]`; must be replaced before submission).
 4. Tutor name for the title page.
 
 ## 9. Genre model (exemplar review, R31)

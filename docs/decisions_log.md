@@ -14,4 +14,4 @@ Every decision the author makes, with the date, the options considered and the r
 | 19 December 2026 | Case numbering and citation form | Cases are unnumbered in the PDF (only 'Case Study 7: Tess' Story' is labelled). Options: number cases by order of appearance; use first name only; use the hyphen form Name-case-page-para-line | Needs one convention before coding starts | Open: author |
 | 19 December 2026 | Author identity: Vu Anh My, s4198378 | - | Confirmed by author | Author |
 | 19 December 2026 | Claude may help with case coding and the evidence folder | Author-only coding | Lecturer confirmed to the author; codes must trace to exact case text and record the real order of the work | Author (lecturer approval) |
-| 19 December 2026 | Canvas link for Materials confirmed by author | - | Author to paste the exact URL into the plan (Method, Materials) | Author |
+| 19 December 2026 | Canvas link for Materials: to be confirmed later | - | Author will copy the case-file URL from Canvas (Assignment 2.2 page; form https://rmit.instructure.com/courses/<id>/files/<id>?wrap=1) before drafting Materials. Placeholder [TO CONFIRM: Canvas URL] until then | Open: author |
