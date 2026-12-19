@@ -16,8 +16,7 @@ As at 19 December 2026. Due [TO FILL: due date and time as posted on Canvas].
 | Word file | Not built |
 
 ## Author to do now
-1. Tutor name, due date and submission attempts (Canvas); case-file Canvas URL (to be confirmed later; placeholder in plan).
-2. Decide case selection (random, recommended) and numbering (order of appearance, recommended): plan Section 8.
+1. Due date and submission attempts (Canvas); case-file Canvas URL (to be confirmed later; placeholder in plan).
 3. Ask the tutor: two-file or five-file evidence folder; that no participation code is needed.
 
 ## Next session (start here)

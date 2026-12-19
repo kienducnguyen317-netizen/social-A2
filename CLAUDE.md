@@ -1,6 +1,6 @@
 # A2 Qualitative Lab Report: Processes of Recovery from the Perspective of People Experiencing Mental Illness: project instructions
 
-Author: Vu Anh My (s4198378). Course: BESC1186 Social Psychology (RMIT Vietnam (Hanoi campus)). Individual, 50% (40% lab report + 10% coding evidence folder). Due [TO FILL: due date and time as posted on Canvas]. Coordinator: Merv Jackson; tutor [TO FILL: tutor name]. Submission: Lab report (.docx, APA 7) and a coding evidence folder (grounded theory analysis + lab report plan; FAQs also list outline/mind map, research log and dated rough draft); [TO FILL: check Canvas] attempt(s).
+Author: Vu Anh My (s4198378). Course: BESC1186 Social Psychology (RMIT Vietnam (Hanoi campus)). Individual, 50% (40% lab report + 10% coding evidence folder). Due [TO FILL: due date and time as posted on Canvas]. Coordinator: Merv Jackson; tutor Dr Rahul Sambaraju. Submission: Lab report (.docx, APA 7) and a coding evidence folder (grounded theory analysis + lab report plan; FAQs also list outline/mind map, research log and dated rough draft); [TO FILL: check Canvas] attempt(s).
 
 Keep this file short and stable: rules, locked facts and pointers. **Where the work stands lives in `STATUS.md` and `draft/A2_notes.md`, not here**, because every session loads this file whole and a dated log here grows into thousands of words.
 
@@ -25,7 +25,8 @@ Load the `report-instructions` skill at the start of every report task and apply
 ## Locked facts (one value everywhere)
 - Topic: the process of recovery from the perspective of people experiencing mental illness. Aim stays broad (e.g. "to understand the experiences of recovery from mental illness"); no specific disorder named in the Introduction or aim.
 - Method: Grounded Theory (Leedy & Ormrod, 2005) with inductive reasoning; open, axial, selective coding; data saturation (cite a source, e.g. Guest et al., 2006, once verified).
-- Case selection order, case numbering convention, cases analysed, saturation point, the theme(s): [locked after Stage 3, coding].
+- Case selection: random, by a random number generator over the case numbers; no inclusion or exclusion criteria. Case numbering: by order of appearance in the file (Case 1 = first story); the case-to-page index lives in File 1 of the evidence folder and is fixed before coding starts.
+- Cases analysed, reading order, saturation point, the theme(s): [locked after Stage 3, coding].
 - (Add further facts as the plan locks them: citation keys, the proposed quantitative tool. Change a locked fact only on new evidence, and update the plan in the same commit.)
 
 ## Constraints
