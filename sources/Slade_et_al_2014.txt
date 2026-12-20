@@ -1,0 +1,978 @@
+
+=== PDF PAGE 1 ===
+SPECIAL ARTICLE
+Uses and abuses of recovery: implementing
+recovery-oriented practices in mental health systems
+MIKE SLADE1,M ICHAELA AMERING2,M ARIANNE FARKAS3,B RIDGET HAMILTON4,M ARY O’HAGAN5,
+GRAHAM PANTHER6,R ACHEL PERKINS7,G EOFF SHEPHERD7,S AMSON TSE8,R OB WHITLEY9
+1King’s College London, Health Service and Population Research Department, Institute of Psychiatry, Denmark Hill, London SE5 8AF, UK; 2Department of
+Psychiatry and Psychotherapy, Medical University of Vienna, Austria; 3Center for Psychiatric Rehabilitation, Boston University, West Boston, MA 02215, USA;
+4University of Melbourne, School of Health Sciences, Parkville, Melbourne 3010, Australia;5Education House, Wellington, New Zealand; 6Redpanther Research,
+Auckland, New Zealand; 7Centre for Mental Health, Maya House, London, UK; 8Department of Social Work and Social Administration, University of Hong
+Kong, Hong Kong; 9Douglas Hospital Research Centre, McGill University, Montreal, Canada
+An understanding of recovery as a personal and subjective experience has emerged within mental health systems. This meaning of recovery
+now underpins mental health policy in many countries. Developing a focus on this type of recovery will involve transformation within men-
+tal health systems. Human systems do not easily transform. In this paper, we identify seven mis-uses (“abuses”) of the concept of recovery:
+recovery is the latest model; recovery does not apply to “my” patients; services can make people recover through effective treatment; compul-
+sory detention and treatment aid recovery; a recovery orientation means closing services; recovery is about making people independent and
+normal; and contributing to society happens only after the person is recovered. We then identify ten empirically-validated interventions
+which support recovery, by targeting key recovery processes of connectedness, hope, identity, meaning and empowerment (the CHIME frame-
+work). The ten interventions are peer support workers, advance directives, wellness recovery action planning, illness management and recov-
+ery, REFOCUS, strengths model, recovery colleges or recovery education programs, individual placement and support, supported housing,
+and mental health trialogues. Finally, three scientiﬁc challenges are identiﬁed: broadening cultural understandings of recovery, implementing
+organizational transformation, and promoting citizenship.
+Key words: Recovery, mental health services, peer support workers, advance directives, wellness recovery action planning, individual placement
+and support, supported housing, mental health trialogues,organizational transformation, promoting citizenship
+(World Psychiatry 2014;13:12–20)
+Understanding recovery as a return to symptom-free nor-
+mality has been challenged in mental health services. People
+personally affected by mental illness have become increas-
+ingly vocal in communicating what helps in moving beyond
+the role of “patient”. Recovery has been deﬁned as “a deeply
+personal, unique process of changing one’s attitudes, values,
+feelings, goals, skills, and/or roles” and “a way of living a sat-
+isfying, hopeful, and contributing life even within the limita-
+tions caused by illness” (1). This deﬁnition underpins men-
+tal health policy in the Anglophone world (2-6) and else-
+where (7).
+At its heart, personal recovery is a subjective experience
+(8). There may be overlap between individuals, but there
+will be many subjective deﬁnitions of recovery, not least
+because the individual’s understanding of his/her own
+recovery may change over time. Despite the policy consen-
+sus, it has proved challenging to develop a recovery orienta-
+tion in mental health services which gives primacy to the
+individual’s understanding. Indeed, some commentators
+suggest the concept has been “hijacked” (9) by professionals.
+This paper sets out some recovery mis-uses (“abuses”)
+and empirically supported pro-recovery approaches (“uses”).
+The authors comprise international experts from seven
+countries, and span lived experience (i.e. personal experi-
+ence of mental ill-health), researcher, policy-maker and
+clinical perspectives.
+We identify seven abuses of the concept of “recovery”.
+ABUSE 1. RECOVERY IS THE LATEST MODEL
+With the spreading of the international movement to-
+wards recovery-oriented mental health services, organiza-
+tions are increasingly trying to implement recovery-oriented
+practices.
+Some organizations hire peers as a concrete manifesta-
+tion of a recovery orientation. For example, thirteen states
+in the USA have committed to hire peers, and organizations
+in those states are now able to receive reimbursement for
+peer support services through a national insurance plan
+(10).
+While consistent with recovery practice values (11), sim-
+ply adding peers to the workforce of a mental health organi-
+zation does not, by itself, create the paradigm shift needed.
+Indeed, a lack of organizational commitment can under-
+mine the effectiveness of peer workers, if workers are disre-
+spected or marginalized, or if roles are entirely assimilated
+into generic or clinical case work (12).
+Implementing recovery-orient e dp r a c t i c es h o u l db ep e r s o n -
+centred and focus on helping individuals live a meaningful
+life (13), in contrast to setting clinical goals that are largely
+dictated by professionals (14). Shifting to practice that is
+built on equal partnership, hope-promoting and facilitating
+self-determination requires a transformation of services, prac-
+tices and the paradigm within which they are delivered.
+12 World Psychiatry 13:1 - February 2014
+
+=== PDF PAGE 2 ===
+ABUSE 2. RECOVERY DOES NOT APPLY TO “MY”
+PATIENTS
+The development of recovery ideology and practice has –
+like psychiatry – had a centre of gravity within psychosis.
+Some clinicians suggest that recovery as an approach is not
+relevant to the people they work with, because either the
+individuals are “too ill” or they do not have a psychosis
+diagnosis.
+Neither stance is empirically defensible. Many pro-recovery
+interventions described in this paper are directly applica-
+ble to, and have been evaluated with, people in acute crisis.
+Similarly, empirical investigation of recovery has begun in
+many non-psychosis clinical populations (e.g., borderline
+personality disorder (15), forensic (16), eating disorders
+(17)) and various demographic groups (e.g., children (18),
+older adults (19), ethnic minorities (20)). Although the evi-
+dence base is less developed than in relation to psychosis,
+it is clear that recovery is at the least relevant to a wide
+range of clinical populations.
+ABUSE 3. SERVICES CAN MAKE PEOPLE RECOVER
+THROUGH EFFECTIVE TREATMENT
+Mental health professionals are often more accustomed
+to the clinical meaning of recovery than to personal recov-
+ery as it is understood by the recovery movement in mental
+health (1).
+In clinical recovery, professionals diagnose and treat with
+the aim of curing people or reducing their symptoms. A
+review of all epidemiological studies with greater than
+20-year follow-up showed that the majority of people with
+a diagnosis of schizophrenia attain clinical recovery (21),
+although the variance in this prevalence rate which is
+attributable to effective treatments is unknown. In person-
+al recovery, the person leads his/her own journey towards
+a meaningful life and valued roles (22).
+These two versions of recovery may be intertwined, but a
+person can experience one without the other. Traditionally,
+mental health services have been based upon either a clini-
+cal version of recovery or – at worst – a belief that recovery
+of any sort is not possible for many people. Mental health
+policy in many countries now requires services to build
+upon the personal version of recovery, and to give credence
+to the knowledge derived from lived experience of mental
+distress and recovery (23).
+To support personal recovery, mental health systems
+will need to shift away from a dominance of institutional
+responses, drug treatments and coercive interventions. The
+focus needs to be on fostering hope and a belief in people,
+supporting self-determination, ensuring access to a broad
+range of community oriented services (including housing,
+education, employment, peer support, recovery education,
+crisis support, support in everyday living, drug treatments,
+talking therapies and advocacy), and promoting social
+inclusion and human rights (24). Treatment may help per-
+sonal recovery, but it can also hinder it, especially if it is the
+dominant response and is associated with coercive practices.
+ABUSE 4. COMPULSORY DETENTION AND
+TREATMENT AID RECOVERY
+Compulsory treatment is promoted as an effective way to
+“take care” of individuals when they cannot take care of
+themselves. For example, in England, the introduction in
+2008 of community treatment orders (CTOs) was intended
+to reduce the number of individuals compulsorily detained
+in hospital. Despite 4,220 CTOs being made in 2011/12, the
+rates of compulsory admission have actually increased
+(from 44,093 in 2007/08 to 48,631 in 2011/12) (25).
+A systematic review of the literature on compulsory treat-
+ment orders found little evidence of effectiveness in terms of
+health service use, social functioning, mental state, quality
+of life or satisfaction with care (26). In addition, the review
+found that it would take 85 outpatient commitment orders
+to prevent one readmission, 27 to prevent one episode of
+homelessness and 238 to prevent one arrest.
+Compulsory treatment appears to be a broadly used inter-
+vention which recent evidence suggests is ineffective at
+reducing readmission (27). In addition, it works against the
+recovery goal of reclaiming a meaningful life – a process
+that is based on self-determination and respect for the indi-
+vidual as a citizen of society. Indeed, a study of 136 acute
+inpatient mental health units in England found that a focus
+on control (reduced access to medical staff, more use of
+security guards, poor ward structure) was associated with
+increased use of manual restraint and shows of force by staff
+(28).
+Many countries now fund initiatives to reduce the use of
+compulsion (29). For example, Norway has since 2006 had
+an a t i o n a la c t i o np l a nt or e d u c ec o e r c i o n( 3 0 ) .
+ABUSE 5. A RECOVERY ORIENTATION MEANS
+CLOSING SERVICES
+A recovery orientation is not a valid justiﬁcation for ser-
+vice cuts.
+It is reasonable to assume that a meaningful life is not
+lived within the boundaries of mental health services, and
+increased contact with non-mental health agencies and nat-
+ural forms of support are often seen by service users as more
+valuable than contact with formal services (31). Therefore, a
+gradual reduction in contact with formal mental health
+services, as part of a jointly agreed plan and with support to
+access natural community supports (friendships, peer con-
+tacts, community groups, employment, etc.), is likely to be
+helpful in supporting someone’s recovery.
+However, recovery is non-linear (32), and services have
+to be available to re-engage with people when needed.
+13
+ 20515545, 2014, 1, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/wps.20084 by Readcube (Labtiva Inc.), Wiley Online Library on [20/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+=== PDF PAGE 3 ===
+Ineffective services should of course be replaced, but as an
+issue related to the improvement of mental health service
+delivery, not a matter of implementing recovery-oriented
+services. Reductions in services cannot be justiﬁed on the
+basis of meeting the goal of being supportive of recovery.
+ABUSE 6. RECOVERY IS ABOUT MAKING PEOPLE
+INDEPENDENT AND NORMAL
+The clinical framework underpinning most mental health
+services locates problems of exclusion largely within the
+individual. Clinical endeavours, therefore, focus on chang-
+ing people through treatment (therapy, skills training, etc.),
+so that they “ﬁt in”, i.e., become “normal” and “independent”
+of support and services.
+But recovery is not about “getting better” or ceasing to
+need support – it is about “recovering a life”, the right to par-
+ticipate in all facets of civic and economic life as an equal cit-
+izen (33). This requires a framework predicated on a human
+rights and a social model of exclusion: “It is society that dis-
+ables people. It is attitudes, actions, assumptions – social,
+cultural and physical structures which disable by erecting
+barriers and imposing restrictions and options” (34).
+Inclusion and citizenship are not about “becoming nor-
+mal”, but creating inclusive communities that can accom-
+modate all of us. Not about “becoming independent”, but
+having the right to support and adjustments (in line with
+choices and aspirations) to ensure full and equal participa-
+tion and citizenship (35).
+The human rights of “persons with disabilities” – includ-
+ing those with mental health conditions – are outlined in
+the United Nations Convention on the Rights of Persons
+with Disabilities (36). These include the “right to live inde-
+pendently and to be included in the community” (Article
+19). A right is not contingent on “getting better” or living
+without support, and explicitly includes the right to access
+the “assistance necessary to support living and inclusion in
+the community, and to prevent isolation or segregation”.
+Participation and inclusion do not involve changing peo-
+ple to ﬁt in, but changing the world: “Having a psychiatric
+disability is, for many of us, simply a given. The real prob-
+lems exist in the form of barriers in the environment that
+prevent us from living, working and learning in environ-
+ments of our choice... [The task is] to confront, challenge
+and change those barriers ... that impede and thwart our
+efforts to live independently and gain control over our lives
+and the resources that affect our lives” (37).
+ABUSE 7. CONTRIBUTING TO SOCIETY HAPPENS
+ONLY AFTER THE PERSON IS RECOVERED
+Work, whether it is paid, voluntary or household work, is
+the major way most people make a contribution to society.
+Work supports recovery (38). Most people who use mental
+health services are capable of working most of the time, yet
+70-80% of people who use mental health services in most
+Western countries are unemployed, a higher proportion
+than any other disability group (39,40).
+Self-stigma, anticipated discrimination and discrimina-
+tion in services and society contribute to these high unem-
+ployment rates (41-43), as can deﬁcit-based services with
+low employment expectations for people with major mental
+distress, and employers who lack knowledge of good employ-
+ment practices for this group of people (44).
+Currently, governments in many Western countries are
+attempting to reduce the numbers of people receiving wel-
+fare beneﬁts or pensions, often with a punitive rather than
+incentive-based approach. Advocates who lobby against
+this approach to welfare have inadvertently created a dis-
+course that focuses on the right to welfare over the right to
+work for people with mental distress.
+Punitive welfare reform is not the fundamental injustice; it
+is the number of people who are out of work. The whole com-
+munity beneﬁts when it is assumed that people with mental
+health problems can work, when they have the same rights as
+others to determine their contribution, and when they have
+reliable access to welfare if or when they cannot work.
+MAXIMIZING SUPPORT FOR RECOVERY
+Is recovery just new wine in old bottles (45)? In other
+words, does supporting recovery mean more than just opti-
+mal implementation of what we already know is best prac-
+tice? Certainly it is reasonable to assume that consistent
+implementation of best practice is better than inconsistent
+implementation, with some estimates that optimal treatment
+and coverage would avert 28% of burden (compared with
+13% burden averted at present) (46). However, a systematic
+review has identiﬁed ﬁve key recovery processes as connect-
+edness, hope and optimism, identity, meaning and purpose,
+and empowerment (the CHIME framework) (32). These
+recovery processes differ from traditional clinical outcome
+targets, and interventions targeted at these processes are
+needed.
+We now describe ten empirically supported pro-recovery
+interventions. Inclusion criteria were interventions that tar-
+get recovery outcomes such as the CHIME framework, and
+have emerging or established supportive empirical evidence
+based on experimental investigation. They are intended as
+illustrative exemplars rather than a prescriptive list of inter-
+ventions. The aim is to identify the types of intervention
+which could be expected to be provided in a recovery-
+oriented mental health system.
+Peer support workers
+Peer support emerged from the user/survivor movement,
+and originally developed outside the mainstream mental
+14 World Psychiatry 13:1 - February 2014
+ 20515545, 2014, 1, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/wps.20084 by Readcube (Labtiva Inc.), Wiley Online Library on [20/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+=== PDF PAGE 4 ===
+health system. It is based on recovery values of hope, self-
+determination over one’s life, participation in the service,
+mutuality, and the use of lived experience knowledge to
+help each other.
+Informal peer support comes from natural supports such
+as family and friends. By contrast, formal peer support
+involves workers who are either employed in autonomous
+peer-run services outside traditional mental health services,
+or partner with professionals within a traditional mental
+health or social service.
+Peer support workers are individuals with mental illness
+who identify themselves as such, and who use their lived
+experience to support others to recover. Key features of
+their role are clear (47), and implementation guidelines are
+now available (48).
+A substantial and positive evidence base now exists for
+peer support services (47), identifying the experience and
+beneﬁts of being a peer support worker (49-51), changes in
+workplace structure made to sustain the delivery of peer
+support services (52-54), and description of changes initiat-
+ed by peer support workers (55,56).
+Evidence from seven randomized controlled trials (RCTs)
+evaluating the impact of peer support workers found consis-
+tent beneﬁts in relation to clinical outcomes (engagement,
+symptomatology, functioning, admission rates), subjective
+outcomes (hope, control, agency, empowerment) and social
+outcomes (friendships, community connection) (57). RCTs
+on peer-led self-management interventions in the Nether-
+lands (58) and USA (59,60) showed beneﬁts in relation to
+having a recovery role model, pursuing recovery, hopeful-
+ness, self-perceived recovery, symptom scores and quality of
+life. A Cochrane review identiﬁed eleven randomized trials
+involving 2,796 people in three countries (Australia, UK,
+USA), showing equivalent outcomes from peer support
+workers compared with professionals employed in similar
+roles (61).
+Advance directives
+People with mental illness are almost by deﬁnition vul-
+nerable to experiencing emotional crisis. Recent healthcare
+technologies support people to remain in control during cri-
+sis. For example, an advance directive involves specifying
+actions to be taken for the person’s health if capacity is lost
+in the future. Actions may involve treatment or specify a
+proxy decision-maker.
+Advance directives have strong empirical support (62).
+A variant increasingly used in a mental health context is
+joint crisis plans, which are developed in collaboration
+with the clinical team. RCT evidence about joint crisis
+plans in psychosis shows beneﬁts for reduced compulsory
+treatment (63), service use (64) and increased control
+(65). Trials in other clinic al populations are underway
+(66).
+Wellness recovery action planning
+Self-management of symptoms is a major trend across all
+chronic disease groups. The wellness recovery action plan-
+ning (WRAP) tools and processes support self-management
+with a speciﬁc focus on recovery-oriented mental health
+services.
+WRAP is used to create recovery plans, by guiding indi-
+viduals and groups of people to reﬂect on what has assisted
+them to stay well in the past, and to consider strategies that
+assisted others with their recovery (67). Planning tools in
+the “wellness toolbox” focus on self-management, from
+identifying fundamental strategies that enhance daily well
+being, to recognizing and dealing with triggers to distress
+through crisis planning.
+The focus is on approach motivation (deﬁning wellness
+and supporting goal striving) rather than avoidance motiva-
+tion (e.g., symptomatic relief), in line with the insight from
+positive psychology that positive (“approach”) goals are more
+likely to be sustainably attained than negative (“avoidance”)
+goals (68). The process relies on peer facilitation, to activate
+the hope-inducing beneﬁts of authentic role models (69).
+RCT evaluation of outcomes for participants (n5519) at
+eight outpatient community mental health centres in an
+eight-week peer led intervention, compared with usual care
+and wait-list for WRAP, showed beneﬁts in symptom pro-
+ﬁle, hope and quality of life (60).
+Illness management and recovery
+The illness management and recovery program (IMR) is
+an empirically-supported standardized intervention to teach
+illness self-management strategies to people with a severe
+mental illness (70).
+It can be provided in individual or group format, takes
+ﬁve to ten months to complete, and comprises ﬁve empiri-
+cally based strategies: psychoeducation to improve under-
+standing about mental illness and treatment; cognitive-
+behavioural approaches to improve medication adherence;
+training in the prevention of relapses; social skills training to
+buffer stress and strengthen social support; and teaching
+coping skills to reduce the distress and severity of symptoms.
+The centrality of medication adherence and psychoedu-
+cation about mental illness in IMR can present a barrier to
+its use by people seeking to support recovery. Supporting
+recovery is not incompatible with diagnosis and medication,
+but a barrier arises when diagnosis and medication are
+assumed to come ﬁrst in steps towards recovery (71) (see
+Abuse 3). However, IMR begins with and focuses on self-
+directed problem deﬁnition, problem solving and pursuit of
+personally meaningful goals, all vital elements of recovery
+support (72,73).
+RCT evaluations indicate IMR can signiﬁcantly improve
+symptomatology, functioning, knowledge and progress towards
+15
+ 20515545, 2014, 1, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/wps.20084 by Readcube (Labtiva Inc.), Wiley Online Library on [20/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+=== PDF PAGE 5 ===
+goals for people in supportive housing (74), outpatient serv-
+ices (75), and community rehabilitation centres (76).
+REFOCUS
+The REFOCUS intervention increases the recovery orien-
+tation of community adult mental health teams.
+The manualized intervention (77) is theoretically based
+(32,78). Staff are trained and supported through reﬂection
+sessions and supervision to use three working practices.
+First, to maximize person-centred care planning, staff dis-
+cuss the values and treatment preferences of the service
+user, using conversational, narrative and visual approaches.
+Second, staff use a standardized assessment (79) to identify
+the service user’s strengths, so that care planning will be
+focused on amplifying strengths and ability to access com-
+munity supports, as well as on deﬁcit amelioration. Third,
+staff support active goal-striving by the service user towards
+his/her personally valued goals. Additionally, the staff-service
+user relationship is targeted by training staff to use coaching
+skills.
+The REFOCUS intervention is being evaluated in a multi-
+site cluster RCT (80), which is using innovative approaches
+to assessing recovery support (81) and hope (82).
+Strengths model
+The strengths model of case management aims to help
+people with mental health problems to attain goals they set
+themselves by identifying, securing, and sustaining the range
+of environmental and personal resources that are needed to
+live, play, and work in a normally interdependent way in the
+community (83).
+It has been used broadly and over decades in social care
+sectors in the USA, and in clinical services in Japan, Hong
+Kong and Australia (84). The evidence base comprises
+four RCTs (85-88) and several pre-post evaluations (89),
+showing improved psychosocial outcomes (especially for
+symptomatology and social functioning) and consumer
+satisfaction (84). Greater ﬁdelity is associated with more
+improved consumer outcomes (90).
+Recovery colleges or recovery education programs
+People with psychiatric disabilities have emphasized the
+importance of education as a tool to assist them in gaining
+the competencies needed to assume full citizenship (91).
+Recovery colleges or recovery education programs are an
+educational approach to supporting the recovery and rein-
+tegration of people with psychiatric disabilities. This model
+of service provision was pioneered at Boston University in
+1984 (92), and is now being introduced in Italy, Ireland and
+England (93).
+There is robust supporting evidence for several key fea-
+tures (94), including co-production (95) and supporting
+self-management through education (96). College-speciﬁc
+evaluation evidence is positive but limited (97).
+Individual placement and support
+People who cannot work should have easy access to wel-
+fare, and positive incentives to return to work. But most
+people with mental health problems want to work (98),
+though they need support in choosing, ﬁnding and keeping
+work (99).
+Individual placement and support is an intervention which
+provides this support (100), and has a strong evidence base
+(101). A Cochrane review synthesized 18 RCTs of reasonable
+quality, and showed 18-month employment rates of 34% for
+recipients of the intervention, compared with 12% for pre-
+vocational training (102). For example, a six-country Europe-
+an RCT showed that individual placement and support was
+superior to the local alternative in each site, in terms of help-
+ing people ﬁnd and maintain paid employment (103).
+Follow-up studies conducted after 8-12 years conﬁrm
+that the greater effectiveness of this intervention is sustained
+over the longer term (104,105), and there is evidence of cost
+savings through reduced mental health service use and low-
+er reliance on welfare beneﬁts (106,107).
+Supported housing
+Research suggests that around 30-40% of the urban home-
+less population live with a severe mental illness. Safe and
+secure permanent housing can act as a base from which peo-
+ple with a severe mental illness can achieve numerous recov-
+ery goals and improve quality of life (108,109). The housing
+ﬁrst intervention involves rapid re-housing in independent
+accommodation. This approach has an emerging evidence
+base showing improved outcomes (110) and reduced costs
+(111).
+People with a severe mental illness should have access to
+a range of housing options, with the capability to exercise
+choice regarding preferences.
+Mental health trialogues
+The active involvement of mental health service users, rela-
+tives and friends is essential for the development of recovery-
+oriented mental health practice and research (112). However,
+the idea that mental health is everyone’s business, regardless
+of their background and experience, and accepting each other
+as equally entitled experts, remains a challenge. Trialogue
+groups (also known as psychosis seminars) are an approach
+to addressing this challenge.
+16 World Psychiatry 13:1 - February 2014
+ 20515545, 2014, 1, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/wps.20084 by Readcube (Labtiva Inc.), Wiley Online Library on [20/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+=== PDF PAGE 6 ===
+A mental health trialogue meeting is a community forum
+where service users, carers, friends, mental health workers,
+and others with an interest in mental health participate in
+an open dialogue. Meetings address different topics, e.g. a
+task force on stigma-busting, or a work group on trauma
+and psychosis. In German-speaking countries, well over
+one hundred trialogue groups are regularly attended by
+5,000 people (113), and international interest and experien-
+ces are growing (114).
+Trialogues facilitate a discrete and independent form of
+acquisition and production of knowledge, and drive recovery-
+oriented changes in communication and structures.
+REMAINING SCIENTIFIC CHALLENGES
+Although the CHIME framework has been shown to
+apply across those cultures which produced guidelines inclu-
+ded in the review (115), the generalizability of the concept of
+recovery remains a concern. Speciﬁcally, assumptions embed-
+ded in recovery may be “monocultural”, and broader concepts
+of community and cultural resilience and well-being may be
+needed. For example, an important issue is the collectivist ver-
+sus individualist value paradigm(116). In collectivist cultures,
+such as Maori (the indigenous people of New Zealand) and
+Chinese ones, emphasis is placed on interdependence among
+family members and relatives over and above the indepen-
+dence that is often promoted in Western cultures (117). Apart
+from culture, the mental health system and service context
+(118) are also important considerations. For example, mid-
+dle- and low-income countries may not have the infrastruc-
+ture, such as budget and community-based services, to sup-
+port basic mental health care (119), let alone recovery
+approaches.
+It is important to investigate how the concept of recovery
+is interpreted by service users and health professionals with-
+in a non-Western cultural context (120-123). Can recovery-
+related assessment and ﬁdelity scales be applied with reli-
+ability and validity (124)? By investigating factors that facili-
+tate or hinder recovery for individuals from diverse back-
+grounds, more culturally applicable recovery concepts can
+be developed which will better address service users’ needs
+and rights.
+An understanding of how to transform services is emerging.
+A synthesis of international guidance on supporting recovery
+identiﬁes four levels of practice: supporting personally deﬁned
+recovery (what interventions are offered), working relation-
+ship (how interventions are offered), organizational commit-
+ment (what is the “core business” of the mental health sys-
+tem?), and promoting citizenship (supporting the experience
+of wider entitlements of citizenship) (78). Most interventions
+reviewed in this paper address the ﬁrst two of these levels. The
+Implementing Recovery – Organizational Change (ImROC)
+initiative across England addresses the culture of mental health
+services (93), using a learning set approach to helping organiza-
+tions address ten key organizational challenges (125).
+The ﬁnal frontier is perhaps reducing and removing the
+barriers which prevent individuals experiencing full entitle-
+ments of citizenship (126). For mental health systems, this
+will involve transformation away from a “treat-and-recover”
+world view, in which priority is given to the provision of
+treatments with the aim that the person will then become
+ready to re-engage with his/her life. Empirical investigations
+of the concepts of “work-readiness” (in individual place-
+ment and support) and “housing-readiness” (in housing
+ﬁrst) have found them to be inadvertently toxic concepts,
+which reduce hope and limit expectations. It has been
+argued that this change of emphasis applies more widely
+than just support for employment and housing (127).
+However, the broadest – and most important – challenge
+is societal change, which will involve professionals and peo-
+ple with lived experience becoming partners (112) and
+social activists (128), to challenge stigmatizing assumptions
+that people with mental illness cannot, or should not, have
+the same citizenship entitlements as anyone else in their
+community.
+Acknowledgements
+The REFOCUS intervention is independent research funded
+by the National Institute for Health Research (NIHR) under
+its programme grants for applied research (grant reference no.
+RP-PG-0707-10040), and in relation to the NIHR Specialist
+Mental Health Biomedical Research Centre at the Institute of
+Psychiatry, King’s College London and the South London and
+Maudsley NHS Foundation Trust. The views expressed in this
+publication are those of the authors and not necessarily those
+of any healthcare organization or funding agency.
+References
+1. Anthony WA. Recovery from mental illness: the guiding vision
+of the mental health system in the 1990s. Psychosoc Rehabil J
+1993;16:11-23.
+2. Department of Health and Ageing. Fourth national mental
+health plan: an agenda for collaborative government action in
+mental health 2009–2014. Canberra: Commonwealth of Austra-
+lia, 2009.
+3. Mental Health Commission of Canada. Changing directions,
+changing lives: the mental health strategy for Canada. Calgary:
+Mental Health Commission of Canada, 2012.
+4. Department of Health Social Services and Public Safety (North-
+ern Ireland). Service framework for mental health and well-
+being. Belfast: Department of Health Social Services and Public
+Safety, 2010.
+5. New Freedom Commission on Mental Health. Achieving the
+promise: transforming mental health care in America. Final
+report. Rockville: U.S. Department of Health and Human Serv-
+ices, 2003.
+6. Her Majesty’s Government. No health without mental health.
+Delivering better mental health outcomes for people of all ages.
+London: Department of Health, 2011.
+17
+ 20515545, 2014, 1, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/wps.20084 by Readcube (Labtiva Inc.), Wiley Online Library on [20/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+=== PDF PAGE 7 ===
+7. Slade M, Adams N, O’Hagan M. Recovery: past progress and
+future challenges. Int Rev Psychiatry 2012;24:1-4.
+8. Bellack A, Drapalski A. Issues and developments on the con-
+sumer recovery construct. World Psychiatry 2012;11:156-60.
+9. Mental Health “Recovery” Study Working Group. Mental
+health “recovery”: users and refusers. Toronto: Wellesley Insti-
+tute, 2009.
+10. Salzer MS, Schwenk E, Brusilovskity E. Certiﬁed peer specialist
+roles and activities: results from a national survey. Psychiatr
+Serv 2010;61:520-3.
+11. Farkas M. The vision of recovery today: what it is and what it
+means for services. World Psychiatry 2007;6:68-74.
+12. Richard A, Jongbloed L, MacFarlane A. Integration of peer sup-
+port workers into community mental health teams. Int J Psycho-
+soc Rehabil 2009;14:99-110.
+13. Farkas M, Gagne C, Anthony W et al. Implementing recovery
+oriented evidence based programs: identifying the critical
+dimensions. Community Ment Health J 2005;41:141-58.
+14. Andresen R, Oades L, Caputi P. Psychological recovery: beyond
+mental illness. London: Wiley, 2011.
+15. Katsakou C, Marougka S, Barnicot K et al. Recovery in border-
+line personality disorder (BPD): a qualitative study of service
+users’ perspectives. PLoS One 2012;7(5).
+16. Drennan G, Alred D (eds). Secure recovery. Approaches to
+recovery in forensic mental health settings. Milton: Willan,
+2012.
+17. Couturier J, Lock J. What is recovery in adolescent anorexia ner-
+vosa? Int J Eat Disord 2006;39:550-5.
+18. Friesen BJ. Recovery and resilience in children’s mental health:
+views from the ﬁeld. Psychiatr Rehabil J 2007;31:38-48.
+19. Daley S, Newton D, Slade M et al. Development of a framework
+for recovery in older people with mental disorder. Int J Geriatr
+Psychiatry 2013;28:522-9.
+20. Sass B, Moffat J, McKenzie K et al. A learning and action manu-
+al to improve care pathways for mental health and recovery
+among BME groups. Int Rev Psychiatry 2009;21:472-81.
+21. Slade M, Amering M, Oades L. Recovery: an international per-
+spective. Epidemiol Psichiatr Soc 2008;17:128-37.
+22. Slade M. Personal recovery and mental illness: a guide for men-
+tal health professionals. Cambridge: Cambridge University
+Press, 2009.
+23. Lapsley H, Nikora LW, Black R. Kia mauri tau! Narratives of
+recovery from disabling mental health problems. Wellington:
+Mental Health Commission, 2002.
+24. Mental Health Advocacy Coalition. Destination: recovery: Te
+/C22unga ki uta: te oranga. Auckland: Mental Health Foundation of
+New Zealand, 2008.
+25. Health and Social Care Information Centre. Inpatients formally
+detained in hospitals under the Mental Health Act 1983, and
+patients subject to supervised community treatment, Annual ﬁg-
+ures, England, 2011/12. London: Health and Social Care Infor-
+mation Centre, 2012.
+26. Kisely SR, Campbell LA, Preston NJ. Compulsory community
+and involuntary outpatient treatment for people with severe
+mental disorders. Cochrane Database of Systematic Reviews
+2011(2):CD004408.
+27. Burns T, Rugkasa J, Molodynski A et al. Community treatment
+orders for patients with psychosis (OCTET): a randomised con-
+trolled trial. Lancet 2013;381:1627-33.
+28. Bowers L, Van Der Merwe M, Paterson B et al. Manual restraint
+and shows of force: the City-128 study. Int J Ment Health Nurs
+2012;21:30-40.
+29. Steinert T, Lepping P, Bernhardsgrutter R et al. Incidence of
+seclusion and restraint in psychiatric hospitals: a literature
+review and survey of international trends. Soc Psychiatry Psy-
+chiatr Epidemiol 2010;45:889-97.
+30. Helsedirektoratet. Tiltaksplan for redusert og kvalitetssikret
+bruk av tvang i psykisk helsevern [National action plan for
+reducing use of coercion in mental health care]. Oslo: Norwe-
+gian Health Department, 2006.
+31. Davies S, Wakely E, Morgan S et al. Mental health recovery her-
+oes past and present. A handbook for mental health care staff,
+service users and carers. Brighton: Pavilion Press, 2012.
+32. Leamy M, Bird V, Le Boutillier C et al. A conceptual framework
+for personal recovery in mental health: systematic review and
+narrative synthesis. Br J Psychiatry 2011;199:445-52.
+33. Perkins R. UK mental health policy development – An alterna-
+tive view. In: Phillips P, Sandford T, Johnston C (eds). Working
+in mental health: practice and policy in a changing environ-
+ment. Oxford: Routledge, 2012:14-24.
+34. Oliver M. If I had a hammer: the social model in action. In:
+Sawin J, French S, Barnes C et al (eds). Disabling barriers –
+Enabling environments. London: Sage, 2004:7-12.
+35. Disability Rights Commission. Independent living and the Com-
+mission for Equality and Human Rights. London: Disability
+Rights Commission, 2007.
+36. United Nations. Convention on the rights of persons with dis-
+abilities. New York: United Nations, 2006.
+37. Deegan P. The independent living movement and people with
+psychiatric disabilities: taking back control over our lives. Psy-
+chosoc Rehabil J 1992;15:3-10.
+38. Warner R. Recovery from schizophrenia and the recovery mod-
+el. Curr Opin Psychiatry 2009;22:374-80.
+39. Ofﬁce of the Deputy Prime Minister. Mental health and social
+exclusion. Social Exclusion Unit report. June 2004. London:
+Ofﬁce of the Deputy Prime Minister, 2004.
+40. Australian Government. People living with psychotic illness
+2010. Canberra: Department of Health and Ageing, 2011.
+41. Livingston JD, Boyd JE. Correlates and consequences of inter-
+nalized stigma for people living with mental illness: a systematic
+review and meta-analysis. Soc Sci Med 2010;71:2150-61.
+42. Lasalvia A, Zoppei S, Van Bortel T et al. Global pattern of expe-
+rienced and anticipated discrimination reported by people with
+major depressive disorder: a cross-sectional survey. Lancet
+2013;381:55-62.
+43. Thornicroft G, Brohan E, Rose D et al. Global pattern of experi-
+enced and anticipated discrimination against people with
+schizophrenia: a cross-sectional survey. Lancet 2009;9661:408-
+15.
+44. Thornicroft G. Shunned: discrimination against people with
+mental illness. Oxford: Oxford University Press, 2005.
+45. Davidson L, O’Connell M, Tondora J et al. Recovery in serious
+mental illness: a new wine or just a new bottle? Prof Psychol
+Res Pr 2005;36:480-7.
+46. Andrews G, Issakidis C, Sanderson K et al. Utilising survey data
+to inform public policy: comparison of the cost-effectiveness of
+treatment of ten mental disorders. Br J Psychiatry 2004;184:526-
+33.
+47. Davidson L, Bellamy C, Guy K et al. Peer support among per-
+sons with severe mental illnesses: a review of evidence and
+experience. World Psychiatry 2012;11:123-8.
+48. Repper J. ImROC brieﬁng paper 7. Peer support workers: a
+practical guide to implementation. London: Centre for Mental
+Health, 2013.
+49. Moran GS, Russionova Z, Gidugu V et al. Beneﬁts and mecha-
+nisms of recovery among peer providers with psychiatric ill-
+nesses. Qual Health Res 2012;22:304-19.
+50. Grant EA, Reinhart C, Wituk S et al. An examination of the inte-
+gration of certiﬁed peer specialists into community mental
+health centers. Community Ment Health J 2012;48:477-81.
+51. Moran GS, Russionova Z, Stepas K. Toward understanding the
+impact of occupational characteristics on the recovery and
+18 World Psychiatry 13:1 - February 2014
+ 20515545, 2014, 1, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/wps.20084 by Readcube (Labtiva Inc.), Wiley Online Library on [20/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+=== PDF PAGE 8 ===
+growth processes of peer providers. Psychiatr Rehabil J 2012;35:
+376-80.
+52. Kemp V, Henderson AR. Challenges faced by mental health
+peer support workers: peer support from the peer supporter’s
+point of view. Psychiatr Rehabil J 2012;35:337-40.
+53. Singer G. Managing my life as a peer support worker. Psychiatr
+Rehabil J 2012;35:149-50.
+54. Creamer MC, Varker T, Bisson J et al. Guidelines for peer sup-
+port in high-risk organizations: an international consensus
+study using the Delphi method. J Trauma Stress 2012;25:134-
+41.
+55. Pickett SA, Phillips H, Nobiling J. Recovery international groups
+for mental health consumers. Psychiatr Serv 2012;63:295.
+56. West C. Powerful choices: peer support and individualized med-
+ication self-determination. Schizophr Bull 2012;37:445-50.
+57. Repper J, Carter T. A review of the literature on peer support in
+mental health services. J Ment Health 2011;20:392-411.
+58. van Gestel-Timmermans JA, Brouwers EPM, van Nieuwenhuizen
+C. Recovery is up to you, a peer-run course. Psychiatr Serv 2010;
+61:944-5.
+59. Cook JA, Steigman P, Pickett SA et al. Randomized controlled
+trial of peer-led recovery education using Building Recovery of
+Individual Dreams and Goals through Education and Support
+(BRIDGES). Schizophr Res 2012;136:36-42.
+60. Cook JA, Copeland ME, Jonikas JA et al. Results of a random-
+ized controlled trial of mental illness self-management using
+Wellness Recovery Action Planning. Schizophr Bull 2012;38:
+881-91.
+61. Pitt V, Lowe D, Hill S et al. Consumer-providers of care for
+adult clients of statutory mental health services. Cochrane Data-
+base of Systematic Reviews 2013(3):CD004807.
+62. Campbell LA, Kisely SR. Advance treatment directives for peo-
+ple with severe mental illness. Cochrane Database of Systematic
+Reviews 2009(1):CD005963.
+63. Henderson C, Flood C, Leese M et al. Effect of joint crisis plans
+on use of compulsory treatment in psychiatry: single blind rand-
+omised controlled trial. BMJ 2004;329:136-40.
+64. Flood C, Byford S, Henderson C et al. Joint crisis plans for peo-
+ple with psychosis: economic evaluation of a randomised con-
+trolled trial. BMJ 2006;333:729.
+65. Henderson C, Flood C, Leese M et al. Views of service users and
+providers on joint crisis plans: single blind randomized con-
+trolled trial. Soc Psychiatry Psychiatr Epidemiol 2009;44:369-
+76.
+66. Moran P, Borschmann R, Flach C et al. The effectiveness of joint
+crisis plans for people with borderline personality disorder: pro-
+tocol for an exploratory randomised controlled trial. Trials
+2010;11:18.
+67. Doughty C, Tse S, Duncan N et al. The Wellness Recovery
+Action Plan (WRAP): workshop evaluation. Australasian Psychia-
+try 2008;16:450-6.
+68. Sheldon KM, Williams G, Joiner T. Self-determination theory in
+the clinic: motivating physical and mental health. New Haven:
+Yale University Press, 2003.
+69. Smith-Merry J, Freeman R, Sturdy S. Implementing recovery: an
+analysis of the key technologies in Scotland. Int J Ment Health
+Syst 2011;5:11.
+70. Mueser KT, Corrigan PW, Hilton DW et al. Illness management
+and recovery: a review of the research. Psychiatr Serv 2002;53:
+1272-84.
+71. Deegan P, Drake R. Shared decision making and medication
+management in the recovery process. Psychiatr Serv 2006;57:1636-
+9.
+72. Mueser KT, Meyer PS, Penn DL et al. The Illness Management
+and Recovery program: rationale, development, and preliminary
+ﬁndings. Schizophr Bull 2006;32(Suppl. 1):S32-43.
+73. Whitley R, Gingerich S, Lutz WJ et al. Implementing the illness
+management and recovery program in community mental
+health settings: facilitators and barriers. Psychiatr Serv 2009;60:
+202-9.
+74. Levitt AJ, Mueser KT, Degenova J et al. Randomized controlled
+trial of illness management and recovery in multiple-unit sup-
+portive housing. Psychiatr Serv 2009;60:1629-36.
+75. Fardig R, Lewander T, Melin L et al. A randomized controlled
+trial of the illness management and recovery program for per-
+sons with schizophrenia. Psychiatr Serv 2011;62:606-12.
+76. Hasson-Ohayon I, Roe D, Kravetz S. A randomized controlled
+trial of the effectiveness of the illness management and recovery
+program. Psychiatr Serv 2007;58:1461-6.
+77. Bird V, Leamy M, Le Boutillier C et al. REFOCUS: promoting re-
+covery in community mental health services. London: Rethink,
+2011.
+78. Le Boutillier C, Leamy M, Bird VJ et al. What does recovery mean
+in practice? A qualitative analysis of international recovery-oriented
+practice guidance. Psychiatr Serv 2011;62:1470-6.
+79. Bird V, Le Boutillier C, Leamy M et al. Assessing the strengths
+of mental health service users – systematic review. Psychol Assess
+2012;24:1024-33.
+80. Slade M, Bird V, Le Boutillier C et al. REFOCUS Trial: protocol
+for a cluster randomised controlled trial of a pro-recovery inter-
+vention within community based mental health teams. BMC
+Psychiatry 2011;11:185.
+81. Williams J, Leamy M, Bird V et al. Measures of the recovery ori-
+entation of mental health services: systematic review. Soc Psy-
+chiatry Psychiatr Epidemiol 2012;47:1827-35.
+82. Schrank B, Bird V, Rudnick A et al. Determinants, self-management
+strategies and interventions for ho p ei np e o p l ew i t hm e n t a ld i s o r -
+ders: systematic search and narrative review. Soc Sci Med 2012;74:
+554-64.
+83. Rapp C, Goscha R. The strengths model: case management with
+people with psychiatric disabilities, 3rd ed. New York: Oxford
+University Press, 2012.
+84. Hamilton B, Bichara E, Roper C et al. Gaining strength: con-
+sumers’ experiences of case management with the strengths
+model. Melbourne: St Vincent’s Health, Victorian Department
+of Health, 2012.
+85. Modrcin M, Rapp CA, Poertner J. The evaluation of case man-
+agement services with the chronically mentally ill. Eval Program
+Planning 1988;11:307-14.
+86. Macias C, Kinney R, Farley OW et al. The role of case manage-
+ment within a community support system: partnership with psy-
+chosocial rehabilitation. Community Ment Health J 1994;30:
+323-39.
+87. Macias C, Farley OW, Jackson R et al. Case management in the
+context of capitation ﬁnancing: an evaluation of the strengths
+model. Adm Policy Ment Health 1997;24:535-43.
+88. Stanard RP. The effect of training in a strengths model of case
+management on client outcomes in a community mental health
+center. Community Ment Health J 1999;35:169-79.
+89. Teague GB, Mueser KT, Rapp CA. Advances in ﬁdelity measure-
+ment for mental health services research: four measures. Psy-
+chiatr Serv 2012;63:765-71.
+90. Fukui S, Goscha R, Rapp CA et al. Strengths model case man-
+agement ﬁdelity scores and client outcomes. Psychiatr Serv
+2012;63:708-10.
+91. Mowbray CT, Collins ME, Bellamy CD et al. Supported education
+for adults with psychiatric disabilities: an innovation for social
+work and psychosocial rehabilitation practice. Soc Work 2005;
+50:7-20.
+92. Hutchinson DS, Gagne C, Bowers A et al. A framework for
+health promotion services for people with psychiatric disabil-
+ities. Psychiatr Rehabil J 2006;29:241-50.
+19
+ 20515545, 2014, 1, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/wps.20084 by Readcube (Labtiva Inc.), Wiley Online Library on [20/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License
+
+=== PDF PAGE 9 ===
+93. NHS Confederation Mental Health Network. Supporting recov-
+ery in mental health. London: NHS Confederation, 2012.
+94. Perkins R, Repper J, Rinaldi M et al. ImROC 1. Recovery Col-
+leges. London: Centre for Mental Health, 2012.
+95. Boyle D, Harris M. The challenge of co-production. London:
+New Economics Foundation, 2009.
+96. Foster G, Taylor SJ, Eldridge SE et al. Self-management education
+programmes by lay leaders for people with chronic conditions.
+Cochrane Database of Systematic Reviews 2007(4):CD005108.
+97. Dunn EC, Sally Rogers E, Hutchinson DS et al. Results of an inno-
+vative university-based recovery education program for adults with
+psychiatric disabilities. Adm Policy Ment Health 2008;35:357-69.
+98. Grove B, Secker J, Seebohm P. New thinking about mental
+health and employment. Oxford: Radcliffe, 2005.
+99. Dixon LB, Dickerson F, Bellack AS et al. The 2009 schizophre-
+nia PORT psychosocial treatment recommendations and sum-
+mary statements. Schizophr Bull 2010;36:48-70.
+100. Grove B, Locket H, Shepherd G et al. Doing what works – Indi-
+vidual Placement and Support into Employment. London:
+Sainsbury Centre for Mental Health, 2009.
+101. Bond GR, Drake RE, Becker DR. Generalizability of the Indi-
+vidual Placement and Support (IPS) model of supported
+employment outside the US. World Psychiatry 2012;11:32-9.
+102. Crowther R, Marshall M, Bond GR et al. Vocational rehabilita-
+tion for people with severe mental illness. Cochrane Database
+of Systematic Reviews. 2010(2):CD003080.
+103. Burns T, Catty J, Becker T et al. The effectiveness of supported
+employment for people with severe mental illness: a randomised
+controlled trial. Lancet 2007;370:1146-52.
+104. Becker D, Baker SR, Carlson L et al. Critical strategies for imple-
+menting supported employment. J Vocat Rehabil 2007;27:13-20.
+105. Salyers MP, Becker DR, Drake RE et al. A ten-year follow-up of
+a supported employment program. Psychiatr Serv 2004;55:302-8.
+106. Sainsbury Centre for Mental Health. Commissioning what works:
+the economic and ﬁnancial case for supported employment. London:
+Sainsbury Centre for Mental Health, 2009.
+107. Knapp M, Patel A, Curran C et al. Supported employment: cost-
+effectiveness across six European sites. World Psychiatry 2013;
+12:60-8.
+108. Padgett D. There’s no place like (a) home: ontological security
+among people with serious mental illness in the United States.
+Soc Sci Med 2007;64:1925-36.
+109. Whitley R, Harris M, Drake RE. Safety and security in small-
+scale recovery housing for people with severe mental illness: an
+inner-city case study. Psychiatr Serv 2008;59:165-9.
+110. Padgett D, Gulcur L, Tsemberis S. Housing ﬁrst services for peo-
+ple who are homeless with co-concurring serious mental illness
+and substance abuse. Res Soc Work Pract 2006;16:74-83.
+111. Larimer ME, Malone DK, Garner MD et al. Health care and
+public service use and costs before and after provision of hous-
+ing for chronically homeless persons with severe alcohol prob-
+lems. JAMA 2009;301:1349-57.
+112. Wallcraft J, Amering M, Freidin J et al. Partnerships for better
+mental health worldwide: WPA recommendations on best prac-
+tices in working with service users and family carers. World Psy-
+chiatry 2011;10:229-36.
+113. Bock T, Priebe S. Psychosis seminars: an unconventional approach.
+Psychiatr Serv 2005;56:1441-3.
+114. MacGabhann L, McGowan P, Ni Cheirin L et al. Mental Health
+Trialogue Network Ireland: transforming dialogue in mental
+health communities. Dublin: Dublin City University, 2012.
+115. Slade M, Leamy M, Bacon F et al. International differences in
+understanding recovery: systematic review. Epidemiol Psychiatr
+Sci 2012;21:353-64.
+116. Papadopoulos C, Foster J, Caldwell K. ‘Individualism-Collectiv-
+ism’ as an explanatory devise for mental illness stigma. Commu-
+nity Ment Health J 2013; 49:270-80.
+117. Tse S. Use of the recovery approach to support Chinese immi-
+grants recovery from mental illness: a New Zealand perspective.
+Am J Psychiatr Rehabil 2004;7:53-68.
+118. Perkins R, Slade M. Recovery in England: transforming statuto-
+ry services? Int Rev Psychiatry 2012;24:29-39.
+119. Hanlon C, Wondimagegn D, Alem A. Lessons learned in devel-
+oping community mental health care in Africa. World Psychia-
+try 2010;9:185-9.
+120. Ng RKM, Pearson V, Chen E. What does recovery from schizo-
+phrenia mean? Perceptions of psychiatrists. Int J Cult Ment
+Health 2008;1:118-30.
+121. Lam M, Pearson V, Ng RKM et al. What does recovery from schizo-
+phrenia mean? Perceptions of young ﬁrst episode patients. Int J Soc
+Psychiatry 2009;57:580-7.
+122. Thara R. Consumer perception of recovery: an Indian perspec-
+tive. World Psychiatry 2012;11:169-70.
+123. Katontoka S. Consumer recovery: a call for partnership between
+researchers and consumers. World Psychiatry 2012;11:170-1.
+124. Shanks V, Williams J, Leamy M et al. Measures of personal recov-
+ery: a systematic review. Psychiatr Serv 2013;64:974-80.
+125. Shepherd G, Boardman J, Burns M. Implementing recovery. A
+methodology for organisation change. London: Sainsbury Cen-
+tre for Mental Health, 2010.
+126. Gerlinger G, Hauser M, De Hert M et al. Personal stigma in
+schizophrenia spectrum disorders: a systematic review of preva-
+lence rates, correlates, impact and interventions. World Psychi-
+atry 2013;12:155-64.
+127. Slade M. Everyday solutions for everyday problems: how mental
+health systems can support recovery. Psychiatr Serv 2012;63:702-4.
+128. Slade M. Mental illness and well-being: the central importance
+of positive psychology and recovery approaches. BMC Health
+Serv Res 2010;10:26.
+DOI 10.1002/wps.20084
+20 World Psychiatry 13:1 - February 2014
+ 20515545, 2014, 1, Downloaded from https://onlinelibrary.wiley.com/doi/10.1002/wps.20084 by Readcube (Labtiva Inc.), Wiley Online Library on [20/12/2026]. See the Terms and Conditions (https://onlinelibrary.wiley.com/terms-and-conditions) on Wiley Online Library for rules of use; OA articles are governed by the applicable Creative Commons License

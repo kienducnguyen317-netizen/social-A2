@@ -40,3 +40,32 @@ Ruggiano, N., & Perry, T. E. (2019). Conducting secondary analysis of qualitativ
 ## Effect on the plan
 1. Method wording on saturation: report no new codes or category properties after read 20 (Case 13), with all 40 analysed. Cite Guest et al. (2006) for the concept, and say plainly that the benchmark comes from structured interviews. Do not call it full theoretical saturation, because there was no theoretical sampling (Braun & Clarke, 2021).
 2. Discussion limitations (two, each with a consequence): (a) pre-existing published narratives, written for another purpose, with no follow-up possible (Ruggiano & Perry, 2019); (b) a single analyst's judgement in coding and in deciding saturation (Azungah, 2018, p. 394; Braun & Clarke, 2021). Neither concerns sample size.
+
+---
+
+# Recovery-definition sources (read in full, 20 December 2026, after coding was complete)
+
+**Order of work (inductive record):** both documents were read on 20 December 2026 at about 16:00, after all 40 cases had been coded and the core theme proposed (reading log and selective coding in evidence-folder File 1, committed earlier the same day). Both describe recovery processes, including identity. They were not used in coding; they are now Discussion sources.
+
+## AHMAC (2013)
+Australian Health Ministers' Advisory Council. (2013). *A national framework for recovery-oriented mental health services: Guide for practitioners and providers*. Commonwealth of Australia. https://www.health.gov.au/sites/default/files/documents/2021/04/a-national-framework-for-recovery-oriented-mental-health-services-guide-for-practitioners-and-providers.pdf
+(Page numbers are the printed numbers: executive summary pp. 1-5, section 3 pp. 11-14, glossary pp. 79-81.)
+
+- **Definition of personal recovery:** being able to create and live a meaningful, contributing life in a community of the person's choice, with or without mental health issues (p. 2; repeated p. 11 and glossary p. 80). No single definition exists; recovery is different for everyone (p. 11).
+- **Clinical recovery:** defined by professionals as reduction or end of symptoms and restored social functioning (glossary, p. 79).
+- **Origin of the concept:** recovery was conceived by and for people with mental health issues, to describe their own journeys and to affirm personal identity beyond the limits of a diagnosis (pp. 2, 11).
+- **Characteristics often cited:** unique and personal; ongoing, not an end point or cure; rarely taken alone; non-linear (p. 11).
+- **Models of recovery processes (Discussion only):** Andresen, Oades and Caputi's four processes, including re-establishment of a positive identity that incorporates the illness (p. 13); Glover's five processes, including a move from a passive to an active sense of self and from an identity of illness to valued personal roles (p. 13).
+- **Recovery measures (future research):** Recovery Assessment Scale (RAS), Illness Management and Recovery Scales, Stages of Recovery Instrument (STORI) and Recovery Process Inventory, from an Australian review (Burgess et al., 2010) (p. 16).
+- **Evaluation:** official national policy framework (top rank, Australian); 13 years old, recorded as a base-knowledge age exception for the definition. It is a practice guide, not empirical research: its process models must be cited to their primary sources (Andresen et al., 2003, 2006; Glover, 2012) if used for concurrent validity.
+
+## Slade et al. (2014)
+Slade, M., Amering, M., Farkas, M., Hamilton, B., O'Hagan, M., Panther, G., Perkins, R., Shepherd, G., Tse, S., & Whitley, R. (2014). Uses and abuses of recovery: Implementing recovery-oriented practices in mental health systems. *World Psychiatry, 13*(1), 12–20. https://doi.org/10.1002/wps.20084
+
+- **Anthony's (1993) definition** quoted: recovery as a deeply personal, unique process of changing attitudes, values, feelings, goals, skills or roles, and a way of living a satisfying, hopeful, contributing life within the limits of illness (p. 12). Personal recovery is a subjective experience (p. 12).
+- **Clinical vs personal recovery:** in clinical recovery professionals diagnose and treat to cure or reduce symptoms; in personal recovery the person leads their own journey towards a meaningful life and valued roles (p. 13). A person can experience one without the other (p. 13).
+- **Discussion-relevant points:** CHIME framework of five recovery processes (connectedness, hope and optimism, identity, meaning and purpose, empowerment) from a systematic review (Leamy et al., 2011) (p. 14); compulsory treatment works against reclaiming a meaningful life (p. 13); recovery is about "recovering a life" and citizenship, not becoming "normal" (p. 14); work supports recovery (p. 14); peer support workers use lived experience to support others (p. 15).
+- **Evaluation:** peer-reviewed, written by an international group including people with lived experience; a position and review paper, not a primary study. 12 years old: base-knowledge exception for the definition. For concurrent validity, cite Leamy et al. (2011), the systematic review behind CHIME, directly (to retrieve).
+
+## Recommendation for the Introduction definition
+Use **AHMAC (2013, p. 2)** for the definition of personal recovery: it is Australian and official, matches the ABS statistic, and the glossary gives the clinical recovery contrast (p. 79) in the same source, keeping the Introduction to the rubric's "one or two references". Keep **Slade et al. (2014)** for the Discussion (clinical vs personal recovery, CHIME identity, compulsory treatment).

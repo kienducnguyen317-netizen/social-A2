@@ -8,6 +8,7 @@ Scope: Introduction and Method only (research map S1, S2). No recovery factors, 
 | Date | Version | Change |
 |---|---|---|
 | 19 Dec 2026 | v1 | S1.Q1-Q7, S2.Q1-Q4 filed from Research mode; lean set selected; paywalled items to fetch list |
+| 20 Dec 2026 | v2.2 | AHMAC (2013) and Slade et al. (2014) retrieved and read in full (after coding was complete); definition pages verified; Discussion leads recorded (CHIME identity, Andresen identity process, STORI and RAS measures) |
 | 20 Dec 2026 | v2.1 | Leedy & Ormrod (2005) edition confirmed from the title page: 8th edition; book, no DOI; chapter 7 "Qualitative Research" starts p. 133 |
 | 20 Dec 2026 | v2 | DSM-5-TR p. 14 verified; Guest et al. (2006), Braun & Clarke (2021), Azungah (2018), Ruggiano & Perry (2019) retrieved and read in full: status **retrieved**; notes in `sources/fetched_sources_notes.md`; saturation and limitation wording revised |
 
@@ -47,8 +48,8 @@ Scope: Introduction and Method only (research map S1, S2). No recovery factors, 
 |---|---|---|---|---|---|
 | ABS (2023) | Official | open, extract | S1.Q1 | National survey, n = 15,893, CIDI 3.0 | Excludes psychosis; collected during COVID-19 |
 | WHO fact sheet | Intergovernmental | open, extract | S1.Q3 | Definition | Web page; cite last-updated year |
-| AHMAC (2013) | Official | open, extract | S1.Q4 | Definition | 13 years old (base-knowledge exception); lists domains: use definition only |
-| Slade et al. (2014) | Peer-reviewed | open, extract | S1.Q4 | Conceptual review | 12 years old (exception); later sections list recovery processes: do not use |
+| AHMAC (2013) | Official | retrieved | S1.Q4 | Definition | 13 years old (base-knowledge exception); lists domains: use definition only |
+| Slade et al. (2014) | Peer-reviewed | retrieved | S1.Q4 | Conceptual review | 12 years old (exception); later sections list recovery processes: do not use |
 | Busetto et al. (2020) | Peer-reviewed | open, extract | S1.Q5-Q7 | Methods review | Neurology/health, not psychology |
 | Chun Tie et al. (2019) | Peer-reviewed | open, extract | S2.Q1, S1.Q6 | Methods framework | Nursing-oriented |
 | Saunders et al. (2018) | Peer-reviewed | open, extract | S2.Q2-Q3 | Conceptual paper | Interview-based framing |

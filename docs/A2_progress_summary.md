@@ -126,7 +126,8 @@ Case 21 (49, 5, 1); Janice Jordan (4, 9, 2, 1); Case 24 (55, 3, 5); Case 18 (39,
 | ABS (2023) | Introduction statistic | Research summary only; check the page |
 | WHO, Mental disorders fact sheet | Definition | Research summary only; note the "last updated" year |
 | APA (2022), DSM-5-TR p. 14 | Optional definition | Verified by you |
-| AHMAC (2013) or Slade et al. (2014) | Recovery definition (pick one) | Research summary only |
+| AHMAC (2013) | Recovery definition (recommended, p. 2; clinical recovery p. 79) | **Read in full** |
+| Slade et al. (2014) | Discussion: clinical vs personal recovery; CHIME identity | **Read in full** |
 | Busetto et al. (2020) | Qualitative vs quantitative | Research summary only |
 | Leedy & Ormrod (2005) | Grounded theory | In hand; 8th edition confirmed (title page); chapter 7 from p. 133 |
 | Chun Tie et al. (2019) | Coding stages | Research summary only |
@@ -144,7 +145,7 @@ Case 21 (49, 5, 1); Janice Jordan (4, 9, 2, 1); Case 24 (55, 3, 5); Case 18 (39,
 ## 6. Your choices still open
 
 1. **Confirm the theme** (or ask for it to be narrowed). Locking it unlocks the Discussion research and the 11 pending answers in the plan.
-2. **Recovery definition:** AHMAC (2013), the Australian national framework, or Slade et al. (2014), the clearest contrast between clinical recovery (fewer symptoms) and personal recovery (a meaningful life).
+2. **Recovery definition:** AHMAC (2013, p. 2) recommended for the Introduction, with Slade et al. (2014) kept for the Discussion. Confirm or swap.
 3. **Review the coding** in File 1, especially the notes after each batch and section 5. The coding decisions are yours.
 4. **Optional:** replace Azungah (2018) with Thomas (2006), the paper it relies on, for a stronger citation on inductive analysis.
 
