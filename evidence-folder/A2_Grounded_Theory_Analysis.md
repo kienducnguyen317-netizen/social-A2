@@ -72,10 +72,17 @@ Reading order: 3, 19, 31, 5, 7, 32, 1, 25, 39, 26, 24, 2, 27, 36, 22, 10, 28, 8,
 | 8 | 25 | Yes | Rejected medication and taught himself to read emotions behind delusions; acceptance ("don't be ashamed"); asking "what does this mean to me" |
 | 9 | 39 (Paul) | Yes | Talking therapy enabled return to university; a framework for coping; "coming to terms" with symptoms; planning to support others; family support |
 | 10 | 26 (Johnny Cook) | Few | Pride and self-worth from qualifying as an emergency medical technician; proving people with mental illness are capable; abstaining from substances; persistence |
+| 11 | 24 | Few | Rejecting the diagnosis led to relapse; sensing his "old self" inside; refusing to give up; work to "break new ground"; supportive manager and coworkers; illness "part of who I am" |
+| 12 | 2 | Few | New: no one offered hope at first; financial aid made independence possible. Repeats: day program gave a reason to get up; hope; suffering given meaning |
+| 13 | 27 | No | Repeats: immediate family help and the right medication; goal of a life beyond the patient role; career as the main factor; family acceptance; pride; inspiring others |
+| 14 | 36 | Few | New: being trusted and involved in decisions about his own treatment. Repeats: therapeutic relationship; self-made therapy through writing |
+| 15 | 22 | Few | New: hope held by parents when doctors predicted no recovery. Repeats: hiding symptoms from fear; voices accepted as "a part of me" through psychotherapy |
 
 **Memo after 5 cases (19 Dec 2026).** Two strands keep appearing. (1) Outside supports: family, a trusted professional, a medication that suits the person (Cases 3, 19). (2) The person taking charge of their own recovery: choosing it, setting its pace, finding their own tools (Cases 31, 5, 7; also Case 19 choosing activities and refusing medication). A third strand, rebuilding a valued role or purpose (study, work, writing, advocacy), appears in Cases 3, 19 and 31. No theme is fixed yet; the next batch tests whether agency, support or purpose carries across cases, and how they relate.
 
 **Memo after 10 cases (20 Dec 2026).** Rebuilding a valued role (study, paid work, a profession) now appears in Cases 3, 19, 32, 1, 39 and 26, and in each the role brings confidence or pride, not only income. A new strand recurs: using one's own experience to help others (peer support, education talks, a hearing-voices group, advocacy) in Cases 31, 32, 1, 39 and 26. Taking charge also recurs (Cases 32, 25, 7, 5, 31), and Cases 25 and 39 add acceptance of the illness as part of the self. Medication and support are present in many cases, but narrators describe them as making recovery possible, while the role, purpose and self-acceptance are where they locate recovery itself. Working idea to test: recovery is experienced as rebuilding a valued identity, as a capable person with a role, beyond the illness. Case 26 added only one new code (persistence), the first sign of fewer new codes.
+
+**Memo after 15 cases (20 Dec 2026).** New codes are now rare (three in five cases: financial aid, being trusted with treatment decisions, hope held by family). The strongest pattern across all 15 cases is a change in how the person sees themselves: from a patient defined by the illness or by others' low expectations, to a capable person with a valued role (worker, student, professional, helper), who accepts the illness as one part of the self (Cases 24, 25, 39, 22 say so directly). Supports (family, a professional who treats them "like a human being", a medication that suits them, a job that makes room for them) appear as what makes that change possible. Case 22 is still in the middle of recovery; her case fits as acceptance of the voices as part of herself and her parents keeping hope, so the theme must describe a process, not only an outcome. Candidate core theme to test in the remaining cases: **reclaiming a valued identity beyond the illness**, built through meaningful roles and self-acceptance, made possible by others who hold hope.
 
 ## 2. Open coding
 Per case read: key passages copied with the relevant words in **bold**, an annotation, and a code. Reference = Name (or Case), case number, page, paragraph on that page, first line of the quote within the paragraph. Paragraph and line numbers come from `output/tools/case_lines.py` (layout-based); check each against the PDF before it is quoted in the report. Batch 1 references were re-checked line by line on 19 Dec 2026 (three corrected).
@@ -162,6 +169,53 @@ Per case read: key passages copied with the relevant words in **bold**, an annot
 | "**I wish to show that I am capable** of doing the correct things in this world" (Johnny Cook, 26, 58, 6, 1) | Work proves capability against stigma | Proving capability |
 | "No drinking, No street drugs... **Take your medication as prescribed**" (Johnny Cook, 26, 58, 8, 1) | Basic self-care rules | Self-management |
 | "**The pride and self - worth I feel is incredible**" (Johnny Cook, 26, 58, 9, 2) | From "reduced to nothing" to self-worth | Confidence through achievement |
+
+### Read 11: Case 24 (pages 53-55)
+| Passage | Annotation | Code |
+|---|---|---|
+| "My doctor told me I had schizophrenia, but **I reacted very poorly to it**" (Case 24, 24, 53, 5, 1) | Clung to a milder diagnosis; stopped medication and relapsed | Rejecting the label |
+| "I would feel a **flash my old self**" (Case 24, 24, 54, 4, 1) | A sense of his former self stayed inside him | Preserved self |
+| "**Instead of giving up** I decided to look for a new job" (Case 24, 24, 54, 5, 1) | Persistence after a setback | Persistence |
+| "**I wanted to not only beat my illness; I wanted to break new ground** for people with schizophrenia" (Case 24, 24, 54, 6, 5) | Work as proof of capability | Proving capability |
+| "**All my coworkers were supportive of me**" (Case 24, 24, 55, 1, 8) | A manager's disclosure and flexibility made work possible | Support network |
+| "Schizophrenia is never something I asked for, but **it is part of who I am**" (Case 24, 24, 55, 3, 5) | Illness integrated into identity | Self-acceptance |
+
+### Read 12: Case 2 (pages 5-6)
+| Passage | Annotation | Code |
+|---|---|---|
+| "I was very discouraged because **nobody gave me any hope**" (Case 2, 2, 5, 2, 5) | Absence of hope from others deepened despair | Hope from others |
+| "**that gave me a reason to get up in the morning**" (Case 2, 2, 6, 1, 1) | A day program gave structure and purpose | Purposeful activity |
+| "**At least I have the hope element in my life**" (Case 2, 2, 6, 1, 8) | Hope now her own | Hope |
+| "I know that **all my suffering was for a reason**" (Case 2, 2, 6, 1, 8) | Illness given meaning | Meaning-making |
+| "**having the money coming in allowed me to keep my apartment**" (Case 2, 2, 6, 1, 12) | Financial aid protected independence | Practical support |
+
+### Read 13: Case 27 (pages 59-60)
+| Passage | Annotation | Code |
+|---|---|---|
+| "within 24 hours of my psychotic break, **my mother drove me to the hospital**" (Case 27, 27, 59, 1, 1) | Family acted fast; medication worked | Family support; finding the right medication |
+| "It wasn't the kind of life I wanted to lead. **I knew I could do better.**" (Case 27, 27, 59, 2, 5) | Rejected a passive "patient" life | Resisting imposed identity |
+| "the love and support of my family, who saw me at my worst and **loved and accepted me anyway**" (Case 27, 27, 59, 5, 5) | Unconditional family acceptance | Support network |
+| "a great psychiatrist who **treats me like a human being**" (Case 27, 27, 59, 5, 6) | Being treated as a person, not a case | Relational care |
+| "**I credit full-time employment in the career I love as the #1 factor**" (Case 27, 27, 60, 1, 1) | Career named as the main factor; "a source of pride" | Rebuilding roles; pride |
+| "**I seek to inspire others** to change for the better" (Case 27, 27, 60, 2, 3) | Writing to help others | Using experience to help others |
+
+### Read 14: Case 36 (page 85)
+| Passage | Annotation | Code |
+|---|---|---|
+| "**There was no involvement in decision making**" (Case 36, 36, 85, 1, 5) | Years of forced treatment without a say | Not being heard |
+| "it did work in that **it built a bit of a therapeutic relationship**" (Case 36, 36, 85, 1, 7) | A nurse's approach built trust | Relational care |
+| "**they had trusted me with my freedom**, I went to my GP and asked him to prescribe me the drug" (Case 36, 36, 85, 1, 10) | Being trusted led him to take charge of treatment; the medication suited him | Being trusted; taking charge |
+| "**I had to make my own up by writing my book**" (Case 36, 36, 85, 1, 19) | Writing as self-made therapy | Self-directed recovery |
+
+### Read 15: Case 22 (page 51)
+| Passage | Annotation | Code |
+|---|---|---|
+| "**I was afraid to tell anyone** about the Voices" (Case 22, 22, 51, 2, 1) | Fear of being taken away kept symptoms hidden for years | Hiding symptoms; stigma |
+| "told my parents that I was a paranoid schizophrenic who had **little chances of getting better**" (Case 22, 22, 51, 2, 6) | Professionals predicted no recovery | Imposed hopelessness |
+| "**But they didn't give up hope. Never.**" (Case 22, 22, 51, 2, 10) | Parents held hope for her | Hope from others |
+| "from repeated psychotherapy sessions... **the Voices and Sights are a part of me**" (Case 22, 22, 51, 4, 11) | Therapy led to accepting symptoms as part of herself | Self-acceptance |
+
+(Case 22 also describes suicidal thoughts in detail; these passages are not quoted.)
 
 ## 3. Axial coding
 (Open codes grouped into categories, with how they connect.)
