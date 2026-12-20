@@ -92,6 +92,11 @@ Reading order: 3, 19, 31, 5, 7, 32, 1, 25, 39, 26, 24, 2, 27, 36, 22, 10, 28, 8,
 | 28 | 15 | No | Repeats: illness as a lesson and source of wisdom; positive expectation; recovery as a choice; recovered despite being called "incurable" |
 | 29 | 6 | No | Repeats: told he would never recover; experiences as his guide; living by his own rules; growth; "schizophrenic" as part of a free identity |
 | 30 | 16 | No | Repeats: valued roles (business owner); husband's care and friends; separate selves "fused" into a balanced person; acceptance; wellness as perspective; hides name for her business |
+| 31 | 37 | No | Repeats: avoided services out of fear; side effects damaged confidence and relationships; now taking charge of physical health and of medication decisions |
+| 32 | 14 | No | Repeats: forced treatment and not being believed; one doctor who saw him as "not crazy"; learning from relapses; discovering strength. (Probably the same author as Case 15; coded separately as a separate narrative) |
+| 33 | 12 | No | Repeats: right medication after decades; accepting the diagnosis once it was explained by the change; writing a book; "nothing you can't accomplish" |
+| 34 | 11 | No | Repeats: coping without medication; voices no longer a problem; defining wellness himself; trying to help others |
+| 35 | 35 | No | Repeats: admitting the illness; shared experience with other patients; helping fellow patients; fear of losing his "original self"; a peer role model; a calling to help others as a psychotherapist |
 
 **Memo after 5 cases (19 Dec 2026).** Two strands keep appearing. (1) Outside supports: family, a trusted professional, a medication that suits the person (Cases 3, 19). (2) The person taking charge of their own recovery: choosing it, setting its pace, finding their own tools (Cases 31, 5, 7; also Case 19 choosing activities and refusing medication). A third strand, rebuilding a valued role or purpose (study, work, writing, advocacy), appears in Cases 3, 19 and 31. No theme is fixed yet; the next batch tests whether agency, support or purpose carries across cases, and how they relate.
 
@@ -104,6 +109,8 @@ Reading order: 3, 19, 31, 5, 7, 32, 1, 25, 39, 26, 24, 2, 27, 36, 22, 10, 28, 8,
 **Memo after 25 cases (20 Dec 2026).** No new codes in five consecutive cases (reads 21 to 25). Every case read fits the broadened theme. Janice Jordan states the integrated form exactly ("I am a person with schizophrenia. I am also a college graduate"); Case 17 holds both forms at once (keeps her name hidden, yet "not in any way ashamed of who I am"). Saturation of codes appears reached at read 20 (case 13): the last new code (keeping the illness outside the self) appeared at read 17 and only repeats followed. Reading continues through all 40 cases at the author's request, to test the theme against every case; the saturation point recorded for the Method is read 20, to be confirmed if the remaining 15 add nothing new.
 
 **Memo after 30 cases (20 Dec 2026).** No new codes in ten consecutive cases (reads 21 to 30), which confirms saturation. Cases 18, 6 and 16 add strong statements of the theme: therapy as a chance "to reconstruct myself" (Case 18), "I am a "schizophrenic"... I am free" (Case 6), and separate personalities "fused together into a wonderfully balanced person" (Case 16). Tammy Lambert's definition of recovery (living with "meaning and purpose" despite symptoms) matches the theme without being prompted.
+
+**Memo after 35 cases (20 Dec 2026).** Still no new codes (fifteen consecutive reads). Case 35 links medication adherence directly to identity: his therapist warned that each psychotic break would take "a little more of my original self". Case 37 is the thinnest narrative (a short statement on physical health); it fits through taking charge of her own health and decisions and regaining confidence, and is kept, not excluded.
 
 ## 2. Open coding
 Per case read: key passages copied with the relevant words in **bold**, an annotation, and a code. Reference = Name (or Case), case number, page, paragraph on that page, first line of the quote within the paragraph. Paragraph and line numbers come from `output/tools/case_lines.py` (layout-based); check each against the PDF before it is quoted in the report. Batch 1 references were re-checked line by line on 19 Dec 2026 (three corrected).
@@ -381,6 +388,49 @@ Per case read: key passages copied with the relevant words in **bold**, an annot
 | "**I have accepted that my world is not the same as everybody's**, but whose is" (Case 16, 16, 33, 4, 3) | Acceptance of her experiences | Self-acceptance |
 | "**being "well" is a matter of perspective**" (Case 16, 16, 33, 5, 1) | Defines wellness herself | Taking charge |
 | "**I do not want it to be believed that I am too insane to run my business**" (Case 16, 16, 33, 5, 4) | Stigma risk to her working identity | Stigma |
+
+### Read 31: Case 37 (page 86)
+| Passage | Annotation | Code |
+|---|---|---|
+| "**there was no talk of Recovery and life after diagnosis**" (Case 37, 37, 86, 1, 2) | Fear of side effects kept her away from services | Hiding from services; imposed hopelessness |
+| "as well as **my confidence, holding me back from forming any new relationships**" (Case 37, 37, 86, 3, 2) | Side effects damaged her confidence | Loss of self |
+| "**I am now looking after myself physically**" (Case 37, 37, 86, 4, 1) | A health drive she leads | Taking charge |
+| "**whether I decide** to continue to take medication or not" (Case 37, 37, 86, 4, 2) | Decision is hers | Being involved in decisions |
+
+### Read 32: Case 14 (pages 27-29)
+| Passage | Annotation | Code |
+|---|---|---|
+| "**I was never a willing patient**" (Case 14, 14, 27, 3, 2) | Rejected forced treatment | Rejecting the label |
+| ""**I know you are not crazy** but you look like one"" (Case 14, 14, 29, 1, 4) | One doctor saw the person behind the behaviour | Being seen as a person |
+| "**Nobody seemed to believe what I said**" (Case 14, 14, 29, 4, 1) | Others dismissed his account | Not being heard |
+| "**By acknowledging my weakness, I begin to discover my strength**" (Case 14, 14, 29, 8, 1) | Growth through relapses | Growth |
+| "The experiences I learnt from the previous relapses **help me to recognize its symptoms**" (Case 14, 14, 29, 9, 2) | Self-management learned from experience | Taking charge |
+
+### Read 33: Case 12 (page 24)
+| Passage | Annotation | Code |
+|---|---|---|
+| "**The noticeable difference convinced me I have the illness**" (Case 12, 12, 24, 2, 5) | Accepted the diagnosis after 19 years when medication worked | Accepting the illness |
+| "**I began trying to write about my experiences**" (Case 12, 12, 24, 3, 1) | Writing a book with professional support | Meaning-making |
+| "I would say I am "weller than well" and **it because I do take medication**" (Case 12, 12, 24, 5, 1) | Medication central for him | Finding the right medication |
+| "**Then there is nothing you can't accomplish**" (Case 12, 12, 24, 5, 9) | Capability restored | Confidence |
+
+### Read 34: Case 11 (page 23)
+| Passage | Annotation | Code |
+|---|---|---|
+| "**coping with schizophrenia without meds is possible**" (Case 11, 11, 23, 1, 2) | Medication-free for ten years | Self-directed recovery |
+| "hearing voices and **that is no longer a problem**" (Case 11, 11, 23, 2, 1) | Lives with voices | Self-acceptance |
+| "they couldn't seem to understand **that I was fine**" (Case 11, 11, 23, 3, 4) | Defines his own wellness against others' view | Taking charge |
+| "**was just trying to help them understand**" (Case 11, 11, 23, 3, 5) | Tries to help others | Using experience to help others |
+
+### Read 35: Case 35 (pages 83-84)
+| Passage | Annotation | Code |
+|---|---|---|
+| "**I was able to admit to myself that I had a mental illness**" (Case 35, 35, 83, 2, 2) | Acceptance two years after diagnosis | Accepting the illness |
+| "**Being around so many other people experiencing similar phenomenon** had a profound effect upon me" (Case 35, 35, 83, 2, 2) | Shared experience led to insight | Connection |
+| "**I began sharing the logic that helped me** to end my psychotic thinking with the other patients" (Case 35, 35, 83, 3, 2) | Helping peers already in hospital | Using experience to help others |
+| "my therapist's warning to me that with each psychotic break **I would lose a little more of my original self**" (Case 35, 35, 83, 6, 6) | Medication taken to protect his self | Preserved self |
+| "**Our friendship inspired me in profound ways**" (Case 35, 35, 84, 3, 3) | A professional with the same illness as a role model | Hope from others |
+| "**I've had the opportunity to help countless people find recovery**" (Case 35, 35, 84, 6, 2) | Became a psychotherapist | Valued identity; using experience to help others |
 
 ## 3. Axial coding
 (Open codes grouped into categories, with how they connect.)
