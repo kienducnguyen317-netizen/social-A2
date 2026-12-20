@@ -11,11 +11,11 @@ As at 20 December 2026, 16:00 (Vietnam time). Everything below is committed and 
 | Stage (from `docs/WORKFLOW.md`) | State | Main files |
 |---|---|---|
 | 0. Repository set-up | Done | `CLAUDE.md`, `STATUS.md`, `SETUP.md`, `docs/WORKFLOW.md` |
-| 1. Plan (report-planner) | v1 done; 15 of 26 basic questions answered; 11 wait for the theme lock; saturation and limitation answers revised 20 Dec | `docs/A2_report_plan.md`, `docs/A2_research_map.md` |
+| 1. Plan (report-planner) | v1 done; 15 of 26 basic questions answered; 11 wait for the core-category lock; saturation and limitation answers revised 20 Dec | `docs/A2_report_plan.md`, `docs/A2_research_map.md` |
 | 2. Case coding | **Done**: all 40 cases open-coded in random order; axial coding, mind map and selective coding drafted | `evidence-folder/A2_Grounded_Theory_Analysis.md` |
 | 3. Theme lock | **Waiting for you**: theme proposed, not yet confirmed | File 1, section 5 |
 | 4. Introduction and Method sources | **Done**: researched, all fetch-list items retrieved and read | `docs/A2_research_return.md`, `sources/` |
-| 5. Discussion sources | Not started (waits for the theme lock) | |
+| 5. Discussion sources | Not started (waits for the core-category lock) | |
 | Exemplar review (R31) | Not started | |
 | 6. First draft | Not started | |
 | 7-12. Cite-audit, refine, evidence File 2, build, submit | Not started | |
@@ -28,7 +28,7 @@ As at 20 December 2026, 16:00 (Vietnam time). Everything below is committed and 
 1. **Repository built** from your upload. Brief, FAQs, rubric and evidence-folder requirement in `brief/`; the two past example reports and your A1 in `brief/exemplars/`; the case file in `data/cases/`; Leedy & Ormrod (2005) and Morgan (1998) in `sources/` (both scanned, so their text copies come from OCR). Every file has a searchable text copy.
 2. **`CLAUDE.md` written for this report:** APA 7, word rule, case-citation format, inductive rules (no recovery literature in the Introduction, no discussion or statistics in Results, no quotes in Discussion, never sample size as a limitation), APA layout, voice rules.
 3. **Report plan v1** (report-planner skill): a checklist of 19 requirements, rubric marks, 26 basic questions with direct answers where possible, a word budget, guidance for each section from the two example reports and your A1, and a source plan.
-4. **Research map:** questions for each section with priorities; Discussion questions held until the theme exists.
+4. **Research map:** questions for each section with priorities; Discussion questions held until the core category exists.
 5. **Introduction and Method research** (Research mode): ABS prevalence statistics, definitions of mental disorder and recovery, qualitative vs quantitative sources, grounded theory and saturation sources. Five paywalled items listed for you.
 6. **Case index:** the 40 cases numbered by order of appearance (Tess = 7, matching the file's label). Reading order drawn at random once, before any reading (seed 20261219).
 7. **Line-reference tool** (`output/tools/case_lines.py`): prints any case page with paragraph and line numbers, finding paragraph breaks from the PDF layout.
@@ -36,7 +36,7 @@ As at 20 December 2026, 16:00 (Vietnam time). Everything below is committed and 
 
 ### 20 December 2026
 9. **Coding batches 2 to 8** (the remaining 35 cases), five per batch, in the drawn order, with a note after every five cases on what was emerging. Each reference was checked against the line tool while coding; errors found were fixed.
-10. **Axial coding, mind map and selective coding** written; core theme proposed.
+10. **Axial coding, mind map and selective coding** written; core category proposed.
 11. **DSM-5-TR definition** retrieved by you; p. 14 and the wording verified.
 12. **Guest et al. (2006), Braun & Clarke (2021), Azungah (2018), Ruggiano & Perry (2019)** retrieved by you and read in full; notes with page references written; the plan's saturation and limitation wording revised to match what the sources say.
 
@@ -65,12 +65,12 @@ Full list with reasons: `docs/decisions_log.md`.
 9. **Case numbering by order of appearance.** Named narrators are cited by name, e.g. (Tess, 7, 14, 3, 2); unnamed ones by case number, e.g. (Case 12, 12, 24, 2, 1). Format: name, case, page, paragraph on page, line in paragraph.
 10. **Case boundaries:** 40 cases. Cases 14/15 and 22/23 may share an author but are separate narratives, counted separately.
 11. **Reading order** drawn once before reading and recorded in File 1: 3, 19, 31, 5, 7, 32, 1, 25, 39, 26, 24, 2, 27, 36, 22, 10, 28, 8, 9, 13, 29, 17, 40, 4, 20, 18, 30, 15, 6, 16, 37, 14, 12, 11, 35, 21, 33, 34, 23, 38.
-12. **All 40 cases analysed** at your request (the case file advises against reading all, but this tests the theme against the whole set). The saturation point is still recorded.
+12. **All 40 cases analysed** at your request (the case file advises against reading all, but this tests the core category against the whole set). The saturation point is still recorded.
 13. **Saturation wording (revised 20 Dec):** the point at which further cases added no new codes or category properties, reached at read 20 (Case 13). Cite Guest et al. (2006, p. 65) and Saunders et al. (2018) for the concept. **Do not claim full theoretical saturation:** that requires theoretical sampling (choosing each case from the analysis so far; Braun & Clarke, 2021, p. 202), and cases here were drawn at random. Guest et al.'s 12-interview figure comes from structured interviews and is not used.
 
 ### Research and sources
 14. **No psychosis statistics in the Introduction.** They would name the case set's disorder before the analysis, which the FAQs advise against. Held for the Discussion.
-15. **No reading on what helps recovery until the theme is locked**, so the analysis stays inductive.
+15. **No reading on what helps recovery until the core category is locked**, so the analysis stays inductive.
 16. **Introduction statistic:** ABS (2023), National Study of Mental Health and Wellbeing 2020–2022: 42.9% of Australians aged 16–85 have had a mental disorder in their lifetime and 21.5% in the past year. Use 21.5%, not the interim 21.4%. (Status in the evidence log: REPORTED; check the ABS page before drafting.)
 17. **Mental disorder defined by WHO**, the same wording the ABS uses. DSM-5-TR (APA, 2022, p. 14) is verified and available as the clinical alternative.
 18. **Two limitations, neither about sample size** (revised 20 Dec):
@@ -86,7 +86,9 @@ Full list with reasons: `docs/decisions_log.md`.
 
 ## 4. Coding results
 
-### Proposed core theme: Reclaiming a self not defined by the illness
+*Terminology:* the result is called the **core category** (grounded theory). The brief calls it the "theme"; the report links the two terms once.
+
+### Proposed core category: Reclaiming a self not defined by the illness
 Across the 40 narratives, recovery was described less as symptoms ending than as a change in who the person understood themselves to be.
 
 ### Four categories (axial coding)
@@ -105,7 +107,7 @@ Across the 40 narratives, recovery was described less as symptoms ending than as
 ### Fit
 Every case fits. Cases still early in recovery or held back (9, 22, 37, 38) show the same process at an earlier or limited stage; none was excluded.
 
-### How the theme emerged (for the Results)
+### How the core category emerged (for the Results)
 - Read 1 (Case 3): recovery credited to outside supports.
 - Read 2 (Case 19): purposeful activity.
 - Read 3 (Case 31, Tracey May): choosing recovery against others' hopelessness; a preserved self.
@@ -144,7 +146,7 @@ Case 21 (49, 5, 1); Janice Jordan (4, 9, 2, 1); Case 24 (55, 3, 5); Case 18 (39,
 
 ## 6. Your choices still open
 
-1. **Confirm the theme** (or ask for it to be narrowed). Locking it unlocks the Discussion research and the 11 pending answers in the plan.
+1. **Confirm the core category** (or ask for it to be narrowed). Locking it unlocks the Discussion research and the 11 pending answers in the plan.
 2. **Recovery definition:** AHMAC (2013, p. 2) recommended for the Introduction, with Slade et al. (2014) kept for the Discussion. Confirm or swap.
 3. **Review the coding** in File 1, especially the notes after each batch and section 5. The coding decisions are yours.
 4. **Optional:** replace Azungah (2018) with Thomas (2006), the paper it relies on, for a stronger citation on inductive analysis.
@@ -155,8 +157,8 @@ Case 21 (49, 5, 1); Janice Jordan (4, 9, 2, 1); Case 24 (55, 3, 5); Case 18 (39,
 - Whether Canvas asks for an AI-use declaration (Claude has been used for coding support and research).
 
 ## 8. Next steps, in order
-1. Lock the theme.
-2. Discussion research: studies that support or contrast the theme (each evaluated); implications for recovery support; a validated scale that measures the theme, with its items and reliability; triangulation and mixed methods (Morgan, 1998).
+1. Lock the core category.
+2. Discussion research: studies that support or contrast the core category (each evaluated); implications for recovery support; a validated scale that measures the theme, with its items and reliability; triangulation and mixed methods (Morgan, 1998).
 3. Exemplar review (R31) and plan update.
 4. First draft (target about 1,990 words), with the trimming guide started.
 5. Cite-audit, then refine Phase A (critique) and Phase B (trim and compliance check).

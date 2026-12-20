@@ -517,7 +517,7 @@ flowchart LR
   B["B. Conditions<br/>right medication, relational care,<br/>family and friends, hope from others,<br/>being trusted"]
   C["C. Taking charge<br/>choosing recovery, own tools,<br/>persistence, own definition of wellness"]
   D["D. Rebuilding a valued identity<br/>roles and achievement, helping others,<br/>meaning and growth, self-acceptance"]
-  CORE(["CORE THEME<br/>Reclaiming a self not defined by the illness"])
+  CORE(["CORE CATEGORY<br/>Reclaiming a self not defined by the illness"])
   A --> C
   B -->|makes possible| C
   C --> D
@@ -526,18 +526,20 @@ flowchart LR
   C --> CORE
 ```
 
-Text outline: A (the self lost to the illness and to others' views) → C (the person takes charge), made possible by B (supports that offer hope and treat them as a person) → D (a valued identity rebuilt through roles, helping others, meaning and acceptance) = the core theme.
+Text outline: A (the self lost to the illness and to others' views) → C (the person takes charge), made possible by B (supports that offer hope and treat them as a person) → D (a valued identity rebuilt through roles, helping others, meaning and acceptance) = the core category.
 
 ## 5. Selective coding
 
-**Proposed core theme (author to confirm before it is locked): Reclaiming a self not defined by the illness.**
+*Terminology (20 Dec 2026):* in grounded theory, selective coding integrates the categories around a **core category** (Strauss and Corbin tradition). This file and the report use "core category" for the result of the analysis. The brief and FAQs call it the "theme"; the report links the two terms once. The dated memos in section 1.3 used "theme" at the time they were written and are left unchanged as the record of the work.
 
-Across the 40 narratives, recovery was described less as the end of symptoms than as a change in who the person understood themselves to be. Narrators began with a self taken over by the illness and by others' low expectations (Category A). Supports such as a suitable medication, a professional who treated them as a person, and family or friends who kept hope made change possible (Category B), and narrators then took charge of their recovery on their own terms (Category C). What they described as recovery was the rebuilt identity: a worker, student, parent or helper who accepted the illness as one part of the self or placed it outside the self (Category D). The core theme links all four categories and fits every case analysed, including cases still early in recovery or constrained (Cases 9, 22, 37, 38), which show the same process at an earlier or limited stage.
+**Proposed core category (author to confirm before it is locked): Reclaiming a self not defined by the illness.**
+
+Across the 40 narratives, recovery was described less as the end of symptoms than as a change in who the person understood themselves to be. Narrators began with a self taken over by the illness and by others' low expectations (Category A). Supports such as a suitable medication, a professional who treated them as a person, and family or friends who kept hope made change possible (Category B), and narrators then took charge of their recovery on their own terms (Category C). What they described as recovery was the rebuilt identity: a worker, student, parent or helper who accepted the illness as one part of the self or placed it outside the self (Category D). The core category links all four categories and fits every case analysed, including cases still early in recovery or constrained (Cases 9, 22, 37, 38), which show the same process at an earlier or limited stage.
 
 **Inductive path (for the Results).** The first case read (Case 3) credited outside supports. Case 19 introduced purposeful activity and Case 31 (Tracey May) introduced choosing recovery against others' hopelessness and a preserved self. By read 10 (Case 26) rebuilding a valued role with pride recurred, and by read 15 the identity pattern was stated as the working theme. Reads 17 to 20 (Cases 28, 8, 9, 13) broadened it to include people who place the illness outside the self. No new code or property appeared after read 20.
 
-**Saturation.** Theoretical saturation was reached at read 20 (Case 13). All 40 cases were analysed at the author's choice; reads 21 to 40 added no new codes and each fitted the core theme.
+**Saturation.** No new codes or category properties appeared after read 20 (Case 13). All 40 cases were analysed at the author's choice; reads 21 to 40 added nothing new and each fitted the core category. Because cases were drawn at random rather than by theoretical sampling, this is reported as saturation of codes and category properties, not full theoretical saturation (Braun & Clarke, 2021, p. 202; decisions log).
 
-**Other factors placed in relation to the theme (for the Results' contextualising paragraph).** Medication, therapy, family support and spirituality appeared often, but narrators described them as enabling conditions, or as resources within the rebuilt identity, rather than as recovery itself.
+**Other factors placed in relation to the core category (for the Results' contextualising paragraph).** Medication, therapy, family support and spirituality appeared often, but narrators described them as enabling conditions, or as resources within the rebuilt identity, rather than as recovery itself.
 
 **Strongest illustrative quotes (shortlist for the Results; check each against the PDF before use).** Case 21, 49, 5, 1 ('am I a manic-depressive?' versus 'a man who suffers'); Janice Jordan, 4, 9, 2, 1 ("I am a person with schizophrenia. I am also a college graduate"); Case 24, 55, 3, 5 ("it is part of who I am"); Case 18, 39, 1, 1 ("to reconstruct myself"); Case 27, 59, 2, 5 ("I knew I could do better"); Tracey May, 31, 74, 3, 1 ("I was told I was hopeless"); Vinny, 8, 15, 1, 1 ("non-schizophrenic"); Case 32, 78, 6, 1 ("My recovery didn't begin until I was stabilized"); Tammy Lambert, 30, 71, 4, 1 (recovery as "meaning and purpose").

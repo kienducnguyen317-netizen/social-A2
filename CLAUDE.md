@@ -26,7 +26,8 @@ Load the `report-instructions` skill at the start of every report task and apply
 - Topic: the process of recovery from the perspective of people experiencing mental illness. Aim stays broad (e.g. "to understand the experiences of recovery from mental illness"); no specific disorder named in the Introduction or aim.
 - Method: Grounded Theory (Leedy & Ormrod, 2005) with inductive reasoning; open, axial, selective coding; data saturation (cite a source, e.g. Guest et al., 2006, once verified).
 - Case selection: random, by a random number generator over the case numbers; no inclusion or exclusion criteria. Case numbering: by order of appearance in the file (Case 1 = first story); the case-to-page index lives in File 1 of the evidence folder and is fixed before coding starts.
-- Cases analysed, reading order, saturation point, the theme(s): [locked after Stage 3, coding].
+- Cases analysed, reading order, saturation point, the core category: [locked after Stage 3, coding]. Proposed core category (not yet locked): "Reclaiming a self not defined by the illness".
+- **Terminology:** the result of the analysis is the **core category** (grounded theory: selective coding integrates the categories around a core category). The brief's word is "theme"; the report states once, in the Method or at the start of the Results, that the core category is the major theme the study reports, then uses "core category" (and "categories" for the axial categories) throughout. Quote the brief's own words unchanged.
 - (Add further facts as the plan locks them: citation keys, the proposed quantitative tool. Change a locked fact only on new evidence, and update the plan in the same commit.)
 
 ## Constraints

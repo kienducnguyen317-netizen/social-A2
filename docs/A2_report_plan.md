@@ -79,7 +79,7 @@ Heaviest criteria for depth: Results and Discussion (20 of 40 report marks).
 
 - Question: How do people experiencing mental illness experience and explain their recovery?
 - Aim (locked wording, BQ11): "The aim of the current study was to understand the experiences of recovery from mental illness."
-- Theme (thesis equivalent): [ANSWER PENDING: Stage 3]. FAQs: focus on what contributed to recovery, one major theme, narrow and well described, with a short paragraph placing it among the other recovery factors seen.
+- Core category (thesis equivalent; the brief's "major theme"): proposed "Reclaiming a self not defined by the illness"; [ANSWER PENDING: author to lock]. Use "core category" in the report and link it once to the brief's word "theme". FAQs: focus on what contributed to recovery, one major theme, narrow and well described, with a short paragraph placing it among the other recovery factors seen.
 - Reader: the marker. The report reports a study already conducted ("the current study").
 
 ## 5. Section plan and word budget (2000 maximum; target 1960-1990)
