@@ -87,6 +87,11 @@ Reading order: 3, 19, 31, 5, 7, 32, 1, 25, 39, 26, 24, 2, 27, 36, 22, 10, 28, 8,
 | 23 | 40 (Stuart) | No | Repeats: diagnosis as relief; a non-judging volunteer he could trust; medication that worked; Everest as a symbol of his recovery; inspiring others |
 | 24 | 4 (Janice Jordan) | No | Repeats: hiding symptoms from fear of being "crazy"; asking for help as the turning point; long-term therapist and psychiatrist; others' faith in her ability; "a person with schizophrenia" and a graduate and editor |
 | 25 | 20 | No | Repeats: defying doctors' prognoses; a job that fits; determination; lost and regained independence; a psychiatrist and therapist who "turned my life around"; medication that worked; valuing each day; faith. (Narrative also describes self-harm and abuse; not quoted.) |
+| 26 | 18 | No | Repeats: glad not to be labelled; family presence (son, husband); humane care; reducing medication together; therapy to "reconstruct myself" and "love myself"; writing; leading a voice-hearers group; "a fighter" |
+| 27 | 30 (Tammy Lambert) | No | Repeats: supportive family; friends who relate; turning experience to help others; recovery as meaning and purpose despite symptoms; medication a small part; holistic self-care; positive attitude |
+| 28 | 15 | No | Repeats: illness as a lesson and source of wisdom; positive expectation; recovery as a choice; recovered despite being called "incurable" |
+| 29 | 6 | No | Repeats: told he would never recover; experiences as his guide; living by his own rules; growth; "schizophrenic" as part of a free identity |
+| 30 | 16 | No | Repeats: valued roles (business owner); husband's care and friends; separate selves "fused" into a balanced person; acceptance; wellness as perspective; hides name for her business |
 
 **Memo after 5 cases (19 Dec 2026).** Two strands keep appearing. (1) Outside supports: family, a trusted professional, a medication that suits the person (Cases 3, 19). (2) The person taking charge of their own recovery: choosing it, setting its pace, finding their own tools (Cases 31, 5, 7; also Case 19 choosing activities and refusing medication). A third strand, rebuilding a valued role or purpose (study, work, writing, advocacy), appears in Cases 3, 19 and 31. No theme is fixed yet; the next batch tests whether agency, support or purpose carries across cases, and how they relate.
 
@@ -97,6 +102,8 @@ Reading order: 3, 19, 31, 5, 7, 32, 1, 25, 39, 26, 24, 2, 27, 36, 22, 10, 28, 8,
 **Memo after 20 cases (20 Dec 2026).** Few new codes (the only new one is keeping the illness secret or outside the self). The identity pattern holds in every case so far but has two forms. Some narrators integrate the illness into who they are ("part of who I am": Cases 24, 25, 39, 22). Others place it outside the self: "non-schizophrenic" (Vinny, Case 8), "not mentally ill" (Case 9), a past period called "sick" (Case 28), a "mental-case" label she refuses to worry about (Case 13). Both forms share one process: the person stops letting the diagnosis, or other people's view of it, define who they are, and builds a self around their own strengths, roles and values. The candidate theme is broadened accordingly: **reclaiming a self not defined by the illness**. Case 9, still at the start, fits as the point before this change ("This, I need to change").
 
 **Memo after 25 cases (20 Dec 2026).** No new codes in five consecutive cases (reads 21 to 25). Every case read fits the broadened theme. Janice Jordan states the integrated form exactly ("I am a person with schizophrenia. I am also a college graduate"); Case 17 holds both forms at once (keeps her name hidden, yet "not in any way ashamed of who I am"). Saturation of codes appears reached at read 20 (case 13): the last new code (keeping the illness outside the self) appeared at read 17 and only repeats followed. Reading continues through all 40 cases at the author's request, to test the theme against every case; the saturation point recorded for the Method is read 20, to be confirmed if the remaining 15 add nothing new.
+
+**Memo after 30 cases (20 Dec 2026).** No new codes in ten consecutive cases (reads 21 to 30), which confirms saturation. Cases 18, 6 and 16 add strong statements of the theme: therapy as a chance "to reconstruct myself" (Case 18), "I am a "schizophrenic"... I am free" (Case 6), and separate personalities "fused together into a wonderfully balanced person" (Case 16). Tammy Lambert's definition of recovery (living with "meaning and purpose" despite symptoms) matches the theme without being prompted.
 
 ## 2. Open coding
 Per case read: key passages copied with the relevant words in **bold**, an annotation, and a code. Reference = Name (or Case), case number, page, paragraph on that page, first line of the quote within the paragraph. Paragraph and line numbers come from `output/tools/case_lines.py` (layout-based); check each against the PDF before it is quoted in the report. Batch 1 references were re-checked line by line on 19 Dec 2026 (three corrected).
@@ -325,6 +332,55 @@ Per case read: key passages copied with the relevant words in **bold**, an annot
 | "**The combination of the two turned my life around**" (Case 20, 20, 46, 3, 8) | New psychiatrist and therapist | Relational care |
 | "**She taught me to value each day** for what it brought" (Case 20, 20, 47, 2, 10) | A new outlook from therapy | Meaning-making |
 | "**I can work part time. I can read and watch movies**" (Case 20, 20, 47, 3, 1) | Ordinary capacities regained | Regaining self |
+
+### Read 26: Case 18 (pages 36-39)
+| Passage | Annotation | Code |
+|---|---|---|
+| "**To be marked with a label like that would likely have caused me to rebel** even more" (Case 18, 18, 36, 2, 3) | Glad never to have been told the diagnosis | Rejecting the label |
+| "**I was also treated humanely and kindly**" (Case 18, 18, 38, 6, 4) | Humane care helped her come off medication | Relational care |
+| "**Together, we worked to reduce the drugs**" (Case 18, 18, 38, 4, 9) | Shared decision with husband and clinicians | Being involved in decisions |
+| "**The presence of my son has always been helpful to me**" (Case 18, 18, 38, 6, 1) | Role as a mother kept her present | Valued role (parent); family support |
+| "an opportunity for me, as an adult, **to reconstruct myself**" (Case 18, 18, 39, 1, 1) | Psychotherapy as rebuilding the self | Rebuilding self |
+| "In this way **I finally learned to love myself**" (Case 18, 18, 39, 1, 4) | Self-acceptance | Self-acceptance |
+| "**I've also guided a self-help group for voice hearers**" (Case 18, 18, 39, 6, 1) | Helping others; public speaking on recovery | Using experience to help others |
+| "**I feel as if I have become a fighter**" (Case 18, 18, 39, 8, 5) | New, stronger self | Growth |
+
+### Read 27: Case 30, Tammy Lambert (pages 70-72)
+| Passage | Annotation | Code |
+|---|---|---|
+| "**I have an awesome, supportive family** who means the world to me" (Tammy Lambert, 30, 70, 4, 1) | "I would not be at this point... without them" | Family support |
+| "**We know what it is like to suffer** in life and therefore can relate to each other" (Tammy Lambert, 30, 70, 4, 5) | Friends with shared experience | Connection |
+| "**I have turned my negative experiences around to help others**" (Tammy Lambert, 30, 70, 4, 8) | Experience as a resource | Using experience to help others |
+| "**Recovery to me means that you are living the best life possible with meaning and purpose**" (Tammy Lambert, 30, 71, 4, 1) | Her own definition; symptoms continue | Meaning and purpose |
+| "**Medication is only a very small part of recovery**" (Tammy Lambert, 30, 71, 4, 6) | Mind, body and soul all matter | Holistic self-care |
+| "**After I developed a more positive perspective my whole life changed**" (Tammy Lambert, 30, 71, 8, 2) | Attitude as the turning point | Taking charge |
+
+### Read 28: Case 15 (pages 30-32)
+| Passage | Annotation | Code |
+|---|---|---|
+| "**"Schizophrenia" has taught me a very precious lesson in life**" (Case 15, 15, 30, 11, 1) | Illness as a source of wisdom | Meaning-making |
+| "**Positive expectation gives rise to positive outcome**" (Case 15, 15, 30, 13, 1) | Attitude shapes recovery | Taking charge |
+| "**What comes out of the whole crisis is a matter of choice**" (Case 15, 15, 31, 7, 4) | Recovery as a choice | Choosing recovery |
+| "**I've fully recovered from the so-called incurable** "paranoid schizophrenia"" (Case 15, 15, 31, 8, 2) | Recovered against the "incurable" label | Resisting imposed hopelessness |
+
+### Read 29: Case 6 (page 13)
+| Passage | Annotation | Code |
+|---|---|---|
+| "**I was told I would never recover**" (Case 6, 6, 13, 1, 2) | Professionals' verdict | Imposed hopelessness |
+| "**My so called schizophrenia has been my guide**" (Case 6, 6, 13, 2, 3) | Experiences reframed as discovery | Meaning-making |
+| "I **make up my own rules to suit myself**" (Case 6, 6, 13, 4, 2) | Living on his own terms | Self-directed recovery |
+| "**I will never stop growing**" (Case 6, 6, 13, 5, 2) | Growth | Growth |
+| "**I am a "schizophrenic," latitudinarian INTJ and this equates to I am free**" (Case 6, 6, 13, 6, 1) | Illness one part of a self he defines | Self-acceptance; valued identity |
+
+### Read 30: Case 16 (page 33)
+| Passage | Annotation | Code |
+|---|---|---|
+| "**My husband and I own our restaurant and our own house**" (Case 16, 16, 33, 1, 4) | Achievement at 22 | Valued roles |
+| "**Through many years of understanding and care from him**" (Case 16, 16, 33, 3, 6) | Husband's care; friends "would never leave" | Support network |
+| "fused together into **a wonderfully balanced person whose strength still astounds me**" (Case 16, 16, 33, 3, 9) | Integration into one self | Rebuilding self |
+| "**I have accepted that my world is not the same as everybody's**, but whose is" (Case 16, 16, 33, 4, 3) | Acceptance of her experiences | Self-acceptance |
+| "**being "well" is a matter of perspective**" (Case 16, 16, 33, 5, 1) | Defines wellness herself | Taking charge |
+| "**I do not want it to be believed that I am too insane to run my business**" (Case 16, 16, 33, 5, 4) | Stigma risk to her working identity | Stigma |
 
 ## 3. Axial coding
 (Open codes grouped into categories, with how they connect.)
