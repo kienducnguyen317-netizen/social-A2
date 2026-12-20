@@ -111,7 +111,7 @@ Core category: **Finding oneself again**. Research done after the core category 
 Above, per source. Common limits: mostly Western, English-language samples; syntheses interpret authors' interpretations. Strength: convergence across three independent syntheses (Leamy; Wood & Alsawy; Conneely) that identity is central to recovery from serious mental illness.
 
 ### S4.Q4 Implications (interventions acting on the self)
-- **Narrative Enhancement and Cognitive Therapy (NECT)**, a group intervention that targets self-stigma through psychoeducation, cognitive restructuring and work on one's personal story. **Hansson, Lexén & Holmén (2017)**, RCT, 106 randomised (87 completed), Sweden: NECT reduced self-stigma and improved self-esteem compared with treatment as usual; no difference in quality of life; effects stable at 6 months. https://doi.org/10.1007/s00127-017-1385-x (*Social Psychiatry and Psychiatric Epidemiology*, 2017; volume and pages to verify). Open (PMC5663807). Yanos et al. (2019) RCT in the USA: effects mainly on self-stigma and depended on setting (https://doi.org/10.1007/s00127-019-01702-0; optional).
+- **Narrative Enhancement and Cognitive Therapy (NECT)**, a group intervention that targets self-stigma through psychoeducation, cognitive restructuring and work on one's personal story. **Hansson, Lexén & Holmén (2017)**, RCT, 106 randomised (87 completed), Sweden: NECT reduced self-stigma and improved self-esteem compared with treatment as usual; no difference in quality of life; effects stable at 6 months. https://doi.org/10.1007/s00127-017-1385-x (*Social Psychiatry and Psychiatric Epidemiology, 52*(11), 1415–1423). Open (PMC5663807). Yanos et al. (2019) RCT in the USA: effects mainly on self-stigma and depended on setting (https://doi.org/10.1007/s00127-019-01702-0; optional).
 - **Peer support workers** and **individual placement and support (supported employment)**: evidence summarised in Slade et al. (2014, pp. 14–15), already read. Peer roles and work match the core category's "helping others" and "rebuilding roles" codes.
 - Conneely et al. (2021): recognise and discuss identity change in care.
 
@@ -129,7 +129,7 @@ Morgan (1998) in hand (OCR copy): sequential designs where qualitative work is f
 ### Reference entries to add (APA 7; verify before final)
 Conneely, M., McNamee, P., Gupta, V., Richardson, J., Priebe, S., Jones, J. M., & Giacco, D. (2021). Understanding identity changes in psychosis: A systematic review and narrative synthesis. *Schizophrenia Bulletin, 47*(2), 309–322. https://doi.org/10.1093/schbul/sbaa124
 
-Hansson, L., Lexén, A., & Holmén, J. (2017). The effectiveness of narrative enhancement and cognitive therapy: A randomized controlled study of a self-stigma intervention. *Social Psychiatry and Psychiatric Epidemiology*. [volume, issue, pages to verify] https://doi.org/10.1007/s00127-017-1385-x
+Hansson, L., Lexén, A., & Holmén, J. (2017). The effectiveness of narrative enhancement and cognitive therapy: A randomized controlled study of a self-stigma intervention. *Social Psychiatry and Psychiatric Epidemiology, 52*(11), 1415–1423. https://doi.org/10.1007/s00127-017-1385-x
 
 Leamy, M., Bird, V., Le Boutillier, C., Williams, J., & Slade, M. (2011). Conceptual framework for personal recovery in mental health: Systematic review and narrative synthesis. *British Journal of Psychiatry, 199*(6), 445–452. https://doi.org/10.1192/bjp.bp.110.083733
 
