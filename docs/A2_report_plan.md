@@ -51,7 +51,7 @@ Heaviest criteria for depth: Results and Discussion (20 of 40 report marks).
 | 1 | Abstract: broad statement of the problem | Mental illness affects a large share of the population, and how people themselves experience recovery is central to supporting it. | Abstract, sentence 1 |
 | 2 | Abstract: aim | The study aimed to understand the experiences of recovery from mental illness from the perspective of people who have lived through it. | Abstract, sentence 2 |
 | 3 | Abstract: participants, sample, procedure | [N] first-person case studies of people experiencing psychosis or schizophrenia were analysed with Grounded Theory and inductive reasoning until data saturation. | Abstract, sentence 3 |
-| 4 | Abstract: results | [ANSWER PENDING: theme, Stage 3] | Abstract, sentence 4 |
+| 4 | Abstract: results | One core category, "finding oneself again": recovery was described as finding a self the person recognised and valued again, beyond the illness and others' views of it. | Abstract, sentence 4 |
 | 5 | Abstract: discussion, previous research | [ANSWER PENDING: whether research supports the theme, Stage 5] | Abstract, sentence 5 |
 | 6 | Abstract: implications, limitations, future research | [ANSWER PENDING: Stage 5]; future research: a mixed-methods follow-up using a validated scale. | Abstract, sentences 6-7 |
 | 7 | Intro: background of the problem with statistics and why it is important | About two in five Australians aged 16-85 (42.9%) have had a mental disorder in their lifetime and one in five (21.5%) in the past year (ABS, 2023; verify E1-E2 on the ABS page); recovery matters because it shapes treatment and support. | Introduction, paragraph 1 |
@@ -68,7 +68,7 @@ Heaviest criteria for depth: Results and Discussion (20 of 40 report marks).
 | 18 | Results: quotes or paraphrases with full case references | [ANSWER PENDING: coding]; at least one per case cited. | Results, paragraphs 2-4 |
 | 19 | Results: explain how each quote supports the theme | One linking sentence after each quote or pair of quotes. | Results, paragraphs 2-4 |
 | 20 | Results: how saturation was achieved | [ANSWER PENDING: saturation point from coding record] | Results, last paragraph |
-| 21 | Discussion: summarise theme | [ANSWER PENDING: Stage 3] | Discussion, paragraph 1 |
+| 21 | Discussion: summarise the core category | Recovery was experienced as finding oneself again: moving from a self lost to the illness and to others' low expectations, through supports that kept hope and their own taking charge, to a valued identity in which the illness was one part of the self or kept outside it. | Discussion, paragraph 1 |
 | 22 | Discussion: compare with published research (concurrent validity) | [ANSWER PENDING: Stage 5 research] | Discussion, paragraph 2 |
 | 23 | Discussion: implications (rubric says "reducing discrimination": 2025 wording; read as understanding and supporting recovery, decisions log) | [ANSWER PENDING: Stage 5] | Discussion, paragraph 3 |
 | 24 | Discussion: limitations of qualitative research (not sample size) | Two limitations, each with its consequence: (a) the narratives were pre-existing published accounts written for another purpose, so no follow-up questions or member checking were possible and each reflects what its author chose to tell (Ruggiano & Perry, 2019, p. 91); (b) one analyst coded the data and judged saturation, so the theme reflects that analyst's interpretation (Azungah, 2018, p. 394; Braun & Clarke, 2021). Not sample size. | Discussion, paragraph 4 |
@@ -79,7 +79,7 @@ Heaviest criteria for depth: Results and Discussion (20 of 40 report marks).
 
 - Question: How do people experiencing mental illness experience and explain their recovery?
 - Aim (locked wording, BQ11): "The aim of the current study was to understand the experiences of recovery from mental illness."
-- Core category (thesis equivalent; the brief's "major theme"): proposed "Reclaiming a self not defined by the illness"; [ANSWER PENDING: author to lock]. Use "core category" in the report and link it once to the brief's word "theme". FAQs: focus on what contributed to recovery, one major theme, narrow and well described, with a short paragraph placing it among the other recovery factors seen.
+- Core category (thesis equivalent; the brief's "major theme"): **"Finding oneself again" (locked 20 Dec 2026)**; definition in CLAUDE.md (Locked facts). Use "core category" in the report and link it once to the brief's word "theme". FAQs: focus on what contributed to recovery, one major theme, narrow and well described, with a short paragraph placing it among the other recovery factors seen.
 - Reader: the marker. The report reports a study already conducted ("the current study").
 
 ## 5. Section plan and word budget (2000 maximum; target 1960-1990)

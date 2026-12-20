@@ -517,7 +517,7 @@ flowchart LR
   B["B. Conditions<br/>right medication, relational care,<br/>family and friends, hope from others,<br/>being trusted"]
   C["C. Taking charge<br/>choosing recovery, own tools,<br/>persistence, own definition of wellness"]
   D["D. Rebuilding a valued identity<br/>roles and achievement, helping others,<br/>meaning and growth, self-acceptance"]
-  CORE(["CORE CATEGORY<br/>Reclaiming a self not defined by the illness"])
+  CORE(["CORE CATEGORY<br/>Finding oneself again"])
   A --> C
   B -->|makes possible| C
   C --> D
@@ -532,7 +532,9 @@ Text outline: A (the self lost to the illness and to others' views) → C (the p
 
 *Terminology (20 Dec 2026):* in grounded theory, selective coding integrates the categories around a **core category** (Strauss and Corbin tradition). This file and the report use "core category" for the result of the analysis. The brief and FAQs call it the "theme"; the report links the two terms once. The dated memos in section 1.3 used "theme" at the time they were written and are left unchanged as the record of the work.
 
-**Proposed core category (author to confirm before it is locked): Reclaiming a self not defined by the illness.**
+**Core category (locked by the author, 20 December 2026): Finding oneself again.** Working label during analysis: "Reclaiming a self not defined by the illness"; renamed by the author for a shorter, more memorable label with the same meaning.
+
+*Definition:* Narrators described recovery as finding a self they recognised and valued again: a person with roles, worth and a say in their own life, beyond the patient the illness and other people had made of them. The illness either became one part of that self or was kept outside it, and the self found was sometimes the one they had before and sometimes a stronger one ("a fighter", Case 18). "Again" marks recovery as a return to owning and recognising oneself, not necessarily a return to the person before the illness.
 
 Across the 40 narratives, recovery was described less as the end of symptoms than as a change in who the person understood themselves to be. Narrators began with a self taken over by the illness and by others' low expectations (Category A). Supports such as a suitable medication, a professional who treated them as a person, and family or friends who kept hope made change possible (Category B), and narrators then took charge of their recovery on their own terms (Category C). What they described as recovery was the rebuilt identity: a worker, student, parent or helper who accepted the illness as one part of the self or placed it outside the self (Category D). The core category links all four categories and fits every case analysed, including cases still early in recovery or constrained (Cases 9, 22, 37, 38), which show the same process at an earlier or limited stage.
 

@@ -13,7 +13,7 @@ As at 20 December 2026, 16:00 (Vietnam time). Everything below is committed and 
 | 0. Repository set-up | Done | `CLAUDE.md`, `STATUS.md`, `SETUP.md`, `docs/WORKFLOW.md` |
 | 1. Plan (report-planner) | v1 done; 15 of 26 basic questions answered; 11 wait for the core-category lock; saturation and limitation answers revised 20 Dec | `docs/A2_report_plan.md`, `docs/A2_research_map.md` |
 | 2. Case coding | **Done**: all 40 cases open-coded in random order; axial coding, mind map and selective coding drafted | `evidence-folder/A2_Grounded_Theory_Analysis.md` |
-| 3. Theme lock | **Waiting for you**: theme proposed, not yet confirmed | File 1, section 5 |
+| 3. Core-category lock | **Done**: "Finding oneself again" (20 Dec) | File 1, section 5 |
 | 4. Introduction and Method sources | **Done**: researched, all fetch-list items retrieved and read | `docs/A2_research_return.md`, `sources/` |
 | 5. Discussion sources | Not started (waits for the core-category lock) | |
 | Exemplar review (R31) | Not started | |
@@ -88,7 +88,7 @@ Full list with reasons: `docs/decisions_log.md`.
 
 *Terminology:* the result is called the **core category** (grounded theory). The brief calls it the "theme"; the report links the two terms once.
 
-### Proposed core category: Reclaiming a self not defined by the illness
+### Core category (locked 20 Dec): Finding oneself again
 Across the 40 narratives, recovery was described less as symptoms ending than as a change in who the person understood themselves to be.
 
 ### Four categories (axial coding)
@@ -146,7 +146,7 @@ Case 21 (49, 5, 1); Janice Jordan (4, 9, 2, 1); Case 24 (55, 3, 5); Case 18 (39,
 
 ## 6. Your choices still open
 
-1. **Confirm the core category** (or ask for it to be narrowed). Locking it unlocks the Discussion research and the 11 pending answers in the plan.
+1. ~~Confirm the core category~~ Done: "Finding oneself again" locked 20 Dec.
 2. **Recovery definition:** AHMAC (2013, p. 2) recommended for the Introduction, with Slade et al. (2014) kept for the Discussion. Confirm or swap.
 3. **Review the coding** in File 1, especially the notes after each batch and section 5. The coding decisions are yours.
 4. **Optional:** replace Azungah (2018) with Thomas (2006), the paper it relies on, for a stronger citation on inductive analysis.
@@ -157,7 +157,7 @@ Case 21 (49, 5, 1); Janice Jordan (4, 9, 2, 1); Case 24 (55, 3, 5); Case 18 (39,
 - Whether Canvas asks for an AI-use declaration (Claude has been used for coding support and research).
 
 ## 8. Next steps, in order
-1. Lock the core category.
+1. ~~Lock the core category~~ (done).
 2. Discussion research: studies that support or contrast the core category (each evaluated); implications for recovery support; a validated scale that measures the theme, with its items and reliability; triangulation and mixed methods (Morgan, 1998).
 3. Exemplar review (R31) and plan update.
 4. First draft (target about 1,990 words), with the trimming guide started.
