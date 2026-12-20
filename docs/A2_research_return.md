@@ -8,6 +8,7 @@ Scope: Introduction and Method only (research map S1, S2). No recovery factors, 
 | Date | Version | Change |
 |---|---|---|
 | 19 Dec 2026 | v1 | S1.Q1-Q7, S2.Q1-Q4 filed from Research mode; lean set selected; paywalled items to fetch list |
+| 20 Dec 2026 | v2 | DSM-5-TR p. 14 verified; Guest et al. (2006), Braun & Clarke (2021), Azungah (2018), Ruggiano & Perry (2019) retrieved and read in full: status **retrieved**; notes in `sources/fetched_sources_notes.md`; saturation and limitation wording revised |
 
 ## Verified findings (status: extract unless stated)
 
@@ -29,7 +30,7 @@ Scope: Introduction and Method only (research map S1, S2). No recovery factors, 
 
 **S2.Q2 Inductive vs deductive (must).** Azungah (2018): deductive analysis applies codes derived from prior theory; inductive analysis builds themes from immersion in raw data. Paywalled (fetch list). Saunders et al. (2018) give a free alternative: Grounded Theory's theoretical saturation follows inductive logic.
 
-**S2.Q3 Saturation (must).** Guest et al. (2006): 60 interviews in rounds of six; most codes present by 12 (foundational; paywalled). Saunders et al. (2018): four models; Grounded Theory uses theoretical saturation (categories fully developed, no new properties); saturation is a judgement about unseen data. Open. Hennink & Kaiser (2022): review of 23 studies, saturation within 9-17 interviews in homogeneous samples with narrow aims. Open. Method wording: code in batches; stop when later narratives add no new properties to categories (theoretical saturation, not a number rule).
+**S2.Q3 Saturation (must).** [Retrieved and read 20 Dec 2026; see `sources/fetched_sources_notes.md` for page-referenced findings, which supersede the summary below.] Guest et al. (2006): 60 interviews in rounds of six; most codes present by 12 (foundational; paywalled). Saunders et al. (2018): four models; Grounded Theory uses theoretical saturation (categories fully developed, no new properties); saturation is a judgement about unseen data. Open. Hennink & Kaiser (2022): review of 23 studies, saturation within 9-17 interviews in homogeneous samples with narrow aims. Open. Method wording: code in batches; stop when later narratives add no new properties to categories (theoretical saturation, not a number rule).
 
 **S2.Q4 Saturation contested (nice).** Braun & Clarke (2021): saturation is poorly defined for reflexive thematic analysis; stopping is a situated judgement; "information power" as an alternative. Accepted manuscript free (UWE repository). Use in limitations, not as a reason to drop saturation (GT keeps theoretical saturation).
 
@@ -51,10 +52,10 @@ Scope: Introduction and Method only (research map S1, S2). No recovery factors, 
 | Chun Tie et al. (2019) | Peer-reviewed | open, extract | S2.Q1, S1.Q6 | Methods framework | Nursing-oriented |
 | Saunders et al. (2018) | Peer-reviewed | open, extract | S2.Q2-Q3 | Conceptual paper | Interview-based framing |
 | Hennink & Kaiser (2022) | Peer-reviewed | open, extract | S2.Q3 | Systematic review, 23 studies | Interviews, not written narratives |
-| Guest et al. (2006) | Peer-reviewed | paywalled | S2.Q3 | Empirical, 60 interviews | 20 years old (foundational exception) |
-| Azungah (2018) | Peer-reviewed | paywalled | S2.Q2 | Methods paper | Abstract only so far |
-| Braun & Clarke (2021) | Peer-reviewed | manuscript open | S2.Q4 | Critique | Targets thematic analysis |
-| Ruggiano & Perry (2019) | Peer-reviewed | paywalled | S1.Q7 | Critical review | Abstract only so far |
+| Guest et al. (2006) | Peer-reviewed | retrieved | S2.Q3 | Empirical, 60 interviews | 20 years old (foundational exception) |
+| Azungah (2018) | Peer-reviewed | retrieved | S2.Q2, S1.Q5 | Viewpoint paper (HRM, Ghana) | Not psychology; induction rests on Thomas (2006) |
+| Braun & Clarke (2021) | Peer-reviewed | retrieved | S2.Q4 | Critique | Targets thematic analysis |
+| Ruggiano & Perry (2019) | Peer-reviewed | retrieved | S1.Q7, limitations | Critical interpretive synthesis, 71 studies | About re-analysis of research data; applies to published narratives by analogy |
 
 ## Reference list (APA 7; only sources read in full move into the report)
 

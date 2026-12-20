@@ -10,7 +10,7 @@ As at 20 December 2026. Everything below is committed to `main`. Details and rea
 | Report plan | v1 done; 15 of 26 basic questions answered, the rest wait for the theme lock | `docs/A2_report_plan.md` |
 | Research map | Done (Introduction, Method, Discussion questions) | `docs/A2_research_map.md` |
 | Introduction and Method research | Filed; sources not yet read in full (cite-audit checks later) | `docs/A2_research_return.md`, `docs/A2_evidence_log.md` |
-| Fetch list | 5 paywalled items for you to download | `docs/fetch_list.md` |
+| Fetch list | All 5 retrieved and read (20 Dec); notes in `sources/fetched_sources_notes.md` | `docs/fetch_list.md` |
 | Case coding | All 40 cases coded in random order; axial coding, mind map, selective coding drafted | `evidence-folder/A2_Grounded_Theory_Analysis.md` |
 | Theme | **Proposed, not locked**: "Reclaiming a self not defined by the illness" | File 1, section 5 |
 | Discussion research | Not started (waits for the theme lock) | |
@@ -71,7 +71,6 @@ As at 20 December 2026. Everything below is committed to `main`. Details and rea
 
 - Canvas link to the case file (placeholder `[TO CONFIRM: Canvas URL]` in the plan).
 - Due date and number of submission attempts (Canvas).
-- Five fetch-list PDFs from RMIT Library: Guest et al. (2006), Azungah (2018), Ruggiano & Perry (2019), Braun & Clarke (2021), DSM-5-TR (page check only).
 - Check Canvas for an AI-use declaration requirement (Claude has been used).
 
 ## 6. Next steps (in order)

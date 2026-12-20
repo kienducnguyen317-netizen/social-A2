@@ -1,0 +1,825 @@
+
+=== PDF PAGE 1 ===
+Qualitative Research in Sport, Exercise and Health
+ISSN: 2159-676X (Print) 2159-6778 (Online) Journal homepage: www.tandfonline.com/journals/rqrs21
+To saturate or not to saturate? Questioning
+data saturation as a useful concept for thematic
+analysis and sample-size rationales
+Virginia Braun & Victoria Clarke
+To cite this article: Virginia Braun & Victoria Clarke (2021) To saturate or not to saturate?
+Questioning data saturation as a useful concept for thematic analysis and sample-
+size rationales, Qualitative Research in Sport, Exercise and Health, 13:2, 201-216, DOI:
+10.1080/2159676X.2019.1704846
+To link to this article:  https://doi.org/10.1080/2159676X.2019.1704846
+Published online: 26 Dec 2019.
+Submit your article to this journal 
+Article views: 146325
+View related articles 
+View Crossmark data
+Citing articles: 3555 View citing articles 
+Full Terms & Conditions of access and use can be found at
+https://www.tandfonline.com/action/journalInformation?journalCode=rqrs21
+=== PDF PAGE 2 ===
+To saturate or not to saturate? Questioning data saturation as a
+useful concept for thematic analysis and sample-size rationales
+Virginia Braun a and Victoria Clarke b
+aThe School of Psychology, The University of Auckland, Auckland, Āotearoa/New Zealand; bDepartment of Health
+and Social Sciences, Faculty of Health and Applied Sciences, University of the West of England, Bristol, UK
+ABSTRACT
+The concept of data saturation, de ﬁned as ‘information redundancy ’ or
+the point at which no new themes or codes ‘emerge’ from data, is widely
+referenced in thematic analysis (TA) research in sport and exercise, and
+beyond. Several researchers have sought to ‘operationalise’ data satura-
+tion and provide concrete guidance on how many interviews, or focus
+groups, are enough to achieve some degree of data saturation in TA
+research. Our disagreement with such attempts to ‘capture’ data satura-
+tion for TA led us to this commentary. Here, we contribute to critical
+discussions of the saturation concept in qualitative research by interrogat-
+ing the assumptions around the practice and procedures of TA that inform
+these data saturation ‘experiments’, and the conceptualisation of satura-
+tion as information redundancy. We argue that although the concepts of
+data-, thematic- or code-saturation, and even meaning-saturation, are
+coherent with the neo-positivist, discovery-oriented, meaning excavation
+project of coding reliability types of TA, they are not consistent with the
+values and assumptions of re ﬂexive TA. We encourage sport and exercise
+and other researchers using re ﬂexive TA to dwell with uncertainty and
+recognise that meaning is generated through interpretation of, not exca-
+vated from, data, and therefore judgements about ‘how many’ data items,
+and when to stop data collection, are inescapably situated and subjective,
+and cannot be determined (wholly) in advance of analysis.
+ARTICLE HISTORY
+Received 27 September 2019
+Accepted 10 December 2019
+KEYWORDS
+Codebook; coding reliability;
+data adequacy; information
+power; information
+redundancy; interpretation;
+meaning; reﬂexive; sample;
+theoretical saturation
+“Of course we saturate, but . . . ”
+This quotation was the start of a question about determining sample size that a postgraduate
+student asked one of us in an ‘ask me anything’ session on qualitative health research. The phrasing
+of the question – in the classic disclaimer format (e.g. van Dijk 1992) – is revealing. It signals
+saturation as both taken-for-granted, unquestioned, and maybe even unquestionable, as
+a criterion for determining sample size in qualitative research ( ‘of course we saturate ’), but as also
+failing to provide all the answers ( ‘but . . .’). The confused student never got to ﬁnish her question;
+Victoria interrupted to challenge the taken-for-granted status of saturation, something we inter-
+rogate here in this paper. We aim to contribute to critical discussions of the saturation concept in
+qualitative research, and particularly the notions of code-, data- or thematic-saturation often
+employed in thematic analysis (TA) research, including research citing the re ﬂexive TA approach
+we have outlined (Braun and Clarke 2006, 2019). We home in on a cluster of papers that have sought
+to provide concrete guidance for determining how many interviews or focus groups are enough to
+achieve some degree of ‘information redundancy ’ or data saturation in TA research, in advance of
+CONTACT Virginia Braun V.Braun@auckland.ac.nz The School of Psychology, The University of Auckland, Private Bag
+92019, Auckland 1142, Āotearoa/New Zealand
+QUALITATIVE RESEARCH IN SPORT, EXERCISE AND HEALTH
+2021, VOL. 13, NO. 2, 201 –216
+https://doi.org/10.1080/2159676X.2019.1704846
+© 2019 Informa UK Limited, trading as Taylor & Francis Group
+=== PDF PAGE 3 ===
+data collection and analysis, by eﬀectively ‘operationalising’ the saturation concept. We question the
+assumptions underlying the procedures and practices of TA, and the conceptualisation of data
+saturation, in these papers. This paper extends our critique of practices around determining sample
+size in TA; elsewhere we have questioned the coherence of statistical models for determining sample
+size in TA research in advance of data collection (Braun and Clarke 2016). We continue to use the
+language of ‘sample size ’ in this paper, despite feeling that this, itself, risks evoking the very neo-
+positivist-empiricist framings we are calling into question.
+Saturation as information redundancy
+The concept of saturation, often broadly and loosely deﬁned as information redundancy (Lincoln and
+Guba 1985), the point at which no new information, codes or themes are yielded from data, evolved
+from the more tightly conceived notion of theoretical saturation in grounded theory. Theoretical
+saturation has been de ﬁned as the point at which the properties of categories and the relationships
+between categories are comprehensively explained so that a theory can arise (Morse 2015).
+Theoretical saturation is inextricably linked to the practice of theoretical sampling and concurrent
+practices of data collection and analysis in grounded theory (Hennink, Kaiser, and Marconi 2017;
+Morse 2015;O ’Reilly and Parker 2012; Saunders et al. 2017; Vasileiou et al. 2018), meaning that
+theoretical saturation cannot be determined in advance of data collection and (at least some) data
+analysis. Dey ( 1999, 257) described saturation as an ‘unfortunate metaphor ’; it suggests complete-
+ness of understanding and a determinable, ﬁxed point for stopping data collection. Some have
+argued that this was never the intention of the original grounded theory proponents, Glaser and
+Strauss ( 1967; see Nelson 2016; Saunders et al. 2017), and that the language of ‘no new ’ does not
+capture the nuances of their conceptualisation of theoretical saturation and the re ﬁnements of the
+concept in both their and others ’ later work (Low 2019). However, it is clear grounded theorists ’
+statements around repetition and redundancy –‘ no additional data ’ (Glaser and Strauss 1967, 61)
+and ‘no new properties ’ (Charmaz 2006, 189) – have informed the widespread conceptualisation of
+saturation as information redundancy (Low 2019).
+Dey suggested the phrasetheoretical suﬃciency as an alternative to saturation, to capture the notion
+that data collection stops when the researcher has reached a su ﬃcient or adequate depth of under-
+standing to build a theory. Nelson ( 2016) similarly suggested conceptual density or conceptual depth.
+From this perspective, theoretical saturation is as much, or even more, about the quality of data
+collected – their richness, depth, diversity and complexity, what can be glossed as data or sampling
+adequacy – as it is about simply thequantity of data collected (Fusch and Ness2015). However, in much
+wider qualitative discussion, saturation– explicitly or implicitly conceptualised as‘no new information’–
+appears often as a shorthand simply to rationalise and validate the sample size. We use the term data
+saturation in this paper to capture such widely used information redundancy conceptualisations of
+saturation (e.g. reﬂected in notions of code and thematic saturation).
+Data saturation – a qualitative research requirement?
+The concept of data saturation (especially as or for validity) is ﬁrmly embedded within (certain)
+qualitative research logics. For Constantinou, Georgiou, and Perdikogianni ( 2017), data saturation is
+‘the ﬂagship of validity for qualitative research ’ (p. 585), a criterion that ‘meets with the ontological
+and epistemological foundations of qualitative research ’ (p. 583). The opening line of a paper on
+sampling and qualitative research for PhDs states that ‘a number of issues can a ﬀect sample size in
+qualitative research; however, the guiding principle should be the concept of saturation ’ (Mason
+2010: para 1). (Data) saturation has also been identi ﬁed as the most commonly evoked justi ﬁcation
+for sample size in qualitative research in the health domain (Vasileiou et al. 2018). Many widely
+acknowledged ‘titans’ of qualitative health and applied research (e.g. Chamberlain 2010; Morrow
+2005; Morse 1995, 2015; Sandelowski 1995) are frequently cited as proponents of saturation, and as
+202 V. BRAUN AND V. CLARKE
+=== PDF PAGE 4 ===
+evidence for the relevance of the concept for (all) qualitative research. We are even cited as
+recommending that a minimum of 12 interviews is required ‘to reach data saturation ’ (Picariello
+et al. 2017, 386) – though we do not say anything like this in the source cited (Braun and Clarke 2013).
+(Data) saturation as criteria for quality also features in ‘quality checklists, ’ such as the 32-item
+Consolidated Criteria for Reporting Qualitative Research (COREQ) checklist for interview and focus
+group research (Tong, Sainsbury, and Craig 2007), compiled from 22 checklists, and widely used in
+health research. Item 22 is ‘data saturation . . . Was data saturation discussed? ’ Similarly, the Critical
+Appraisal Skills Programme 10-item checklist for qualitative research (CASP, 2018) suggests readers
+consider if the researcher has discussed saturation of data. The American Psychological Association
+Publications and Communications Board Working Group ’s Journal Article Reporting Standards for
+Qualitative Research (JARS-Qual) recommend authors discuss the rationale for stopping data collec-
+tion and o ﬀer saturation as an exemplar (Levitt et al. 2018). In this way, saturation – often not
+deﬁned – becomes normalised as conceptual tool and implicit evidence of good practice, for
+qualitative researching. Leading to a situation where, for the student quoted above, a disclaimer
+format was deployed when asking a question suggesting saturation might not be the full answer.
+‘Evidencing’ data saturation for TA research
+Data saturation has also become closely linked to TA. Greg Guest, a proponent of one type of
+approach to TA, has described data saturation as the ‘gold standard’ for determining sample size in
+purposive samples in qualitative health research (Guest, Bunce, and Johnson 2006: 60; see Guest,
+MacQueen, and Namey 2012). Setting aside for now a failure to explain why data saturation is the
+gold standard – something we are troubled by – Guest, Bunce, and Johnson ( 2006) and
+Constantinou, Georgiou, and Perdikogianni (2017) are among a number of authors who have sought
+to (to some extent) ‘operationalise’ the concept of data saturation in TA (and its close cousin quali-
+tative content analysis), to provide practical guidance on estimating sample size in advance of data
+collection (see also Ando, Cousins, and Young 2014; Coenen et al. 2012; Francis et al. 2010; Guest,
+Namey, and McKenna 2017; Hagaman and Wutich 2017; Hancock et al. 2016; Hennink, Kaiser, and
+Marconi 2017; Hennink, Kaiser, and Weber 2019; Namey et al. 2016). In the wider methodological
+context, concrete sample guidance around ‘how many is enough ’– based on ‘data saturation ’– is
+seductive, especially when the number is relatively small and therefore eminently achievable,
+particularly when time and resources are tight.
+Guest, Bunce, and Johnson ( 2006)d e ﬁned saturation as: 1) data saturation –‘ the point in data
+collection and analysis when new information produces little or no change to the codebook ’ (p. 65),
+with changes consisting of the addition of new codes and re ﬁnements of code de ﬁnitions; and 2) as
+‘thematic exhaustion’ (p. 65) – the point at which no new themes ‘emerge’ from data. This deﬁnition is
+consistent with the conceptualisation of saturati on as information redundancy. Using data from an
+interview study, Guest et al. found that 94% of what they call high frequency codes, codes applied to
+many interview transcripts, were identiﬁed within theﬁrst 6 interviews and 97% after 12 interviews (they
+reviewed theme development and their codebook after every sixth interview, hence the multiples of six;
+no rationale was given for this). Thus,‘data saturation had for the most part occurred by the time we had
+analysed twelve interviews’( p .7 4 ) .G u e s t ,B u n c e ,a n dJ o h n s o n(2006) contextualised this claim, in relation
+to the fairly narrow objectives of their study, the relatively homogenous population and the degree of
+structure to the interviews (similar questions were asked of all participants), and queried the‘generalisa-
+bility’ of their ﬁndings.
+Unfortunately, their nuancing is often lost when their paper is referenced as evidence that it is
+possible to achieve (data) saturation in 12 or even 6 interviews (or other data items) in TA research,
+including research citing our approach – an approach quite diﬀerent from Guest, Bunce, and Johnson
+(2006). As an example, in research assessing the thematic content of videos, Marshall et al. ( 2018)
+deployed (data) saturation as the justiﬁcation for the size of the sample selected for TA. They de ﬁned
+saturation as‘the point at which no new themes are emerging from the data’(p. 608), and, citing Guest,
+QUALITATIVE RESEARCH IN SPORT, EXERCISE AND HEALTH 203
+=== PDF PAGE 5 ===
+Bunce, and Johnson ( 2006) noted that ‘data saturation was assessed upon viewing the eighth video
+and again upon viewing the twelfth video, as this is regarded the minimum sample size for reaching
+data saturation’ (p. 608). In another example, Schweitzer, van Wyk, and Murray ( 2015)s e e m e dt ou s e
+saturation – they used the term ‘theoretical saturation’ to refer to no new information – to determine
+sample size during data collection: ‘Recruitment continued until theoretical saturation had been
+achieved at 12 participants; this is consistent with Guest, Bunce, and Johnson ( 2006) who found that
+data saturation in thematic analysis occurred at approximately 12 interviews ’ (p. 110). And, from the
+ﬁeld of exercise research, with saturation de ﬁned around ‘no new emergent themes ’ in transcripts,
+Eynon, Donnell, and Williams ( 2018, 1479) reported: ‘through using a set of nine interviews, data
+saturation occurred after eight analysed transcripts, with the ﬁnal transcript used to further substanti-
+ate the themes outlined (Guest, Bunce, and Johnson 2006)’.
+Some researchers report engaging in simultaneous data collection and analysis, connected to
+data saturation:
+Data analysis was intertwined with the interview process from the beginning. This analysis helped the interview
+process, provided new topics and enabled detection of data saturation. Data saturation, meaning that no new
+codes emerged from the analysis, was reached after 24 interviews. Two additional interviews were performed in
+which data saturation was con ﬁrmed (Bragaru et al. 2013).
+Data saturation, here deﬁned as no new codes, was determined during data collection and from data
+analysis. Other researchers seem to determine data saturation on the basis of their impressions of the
+data during or after data collection. For example, ‘the principal investigator reviewed the audiotaped
+and transcribed notes throughout the study to monitor saturation, ending data collection when
+saturation was reached in both subsamples. Interviewers also discussed saturation and key ﬁndings
+together after each interview session ’ (Underhill et al. 2015, 670).
+These examples illustrate the ways data saturation – variously de ﬁned as no new information,
+codes or themes (mentions of no further code and theme reﬁnements are far less common) – has
+been used to determine sample size at various points in the TA process: during data collection/prior
+to analysis, following what might be called data familiarisation, and during data analysis itself (which
+may or may not be independent of data collection). Within such claims, (data) saturation is
+commonly referenced a way that leaves unclear how exactly it was de ﬁned and indeed determined
+(Bowen 2008; Malterud, Siersma, and Guassora 2016), as if it is self-explanatory (as in the widely used
+‘the data were saturated, ’ or ‘a point of saturation was achieved ’ [Marshall, Donovan-Hall, and Ryall
+2012, 19]). This suggests to us that the concept of data saturation is used, at least partly, and perhaps
+wholly in some instances, as a rhetorical device, rather than a considered methodological practice,a n
+orientation to and deployment of a concept often perceived to act as a concrete and de ﬁnitive
+guarantor of the appropriateness of sample size (Morse 2015).
+Other data saturation ‘experiments’ for or with TA have concluded that data saturation can be
+achieved in similarly small(er) samples (of interviews/focus groups). For example, Constantinou,
+Georgiou, and Perdikogianni ( 2017, 582) claimed that ‘all possible themes ’ were found after inter-
+view 7. Francis et al. ( 2010) aligned with Guest, Bunce, and Johnson ( 2006) in claiming that 10 + 3
+interviews was ‘a fairly eﬀective guide’ (p. 1241) for sample size in theory-based analysis, comparing
+this to the 0.05 signi ﬁcance criterion in quantitative research. The +3 referred to the number of
+interviews without any additional material, they claimed as needed to con ﬁrm the stopping criteria.
+Ando, Cousins, and Young ( 2014) reported that 12 interviews provided all of the themes identi ﬁed
+and most of the codes from a sample of 39 interviews. Thus, they concluded that 12 interviews
+‘should be a su ﬃcient sample size for thematic analysis where higher level concepts are concerned ’
+(p. 7). They illustrated their understanding of higher-level concepts with an example (the e ﬀect of
+general physiological symptoms on well-being) and contrasted this with an example of a lower level
+concept (a list of sensory symptoms and their distinct di ﬀerences). Hagaman and Wutich ( 2017),
+drawing on interviews collected from four sites and a total sample of 132 respondents, focused on
+‘thematic saturation ’ and how many interviews it took to identify (site-speci ﬁc) ‘common themes ’
+204 V. BRAUN AND V. CLARKE
+=== PDF PAGE 6 ===
+and (cross-cultural) ‘metathemes’ three times – three because ‘this is the minimum number needed
+to fully understand and de ﬁne the themes ’ (p. 27). They identi ﬁed that 16 interviews or fewer were
+enough to identify common themes from relatively homogenous, site-speci ﬁc groups (but 20 – 40
+interviews were needed to reach saturation for metathemes).
+So, with the exception of ‘metathemes’ (Hagaman and Wutich 2017, 26), recommended sample
+sizes to achieve data saturation within TA have ranged from 6 to 16 interviews, depending on the
+speciﬁc characteristics of the research and the degree of data saturation required. And, indeed, with
+where and how data saturation is evidenced. But the concrete guidance provided by these papers
+often seems to rely on rather arbitrary and largely unexplained criteria, for what counts as data
+saturation – saturation is, ironically, rather poorly ‘operationalised’ in these ‘experiments’. Is a theme
+‘saturated’after three instances have been identiﬁed (Hagaman and Wutich2017)? Is a code ‘saturated’
+when one instance has been identiﬁed? That assumption seems evident in all of the papers, with the
+exception of Hennink, Kaiser, and Marconi's ( 2017, 2019) concept of meaning saturation; they sug-
+gested the necessity of distinguishing between code- and meaning-saturation, and di ﬀerent types of
+codes, and o ﬀered a re ﬁnement of Guest, Bunce, and Johnson's ( 2006)s a t u r a t i o n‘experiment’.
+Drawing on data from a 25-interview study, Hennink, Kaiser, and Marconi ( 2017) critiqued Guest,
+Bunce, and Johnson (2006) for prioritising prevalence of codes and themes, rather than meaning,a n d
+the development of a full understanding of the phenomena. Indeed, Hennink, Kaiser, and Marconi's
+(2017) conceptualisation of saturation returns us closer to the original grounded theory conceptualisa-
+tion as theoretical saturation, focused on the facets of a concept (or a theme). Hennink, Kaiser, and
+Marconi (2017)d eﬁned code saturation as ‘the point when no additional issues are identi ﬁed and the
+codebook begins to stabilise’ (p. 594), which encompassed both the reﬁnement of existing codes and
+the addition of new codes. They distinguished between four types of codes: 1) inductive (content-
+driven and raised by participants); 2) deductive (researcher-driven and developed from the interview
+guide); 3) concrete (capturing explicit, de ﬁnitive issues); and 4) conceptual (capturing abstract con-
+structs). Meaning saturation was deﬁned as ‘the point when we fully understood issues, and when no
+further dimensions, nuances, or insights of issues can be found ’ (p. 594). Similar to Guest, Bunce, and
+Johnson (2006), they reported that code saturation was reached after nine interviews: theﬁrst interview
+contributed 53% of codes and 75% of high prevalence codes, ‘thus, by nine interviews, the range of
+common thematic issues was identi ﬁed, and the codebook had stabilized ’ (p. 598). High prevalence
+concrete codes were identi ﬁed and reached meaning saturation earlier, in nine interviews or fewer.
+However, low prevalence conceptual codes were identi ﬁed later, and required between 16 and 24
+interviews to reach meaning saturation, or did not reach meaning saturation. Despite their more
+nuanced take, Hennink, Kaiser, and Marconi's ( 2017) study still suggested that various degrees of
+(meaning) saturation are possible in a sample of 25 interviews, which incidentally is around the mean
+sample size for interview studies identiﬁed in several reviews (e.g. N = 21-23 in Clarke and Braun 2019;
+N = 31 in Mason 2010).1
+The criteria for (data) saturation across these ‘experiments’ appear to rely on an understanding of
+codes and themes as entities that pre-exist analysis (to some extent), that reside in data, that codes
+and themes are ﬁxed and unchanging, and that instances of a theme are interchangeable, rather
+than being the product or output of analysis and representing situated and contextual interpreta-
+tions of data (Sim et al. 2018a) – the latter being how we conceptualise themes in re ﬂexive TA (Braun
+and Clarke 2019). Even Hennink, Kaiser, and Marconi ( 2017, 2019), who distinguished between code
+and meaning saturation, seemed to regard meaning as ‘in’ data, awaiting identi ﬁcation. This con-
+ceptualisation also suggests to us that in these (data) saturation ‘experiments,’ codes capture
+relatively slight observations, or insights about the obvious or concrete – things that are somewhat
+‘easily’ evidenced. But, as we will argue later, it can (and maybe should) be more complex than that.
+Regardless of the particular deﬁnition of saturation used, these studies collectively demonstrate an
+implicit and explicit lauding of (data) saturation as a gold standard for determining interview sample
+size in TA research, and something to be aspired to. And, with the conclusions they have reached, it is
+QUALITATIVE RESEARCH IN SPORT, EXERCISE AND HEALTH 205
+=== PDF PAGE 7 ===
+something apparently achievable in the sample sizes typical of (much) published and doctoral
+research. But there is far more at play and at stake in considering saturation in (and beyond) TA.
+Questioning saturation
+There is, concurrently, increasing critical discussion related to both the imprecise use of saturation
+(e.g. Bowen 2008; Fusch and Ness 2015; Kerr, Nixon, and Wild 2010; Mason 2010; Saunders et al. 2017;
+Vasileiou et al. 2018) and its often-unquestioned acceptance as a gold standard for qualitative
+inquiry. Some argue that the saturation concept is not conceptually consistent with all forms of
+quality inquiry (e.g. O ’Reilly and Parker 2012; Sim et al. 2018b): for Nelson ( 2016, 5), for instance, ‘it is
+not an “atheoretical” generic research tool that can be applied in any qualitative research design ’.
+Low (2019) went further, arguing that saturation deﬁned as no new information ‘is a logical fallacy, as
+there are always new theoretical insights to be made as long as data continues to be collected and
+analysed’ (p. 131). We concur with such critique.
+However, such critique sits surrounded – often smothered – by the wider conceptualisation of
+data saturation as the gold standard, relatively easily achieved in TA research, a routine item on
+quality checklists, and championed by various TA proponents and qualitative research titans. Indeed,
+we hear from researchers who use our reﬂexive TA approach (e.g. Braun and Clarke 2006; Braun et al.
+2019) but reference data or thematic saturation in their publications, because reviewers and editors
+required it, often citing checklists like COREQ or CASP. And researchers often pragmatically acquiesce
+to reviewers ’ and editors ’ demands, even though they hold some critique or question of (data)
+saturation. For these researchers, the concept of (data) saturation is deployed as the rhetorical device
+we mentioned earlier, a ‘quality assurance ’ mechanism to get ‘passed’ by the gatekeepers of
+knowledge. That quality checklist criteria can become hoops for researchers to jump through, and
+actually encourage what many would consider to be bad practice – rather than ‘improv[ing] the
+quality of reporting of qualitative research ’ (Tong, Sainsbury and Craig 2007, 356), as the authors of
+the COREQ checklist hoped – is well acknowledged (e.g. O ’Reilly and Parker 2012; Reicher 2000).2
+Where does this leave the TA researcher? Is data saturation a valid or ideal measure for TA sample-
+size rationalisation? Does demonstrating, or even just claiming, data saturation give validity to the
+sample size utilised? Or is data saturation at best unhelpful or meaningless, and at worst problematic,
+as a concept for sample size in TA? Some clearly see it like that! When Victoria tweeted about writing
+a commentary entitled ‘Is saturation a useful concept for TA?’and joked all she had written so far was
+‘No’, the tweet garnered numerous virtual high- ﬁves. But others responded with curiosity, asking
+a version of ‘if not saturation, then what?, ’ demonstrating now much saturation has permeated our
+qualitative logics. Our answer to these trick(y) questions is – of course – it depends . Whether data
+saturation is a useful concept for TA research depends on how TA and qualitative researching are
+conceptualised, and how data saturation itself is de ﬁned and determined. And even when these
+latter are clari ﬁed, the usefulness of data saturation for reﬂexive TA, speciﬁcally, is still questionable.
+Reviewers and editors wielding copies of Guest, Bunce, and Johnson ( 2006) or the COREQ checklist,
+take note: data saturation is not a universally useful or meaningful concept for all types of TA research
+(see also O ’Reilly and Parker 2012).
+Data saturation is not a useful concept for all types of TA: problems and tensions
+The authors of empirical explorations of data (and meaning) saturation and sample size tend to o ﬀer
+caveats that limit the transferability of their recommendations. As noted, these are often ignored,
+and advice taken as a more generalised rule. While such poor citation practice is certainly troubling,
+we are more troubled by the unacknowledged assumptions around both TA and saturation in the
+original papers, which limit the applicability of saturation guidelines. For example, the authors tend
+to discuss TA (and qualitative content analysis) as if it is a singular method. 3 A general lack of
+recognition or acknowledgement of plurality of TA as a method in ‘data saturation experiments ’ no
+206 V. BRAUN AND V. CLARKE
+=== PDF PAGE 8 ===
+doubt informs the misperception that such papers provide guidance relevant to all types of TA,
+including reﬂexive TA. So a vital ﬁrst point in considering data saturation and TA is therefore that TA
+is not a singular method.
+We generally (currently) distinguish between three main‘types’of TA, which we term coding reliability,
+codebook and reﬂexive (Braun et al.2019). These clusters are divergent in both procedure and underlying
+philosophy. Authors of ‘data saturation experiments’ typically use either codebook or coding reliability
+versions of TA– approaches to TA which centre on the use of a structuredcodebook, determined prior to
+data analysis, or on the basis of (some) data familiarisation orsome early coding. The codebook is then
+typically applied to the entire dataset, in coding reliability TA, or used to document the occurrence of
+codes in (some) codebook TA. This process for TA coding isverydiﬀerent from the open,ﬂuid, organic, and
+recursive coding practices we advocate for in reﬂexive TA. In reﬂexive TA, codes are never ﬁnally ﬁxed.
+They can evolve, expand, contract, be renamed, split apart into several codes, collapsed together with
+other codes, and even be abandoned. Coding can and often does become more interpretive and
+conceptual across an analysis, moving beyond surface and explicit meaning to interrogate implicit (latent)
+meaning. Such developments and reﬁnements reﬂect the researcher’s deepening engagement with their
+data and their evolving, situated, reﬂexive, interpretation of them. They also demonstrate a key point for
+reﬂexive TA: codes are conceptual tools in the developing analysis and should not be rei ﬁed into
+ontologically real things. Some of the ‘data saturation experiments’ discuss code re ﬁnement, but it
+seems to centre on the code de ﬁnition and inclusion/exclusion criteria, not the nature or scope of the
+code itself (e.g. Guest, Bunce, and Johnson2006). Ando, Cousins, and Young (2014)m o d iﬁed our approach
+precisely because of our lack of a ﬁxed codebook – which they argued was necessary to facilitate the
+measurement and documentation of data saturation.This in itself suggests an incompatibility between
+data saturation and an organic reﬂexive TA approach.
+Aspects of TA a ﬀecting ‘data saturation’
+To consider data saturation in and for coding reliability TA in more detail, we return to Guest, Bunce,
+and Johnson ( 2006), who described their analytic approach as follows. An initial codebook was
+developed for data analysis, including brief and full de ﬁnitions of codes, guidance on when to, and
+not to, apply the code, and quotations from the data that provide illustrative examples of the code.
+The basis on which the codebook was developed is unclear (prior to, or following, some engagement
+with the data?). The codebook was then applied to the data by two researchers, inter-coder
+agreement assessed and any discrepancies discussed and resolved by the research team. The
+codebook was then revised, and the data recoded by two researchers and inter-coder agreement re-
+assessed (providing a Kappa score of 0.82, above the 0.8 generally agreed to indicate reliable coding,
+Yardley 2008). Themes were identi ﬁed on the basis of frequency using AnSWR computer software.
+Analysis of 30 interviews generated 109 content-driven (presumably inductive) codes. The impor-
+tance of a code was determined by the proportion of interviews to which the code was applied (see
+also Hennink, Kaiser, and Weber 2019, who de ﬁned high frequency codes in the same way). Thus,
+there was an emphasis on frequency in determining themes, and data-item frequency in determin-
+ing the signi ﬁcance of a code. While we do not completely discount the role of recurrence in
+‘themeyness’, we argue that it is only part of what shapes a theme, and the signi ﬁcance of
+a theme (see also Sim et al. 2018a). Equally, if not more, important is the relevance of the theme
+to the research question and the quality of the theme (Braun and Clarke 2006, 2012) – does it tell
+a compelling, coherent and useful story in relation to the research question? Does it o ﬀer useful
+insights that speak to the topic in relation to context and sample?
+Diﬀerent approaches to TA deploy the method in di ﬀerent ways, which a ﬀects the potential
+relevance of data saturation. From the limited information provided, the coding reliability and
+codebook approaches used in the sample ‘data saturation experiments ’ often rely on a more
+structured approach to data collection than we would advocate for, with re ﬂexive TA. Similar
+questions need to be asked of participants in interviews, ‘otherwise, one could never achieve data
+QUALITATIVE RESEARCH IN SPORT, EXERCISE AND HEALTH 207
+=== PDF PAGE 9 ===
+saturation; it would be a moving target, as new responses are given to newly introduced questions.
+For this reason, our ﬁndings would not be applicable to unstructured and highly exploratory inter-
+view techniques’ (Guest, Bunce, and Johnson 2006, 75). Guest, Namey, and McKenna ( 2017) distin-
+guished their method from an inductive qualitative approach, and noted that once piloted, and to
+facilitate the accurate determination of data saturation, their focus group schedule did not change.
+The (one) moderator ‘followed the instrument structure consistently and probed responses to
+questions, but she did not introduce any information learned in previous focus groups as one
+typically would in inductive qualitative research ’ (p. 9).
+Such sample size experiments also often use a broadly deductive or‘top down’approach – some or
+all of the themes are developed ahead of analysis (sometimes from the interview or focus group guide),
+or the codebook is developed from analysing the ﬁrst few interviews and then applied to the entire
+dataset. It is far more diﬃcult, if not impossible, to predict the ‘data saturation point’ in advance when
+the analysis is inductive (or deductive in the sense we use it in reﬂexive TA4). And this often connects to
+the process around data collection. For us, quality interview data, for instance, are typically ‘messy’,
+produced in a context where the interviewer is responsive to the participant ’s developing account,
+rather than adhering strictly to a pre-determined interview guide (Braun and Clarke 2013).
+In coding reliability and some codebook TA, coding is typically conceptualised as a process of
+allocating data to pre-determined themes, rather than themes being developed from codes, as they
+are in re ﬂexive TA (Guest, Bunce, and Johnson 2006 are unusual in identifying themes from codes).
+For example, Hagaman and Wutisch ( 2017) described the ﬁrst step of their analytic process as theme
+identiﬁcation. Code deﬁnitions were then created for the (most common) themes. There can also be
+slipperiness around the terms code and theme; these terms, along with the concepts of code
+saturation and thematic saturation, are often used interchangeably in coding reliability and code-
+book TA, in contrast to the clear (but not absolute) distinction between codes and themes we see as
+important in reﬂexive TA. In re ﬂexive TA, codes and themes represent di ﬀerent levels of complexity:
+codes capture analytic observations with usually just one idea or facet; themes, constructed from
+codes, are like multi-faceted crystals – they have a core, an ‘essence’, which is evident through
+diﬀerent facets, each presenting a di ﬀerent rendering of the ‘essence’. While staying ‘close to ’ the
+data, themes in reﬂexive TA often reﬂect patterns at both a broader, and more ‘abstracted’ level than
+codes, and – even if deductive – are usually di ﬃcult to identify in advance of deep analytic work.
+Although several approaches to TA acknowledge di ﬀerent types of code – such as semantic
+(surface, obvious, explicit meaning) or latent (implicit, underlying meaning) (Boyatzis 1998; Braun
+and Clarke 2006) – itis rare for ‘data saturation experiments ’ to discuss di ﬀerent types of code and
+what this might mean, conceptually and practically, in terms of data saturation. Hennink, Kaiser, and
+Marconi ( 2017, 2019), with their distinction between inductive and deductive, and concrete and
+conceptual codes, provide one exception. However, their understanding of what constitutes
+a conceptual code, on the basis of the examples they present, seems closer to what we would still
+call semantic codes in re ﬂexive TA, rather than latent (conceptual) codes as we conceptualise them.
+For Hennink, Kaiser, and Marconi ( 2017), concrete codes captured ‘explicit, deﬁnitive issues in data;
+for example, the code “food taste” captured concrete discussion about the taste of food ’ (p. 1486). In
+contrast, conceptual codes captured abstract constructs – they listed ‘perceptions, emotions, judge-
+ments, or feelings’as examples (p. 1486). They described that ‘the conceptual code “denial” captured
+comments about failure to recognize symptoms of diabetes, refusing testing, or rejecting a diagnosis
+of diabetes, for example, “They just don ’t want to admit that, okay, we have this disease ”’ (p. 1486).
+From our perspective, this code ‘denial’ still represents a fairly semantic reading of this extract, based
+on explicitly stated content. The examples of higher-level concepts presented by Ando, Cousins, and
+Young ( 2014, 5) included ‘remedies for symptoms ’ and ‘eﬀect of relapse ’. Again, these seem to
+capture a still-semantic reading of data. The code examples in these papers are, then, mostly what
+we would term descriptive or semantic. This suggests either very ‘concrete’ data, or a fairly surface-
+level engagement with the data, and perhaps limited interpretative engagement (Saunders et al.
+2017). Morse’s( 1997) criticism of a coding approach that prioritises consistency and consensus over
+208 V. BRAUN AND V. CLARKE
+=== PDF PAGE 10 ===
+situated, reﬂexive interpretation is relevant here. She argued such an approach risks super ﬁciality: ‘it
+will simplify the research to such an extent that all of the richness attained from insight will be lost ’
+(Morse 1997, 446). Data ‘saturation’ might be facilitated in these approaches, but how are the
+analysis, interpretation and the potential for new insight potentially foreclosed?
+Claims of achieving ‘data saturation’ in relatively small numbers of interviews or focus groups are
+likely facilitated not only by the use of semantic focus in coding, but also by coding at a relatively
+coarse level of detail. As an example of this, from research on the health-seeking behaviour of African
+American men, Guest, Namey, and McKenna ( 2017) presented the example of a code labelled
+‘experimentation’. They brie ﬂyd e ﬁned this as ‘experimentation or research on patients as part of
+health care’ (p. 12); the full de ﬁnition directed coders to use the code for ‘mention or discussion of
+past or current experiences or beliefs about experimentation ’ (p. 12) including references to
+‘research, studies, guinea pigs, and teaching hospitals, whether actual or perceived ’ (p. 12). With
+the acknowledgement that determining the character of a code is partly a contextual judgement –
+context we do not have access to – this code seems to capture meaning at both the semantic and
+fairly broad or coarse levels.
+The way a theme is conceptualised can also dramatically impact the likelihood that‘data saturation’
+can be identiﬁed (early on). Not all of the papers discussed provide examples of themes. Of those that
+do, themes tend to be conceptualised as topic-summaries, by which we mean summaries of the range
+of things participants said, often at an explicit level, in relation to a particular topic or interview/focus
+group question. This is very diﬀerent from how themes are conceptualised in reﬂexive TA – as patterns
+of shared meaning united by a central concept, developingout of the analytic process following coding
+(Braun and Clarke 2013, 2019;B r a u n ,C l a r k e ,a n dR a n c e2014) .B u ti td o e sﬁt with the way themes are
+often conceptualised in coding reliability and codebook versions of TA (see Braun and Clarke 2019;
+Braun et al. 2019). For example, one of Ando, Cousins, and Young’s( 2014, 5) example themes was titled
+‘impact of MS ’. In Namey et al. ( 2016, 437), the themes/codes included ‘cleanliness of facilities’ and
+‘forgetfulness’.W i t ht h e m e seﬀectively conceptualised as analytic inputs, developed early in, or even
+prior to, the analysis, and/or as topic summaries (perhaps drawn from the interview guide), it seems
+likely to us that subsequent data collection may contribute additional codes to a theme (e.g. further
+instances of the ‘impact of MS’), but that possible or actual themes will ‘saturate’ early. And indeed, if
+questions asked are used as the basis for subsequent themes, there is a circularity to the analytic
+process that makes ‘data saturation’ virtually inevitable.
+Diﬀerent version of TA: implications for considering (and rejecting) data saturation
+There is an important-to-recognise clash of research values that underlie coding reliability and
+reﬂexive versions of TA. Coding reliability TA seems to be a ﬁrmly neo-positivist activity, prioritising
+notions of reliability and objectivity of observation valued by positivist quantitative paradigms.
+Boyatzis ( 1998), one of the key early authors on TA, presented his ( ‘coding reliability ’) approach as
+one that could ‘bridge the divide ’ between the values of positivist (quantitative) and interpretative
+(qualitative) researchers, but it seems to us more neo-positivist than interpretative-qualitative. By
+contrast, we expressly developed TA as an approach embedded within, and re ﬂecting the values and
+sensibility of, a qualitative paradigm; we now call it reﬂexive TA to emphasise this, and to clearly
+diﬀerentiate it (Braun and Clarke 2019). From our qualitative perspective, quality of coding is not
+demonstrated by ‘objective’ agreement; coding reliability measures at best demonstrate that coders
+have been trained to code in the same way using (often coarse and semantic) codes designed to
+facilitate the measurement of coding agreement (Yardley 2008). Coding quality in re ﬂexive TA stems
+not from consensus between coders, but from depth of engagement with the data, and situated,
+reﬂexive interpretation. And this process-based, and organic, evolving orientation to coding makes
+saturation (especially conceptualised as information redundancy) di ﬃcult to align.
+For researchers to claim the data were sa turated, meaning seems to need to reside in data. And
+sometimes this meaning is treated as fairly self-evident. The data may not even need analysing, with the
+QUALITATIVE RESEARCH IN SPORT, EXERCISE AND HEALTH 209
+=== PDF PAGE 11 ===
+researcher’s impressions of the data during data collection sometimes providing enough of a basis to
+determine if data saturation has been achieved – an impoverished view of the potential of qualitative
+research and indeed TA. This conceptualisation of meaning positions the researcher as an archaeologist,
+excavating meaning from data. Data, code or thema tic saturation are possible because there is an
+imagined concrete basis for determining ‘nothing new’ to be sought/found. Such an understanding
+seems to rely on a straightforward realist ontology (Sim et al.2018a), which we argue is incompatible with
+the assumptions of re ﬂexive TA. Despite this, as Nelson ( 2016)n o t e d ,t h e‘information redundancy’
+saturation concept is invoked even by researchers who subscribe to non-realist ontologies.
+Our approach to TA is founded on entirely di ﬀerent assumptions around meaning – that meaning
+is not inherent or self-evident in data, that meaning resides at the intersection of the data and the
+researcher’s contextual and theoretically embedded interpretative practices – in short, that meaning
+requires interpretation. On this basis, new meanings are always (theoretically) possible (Low 2019;
+Sim et al. 2018a). When we conceptualise research as a situated, re ﬂexive and theoretically
+embedded practice of knowledge generation or construction, rather than discovery, there is always
+the potential for new understandings or insights (Mason 2010). If we are working with rich, complex,
+‘messy’ data, it will hopefully burst with potential. The challenge will be choosing what to explore.
+We have become infamous for admonishing that ‘themes do not emerge ’ (Braun and Clarke 2006) –
+this is not our idea, but we have argued vocally that it is the only way to conceptualise themes for
+reﬂexive TA (Braun and Clarke 2016). From our perspective, attempting to predict the point of data
+saturation cannot be straightforwardly tied to the number of interviews (or focus groups) in which
+the theme is evident, as the meaning and indeed meaningfulness of any theme derives from the
+dataset, and the interpretative process. Furthermore, themes are not entities that exist in isolation
+from one another; themes are chapters in a broader story, and have meaning in relation to other
+themes (Kerr, Nixon, and Wild 2010; Sim et al. 2018a). Codes and coding are likewise context
+dependent, and particular instances of codes derive at least in part from the particular context in
+which they are expressed (see Sim et al. 2018a).
+Furthermore, in this reﬂexive organic process, analysis can never be complete (Low2019). Coding and
+deeper analysis do not inevitably reach a ﬁxed end point – instead, the researcher makes a situated,
+interpretative judgement about when to stop coding and move to theme generation, and when to stop
+theme generation and mapping thematic relationships toﬁnalise the written report. They can also move
+back and forth recursively between coding and theme development. So, if reﬂexive TA researchers use the
+popular concept of data saturation, the notion of ‘no new’ makes little sense. But that is not the only
+possible way saturation can be exp lored or imagined. Akin to Low ’s( 2019) re-conceptualisation of
+theoretical saturation in grounded theory as pragmatic saturation, what might constitute ‘saturation’
+for reﬂexive TA researchers is an interpretative judgement related to the purpose and goals of the analysis.
+It is nigh on impossible to deﬁne what will count as saturation in advance of analysis, because we do not
+know what our analysis will be, until we do it. This aligns with Sim et al.’s( 2018a) claim that determining
+sample size in advance is inherently problematic in m ore interpretative forms of qualitative research.
+M a l t e r u d ,S i e r s m a ,a n dG u a s s o r a’s( 2016)c o n c e p to finformation power– t h em o r er e l e v a n ti n f o r m a t i o n
+a sample holds, the fewer participants are needed– seems to oﬀer a useful alternative to data saturation
+for thinking around justiﬁcations for sample size in reﬂexive TA, both actually and pragmatically. The name
+is seductively concrete enough for the posit ivist-inclined gatekeeper, the practiceﬂexible enough for
+qualitative researchers who have fully divested theirresearch practice of positivism (though for a critical
+discussion of information power, see Sim et al.2018a).
+Beyond data saturation: sampling as pragmatic practice (as much as anything)
+For many, qualitative sample size needs not just an explanation, but some warranty of acceptability.
+We detect the lingering presence of positivism around discussions of sample size in TA (Vasileiou
+et al. 2018) – large or probabilistic is best (Guest, Bunce, and Johnson 2006) – and a sense of lingering
+positivist-empiricist produced anxiety. If the sample is not ‘reassuringly’ large or probabilistic, what
+210 V. BRAUN AND V. CLARKE
+=== PDF PAGE 12 ===
+criteria could we deploy to justify the adequacy of the sample? Data saturation! As we previously
+noted, we suspect the concept of data saturation is often deployed as post-hoc rationale or
+acceptable rhetorical justi ﬁcation of a more pragmatically determined sample size. Data saturation
+is the rabbit pulled out of the hat, the magic trick that reveals and maybe also conceals.
+So, if not data saturation, then what? Determining sample size in qualitative projects is, we
+suspect, often a pragmatic exercise – not disconnected from what is acceptable or normative: in
+the local context; in the discipline; to the reviewers and editor of a particular journal; to a particular
+funding body; to external examiners for a thesis; within the time or ﬁnancial constraints of a project;
+and many other factors separate from research design or analytic method. Sample size can be
+determined by a researcher ’s perception of what research ‘gatekeepers’ will deem acceptable – and
+things like editor guidelines which set expected or minimum sample sizes feed this practice.
+Experienced qualitative researchers may have developed their own ‘rules of thumb ’ for sample
+size (Malterud, Siersma, and Guassora 2016), based on their own expertise, but likely also at least
+partly informed by such pragmatic considerations. We certainly have our own rules of thumb and
+make pragmatic decisions around sampling.
+Is the pragmatic nature of how we might sample for qualitative research a cause for concern? We
+think it is important to recognise research as nearly always a pragmatic activity, shaped and
+constrained by the time and resources available to the researcher (Green and Thorogood 2004;
+O’Reilly and Parker 2012), as much as it is also shaped by other things. An ‘anxiety’ around, perhaps
+obsession with, qualitative sample size in some quarters is not something that resonates for us – we
+are comfortable dwelling in a qualitative landscape in which determining sample size relies on a mix
+of interpretative, situated and pragmatic judgement (Sandleowski, 1995; Sim et al. 2018a).
+However, there is often a practical need to determine sample size in advance – for a research
+proposal, ethics or funding application, for instance. In such circumstances, we suggest re ﬂexive TA
+researchers reﬂect on the following intersecting aspects of their research: the breadth and focus of the
+research question; the methods and modes of data collection to be used; identity-based diversity
+within the population or the desired diversity of the sample; likely experiential or perspectival diversity
+in the data; the demands placed on participants; the depth of data likely generated from each
+participant or data item; the expectations of the local context including discipline; the scope and
+purpose of the project; the pragmatic constraints of the project; and the analytic goals and purpose of
+their reﬂexive TA. We suggest then guestimating a provisional, anticipated lower and/or upper sample
+size or range that will potentially generate adequate data to tell a rich, complex and multi-faceted story
+about patternings related to the phenomena of interest (Sim et al. 2018a). Researchers should then
+make an in-situ decision about the ﬁnal sample size, shaped by the adequacy (richness, complexity) of
+the data for addressing the research question (but with a pragmatic ‘nod’ to sample size acceptability
+to the relevant research gatekeepers). Such decisions could and should be made within the process of
+data collection, reviewing data quality during the process – and recognising that sample size alone is
+not the only factor at play. Getting diﬀerent stories can require sampling more widely.
+Whither data saturation and TA?
+Our point here is not that data saturation is never valid and never a useful concept. It might well
+be – for some forms of TA, and in some circumstances. We can imagine if data collection is
+underpinned by a realist ontology, follows a fairly structured approach and questions focus on
+relatively surface-level concerns, data are relatively concrete, participants are relatively homoge-
+nous and recruited from a particular setting, and coding focuses on fairly super ﬁcial or obvious
+meaning, with codes as containers for fairly broad topics (e.g. ‘exercises barriers ’ and ‘mood’ in
+Hennink, Kaiser, and Weber 2019, 1493), then judgements of ‘no new ’ might seem warranted. But
+data saturation is not the only (valid or invalid) – or indeed the best – rationale for sample size (in
+TA research). And for re ﬂexive TA, data saturation is an awkward if at times convenient bedfellow,
+though one perhaps best avoided.
+QUALITATIVE RESEARCH IN SPORT, EXERCISE AND HEALTH 211
+=== PDF PAGE 13 ===
+But we know that authors will continue to be asked to explain whether, when, and how data
+saturation was reached, or the sample size was determined. And that deﬁnite answers to questions of
+TA, sample size and data saturation will continue to be sought. So in the interests of an enriched,
+more conceptually coherent, and precise or delimited conversation, we encourage authors of any
+future data (and meaning) saturation ‘experiments’ to deﬁne or provide the following:
+● Their conceptualisation of saturation.
+● The type of TA they used for the experiment – our typology of coding reliability, codebook and
+reﬂexive TA (Braun et al. 2019)i s one way to di ﬀerentiate.
+● The paradigmatic, ontological and epistemological assumptions in their research.
+● Their deﬁnitions of a code and a theme, including:
+○ Their criteria for determining what constitutes a theme
+○ Examples from their codebook, if used
+○ Examples of codes and themes
+Readers can then judge for themselves if they share the authors ’ understanding of what
+constitutes a code and a theme, and particular types of code and theme (e.g. a concrete versus
+a conceptual code).
+● Justiﬁcations of any numerical criteria used in the experiment (e.g. why 10 + 3 as the stopping
+criteria, why three instances of a theme to determine thematic saturation?).
+Providing such information will help readers to determine if they share the authors ’ paradigmatic
+and epistemological assumptions about meaningful knowledge and knowledge production, and
+whether they can safely ‘transfer’ the guidance around ‘how many ’ to their own use of TA, in their
+particular context. It would also provide the wider qualitative research community with a better set
+of tools to question both assertions about (the need for) data saturation (in TA), and the basis on
+which such assertions are made. Although we have our de ﬁnite preferences and embedded values
+for qualitative researching, we are not promoting a singular or narrow take here.
+Conclusion
+We hope this paper has demonstrated that the same term or concept – here: saturation, code,
+theme – can have very di ﬀerent meanings, and they can be deployed in quite di ﬀerent ways, even
+within what is ostensibly the same method (TA). This highlights the need for care and re ﬂexivity in
+describing – and doing – TA (Braun and Clarke 2019), and in thinking about what elements are at
+play when evaluating whether saturation ( whatever that is) should be considered for sample size
+justiﬁcation.
+To address the question posed in the title of the paper: to saturate or not to saturate? We
+hope our answer – it depends, of course, but often no – is clear by this point. Data saturation is
+a concept generally coherent for broadly realist, discovery-oriented (coding reliability or code-
+book) types of TA. However, even there, more precision is needed in how the concept of data
+saturation is de ﬁned and determined in discovery-oriented TA research, including in saturation
+experiments aiming to provide concrete guidance on determining the likely point of data
+saturation in advance of data collection. But when it comes to re ﬂexive TA, data saturation is
+not a particularly useful, or indeed theoretically coherent, concept. 5 Other concepts – like
+information power – can o ﬀer a more useful way of thinking through data samples. But we
+recognise that data saturation might be a concept re ﬂexive TA researchers pragmatically chose to
+deploy to appease research gatekeepers, or might be required to. In doing so, they (and indeed
+we) are, however, complicit in perpetuating the myth of data saturation as a vital rationale and
+practice for qualitative research more generally. If a claim of data saturation must be deployed for
+reﬂexive TA to ‘pass go ’, we encourage researchers to critically comment on this, or provide some
+212 V. BRAUN AND V. CLARKE
+=== PDF PAGE 14 ===
+justiﬁcation for it. Or, indeed, perhaps to re-theorise (data) saturation in new, exciting, and
+currently unanticipated ways.
+Notes
+1. In a parallel focus group study, Hennink, Kaiser, and Weber (2019) reported that four focus groups were suﬃcient
+for code saturation (94% of all codes and 96% of high prevalence codes were identi ﬁed). However, meaning
+saturation (fully understanding the issues identi ﬁed through code saturation) required ﬁve or more groups.
+Again, this is not dissimilar to the average number of groups across focus group research (e.g. a mean of 8.4 and
+a median of 5 groups identi ﬁed by Carlsen and Glenton 2011). Previously, Guest, Namey, and McKenna ( 2017)
+had reported that 80% of themes were discoverable in very few (2 – 3) focus groups, and 90% in 3– 6, and claimed
+three focus groups were enough to identify all of the most prevalent themes. Some have compared (data)
+saturation in TA from interview and focus group data collection. Namey et al. ( 2016) reported that eight
+interviews or three focus groups were necessary to achieve 80% thematic saturation (i.e. 80% of the total
+number of codes identi ﬁed) and 16 interviews or ﬁve focus groups to achieve 90%. To adequately address
+a research question focused on evaluation, they recommend a sample size between 8 and 16 interviews or three
+and ﬁve focus groups. An earlier study had identi ﬁed ﬁve focus groups and nine interviews as the point at which
+(data) saturation was reached (Coenen et al. 2012).
+2. An important wider implication – raised by an anonymous reviewer – is how the inclusion of saturation, and the
+positioning of saturation as a (required) measure of quality, in these guidelines, might have implications that do not
+just aﬀect the judged quality and publishability of an individual study. In a context where systematic review and
+methods like qualitative synthesis deploy‘quality controls’ for inclusion, the ramiﬁcations are far broader than the
+individual study, with impacts on what qualitative ‘evidence’ gets seen and heard through such (highly regarded)
+mechanisms for assessing evidence for developing, for instance, policy, evidence-based practice, and so forth. We
+do not have scope to do this point justice here, but raise it as a wider quality consideration to be addressed.
+3. Ando, Cousins, and Young ( 2014) are an exception; they describe their method as a modi ﬁed version of our
+approach (Braun and Clarke 2006), involving the addition of a second stage of coding clarifying the initial
+coding, and the review of codes rather than themes for the purpose of creating a codebook. Yet even so, in
+claiming that 12 interviews ‘should be a su ﬃcient sample size for thematic analysis ’ (p. 7), they nonetheless
+evoke a singular method of ‘thematic analysis’.
+4. The understanding of a ‘deductive’ approach in coding reliability and codebook TA is often rather di ﬀerent from
+our conceptualisation – of using existing theory as a lens through which to code and interpret the data. In
+reﬂexive TA, using interview questions as themes does not represent a deductive approach just an under-
+developed analysis (Braun and Clarke 2006).
+5. Theoretical saturation – whether interpreted as implying a ﬁxed point or not – requires concurrent process of
+data collection and analysis, and crucially theoretical sampling, practices fairly particular to grounded theory,
+and not typically elements of TA.
+Disclosure statement
+No potential con ﬂict of interest was reported by the authors.
+Notes on contributors
+Virginia Braun is a Professor in the School of Psychology at The University of Auckland. She is a feminist and (critical)
+health psychologist and teaches and researches in these areas. She has an ongoing interest in qualitative research and
+wrote (with Victoria Clarke) the award winning textbook Successful Qualitative Research (Sage). She has written
+extensively on thematic analysis (with Victoria and others) and co-edited Collecting Qualitative Data (Cambridge
+University Press) with Victoria and Debra Gray. She also has a particular interest in the story completion method and
+recently co-edited (with Victoria, Hannah Frith and Naomi Moller) a Special Issue of Qualitative Research in
+Psychology dedicated to this method.
+Victoria Clarke is an Associate Professor of Qualitative and Critical Psychology at the University of the West of England,
+Bristol, where she teaches about qualitative methods and sexuality and gender to undergraduate and postgraduate
+students. She has published an award winning textbook Successful Qualitative Research (Sage) and numerous publica-
+tions on thematic analysis with Virginia Braun, and the edited text Collecting Qualitative Data (Cambridge University
+Press) with Virginia and Debra Gray. Most recently, Victoria and Virginia, along with Hannah Frith and Naomi Moller, co-
+edited a Special Issue of Qualitative Research in Psychology on the story completion method.
+QUALITATIVE RESEARCH IN SPORT, EXERCISE AND HEALTH 213
+=== PDF PAGE 15 ===
+ORCID
+Virginia Braun http://orcid.org/0000-0002-3435-091X
+Victoria Clarke http://orcid.org/0000-0001-9405-7363
+References
+Ando, H., R. Cousins, and C. Young. 2014. “Achieving Saturation in Thematic Analysis: Development and Re ﬁnement of
+a Codebook.” Comprehensive Psychology 3 (4). doi: 10.2466/03.CP.3.4.
+Bowen, G. A. 2008. “Naturalistic Inquiry and the Saturation Concept: A Research Note. ” Qualitative Research 8 (1):
+137– 152. doi:10.1177/1468794107085301.
+Boyatzis, R. E. 1998. Transforming Qualitative Information: Thematic Analysis and Code Development . Thousand Oaks, CA:
+Sage.
+Bragaru, M., C. P. van Wilgen, J. H. B. Geertzen, S. G. J. B. Ruijs, P. U. Dijkstra, et al. 2013. “Barriers and Facilitators of
+Participation in Sports: A Qualitative Study on Dutch Individuals with Lower Limb Amputation. ” PLoS ONE 8 (3):
+e59881. doi:10.1371/journal.pone.0059881.
+Braun, V., and V. Clarke. 2012. “Thematic Analysis.” In APA Handbook of Research Methods in Psychology Vol. 2, edited by,
+H. Cooper, 57 – 71. Washington, DC: APA books. Research Designs.
+Braun, V., V. Clarke, and N. Rance. 2014. “How to Use Thematic Analysis with Interview Data. ” In The Counselling &
+Psychotherapy Research Handbook , edited by A. Vossler and N. Moller, 183 – 197. London: Sage.
+Braun, V., V. Clarke, G. Terry, and N. Hay ﬁeld. 2019. “Thematic Analysis.” In Handbook of Research Methods in Health and
+Social Sciences, edited by P. Liamputtong, 843 – 860. Singapore: Springer.
+Braun, V., and V. Clarke. 2006. “Using Thematic Analysis in Psychology. ” Qualitative Research in Psychology 3: 77.
+doi:10.1191/1478088706qp063oa.
+Braun, V., and V. Clarke. 2013. Successful Qualitative Research: A Practical Guide for Beginners . London: Sage.
+Braun, V., and V. Clarke. 2016. “(Mis)conceptualising Themes, Thematic Analysis, and Other Problems with Fugard and
+Potts’ (2015) Sample-size Tool for Thematic Analysis. ” International Journal of Social Research Methodology 19 (6):
+739– 743. doi:10.1080/13645579.2016.1195588.
+Braun, V., and V. Clarke. 2019. “Reﬂecting on Re ﬂexive Thematic Analysis. ” Qualitative Research in Sport, Exercise and
+Health 11 (4): 589 – 597. doi:10.1080/2159676X.2019.1628806.
+Carlsen, B., and C. Glenton. 2011. “What about N? A Methodological Study of Sample-size Reporting in Focus Group
+Studies.” BMC Medical Research Methodology 11: 26. doi: 10.1186/1471-2288-11-26.
+Chamberlain, K. 2010. “Using Grounded Theory in Health Psychology. ” In Qualitative Health Psychology: Theory and
+Methods, edited by M. Murray and K. Chamberlain, 183 – 201. London: Sage.
+Charmaz, K. 2006. Constructing Grounded Theory: A Practical Guide through Qualitative Analysis . Thousand Oaks, CA:
+Sage.
+Clarke, V., and V. Braun. 2019. “Feminist Qualitative Methods and Methodologies in Psychology: A Review and
+Reﬂection.” Psychology of Women and Equalities Review 2 (1): 13 – 28.
+Coenen, M., T. A. Stamm, G. Stucki, and A. Cieza. 2012. “Individual Interviews and Focus Groups with Patients with
+Rheumatoid Arthritis: A Comparison of Two Qualitative Methods. ” Quality of Life Research 21 (2): 359 – 370.
+doi:10.1007/s11136-011-9943-2.
+Constantinou, C. S., M. Georgiou, and M. Perdikogianni. 2017. “A Comparative Method for Themes Saturation (Comets)
+in Qualitative Research. ” Qualitative Research 17 (5): 571 – 588. doi:10.1177/1468794116686650.
+Critical Appraisal Skills Programme 2018. “CASPQualitative Checklist . [Online]. ” Accessed 1 September 2019. https://
+casp-uk.net/casp-tools-checklists/
+Dey, I. 1999. Grounding Grounded Theory . San Francisco, CA: Academic Press.
+Eynon, M. J., C. O’Donnell, and L. Williams. 2018. “Gaining Qualitative Insight into the Subjective Experiences of Adherers
+to an Exercise Referral Scheme: A Thematic Analysis. ” Journal of Health Psychology 23 (11): 1476 – 1487. doi:10.1177/
+1359105316656233.
+Francis, J. J., M. Johnston, C. Robertson, L. Glidewell, V. Entwistle, M. P. Eccles, and J. M. Grimshaw. 2010. “What Is an
+Adequate Sample Size? Operationalising Data Saturation for Theory-based Interview Studies.” Psychology & Health 25
+(10): 1229– 1245. doi:10.1080/08870440903194015.
+Fusch, P. I., and L. R. Ness. 2015. “Are We There Yet? Data Saturation in Qualitative Research. ” The Qualitative Report 20
+(9): 1408– 1416.
+Glaser, B. G., and A. L. Strauss. 1967. The Discovery of Grounded Theory: Strategies for Qualitative Research . Chicago:
+Aldine.
+Green, J., and N. Thorogood. 2004. Qualitative Methods for Health Research . London: Sage.
+Guest, G., E. Namey, and K. McKenna. 2017. “How Many Focus Groups are Enough? Building an Evidence Base for
+Nonprobability Sample Sizes. ” Field Methods 29: 3 – 22. doi:10.1177/1525822X16639015.
+214 V. BRAUN AND V. CLARKE
+=== PDF PAGE 16 ===
+Guest, G., A. Bunce, and L. Johnson. 2006. “How Many Interviews are Enough? an Experiment with Data Saturation and
+Variability.” Field Methods 18 (1): 59 – 82. doi:10.1177/1525822X05279903.
+Guest, G., K. MacQueen, and E. Namey. 2012. Applied Thematic Analysis . Thousand Oaks, CA: Sage.
+Hagaman, A. K., and A. Wutich. 2017. “How Many Interviews are Enough to Identify Metathemes in Multisited and Cross-
+cultural Research? Another Perspective on Guest, Bunce, and Johnson’s (2006) Landmark Study.” Field Methods 29 (1):
+23– 41. doi:10.1177/1525822X16640447.
+Hancock, M. E., L. Amankwaa, M. A. Revell, and D. Mueller. 2016. “Focus Group Data Saturation: A New Approach to Data
+Analysis.” The Qualitative Report 21 (11): 2124 – 2130.
+Hennink, M. M., B. N. Kaiser, and M. B. Weber. 2019. “What In ﬂuences Saturation? Estimating Sample Sizes in Focus
+Group Research.” Qualitative Health Research 29 (10): 1483 – 1496. doi:10.1177/1049732318821692.
+Hennink, M. M., B. N. Kaiser, and V. C. Marconi. 2017. “Code Saturation versus Meaning Saturation: How Many Interviews
+are Enough?” Qualitative Health Research 27 (4): 591 – 608. doi:10.1177/1049732316665344.
+Kerr, C., A. Nixon, and D. Wild. 2010. “Assessing and Demonstrating Data Saturation in Qualitative Inquiry Supporting
+Patient-reported Outcomes Research. ” Expert Review of Pharmacoeconomics and Outcomes Research 10: 269 – 281.
+doi:10.1586/erp.10.30.
+Levitt, H. M., M. Bamberg, J. W. Creswell, D. M. Frost, R. Josselson, and C. Suárez-Orozco. 2018. “Journal Article Reporting
+Standards for Qualitative Primary, Qualitative Meta-analytic, and Mixed Methods Research in Psychology: The APA
+Publications and Communications Task Force Report.” American Psychologist 73 (1): 26– 46. doi:10.1037/amp0000151.
+Lincoln, Y. S., and E. G. Guba. 1985. Naturalistic Inquiry. Newbury Park, CA: Sage.
+Low, J. 2019. “A Pragmatic De ﬁnition of the Concept of Theoretical Saturation. ” Sociological Focus 52 (2): 131 – 139.
+doi:10.1080/00380237.2018.1544514.
+Malterud, K., V. K. Siersma, and A. D. Guassora. 2016. “Sample Size in Qualitative Interview Studies: Guided by
+Information Power.” Qualitative Health Research 26 (13): 1753 – 1760. doi:10.1177/1049732315617444.
+Marshall, A., M. Donovan-Hall, and S. Ryall. 2012. “An Exploration of Athletes ’ Views on Their Adherence to
+Physiotherapy Rehabilitation after Sport Injury. ” Journal of Sport Rehabilitation 21 (1): 18 – 25. doi:10.1123/jsr.21.1.18.
+Marshall, J. H., D. M. Baker, M. J. Lee, G. L. Jones, A. J. Lobo, et al. 2018. “The Assessment of Online Health Videos for
+Surgery in Crohn ’s Disease”. Colorectal Disease 20: 606– 613. doi:10.1111/codi.14045.
+Mason, M. 2010. “Sample Size and Saturation in PhD Studies Using Qualitative Interviews. ” Forum: Qualitative Social
+Research 11 (3). http://www.qualitativeresearch.net/index.php/fqs/article/view/1428/3027
+Morrow, S. L. 2005. “Quality and Trustworthiness in Qualitative Research in Counseling Psychology. ” Journal of
+Counseling Psychology 52 (2): 250 – 260. doi:10.1037/0022-0167.52.2.250.
+Morse, J. M. 1995. “The Signi ﬁcance of Saturation. ” Qualitative Health Research 5 (2): 147 – 149. doi: 10.1177/
+104973239500500201.
+Morse, J. M. 1997. “Perfectly Healthy, but Dead: The Myth of Inter-rater Reliability. Qualitative Health Research 7: 445– 447.
+Morse, J. M. 2015. “Data Were Saturated . . . . ” Qualitative Health Research 25 (5): 587 – 588. doi: 10.1177/
+1049732315576699.
+Namey, E., G. Guest, K. McKenna, and M. Chen. 2016. “Evaluating Bang for the Buck: A Cost-e ﬀectiveness Comparison
+between Individual Interviews and Focus Groups Based on Thematic Saturation Levels. ” American Journal of
+Evaluation 37 (3): 425 – 440. doi:10.1177/1098214016630406.
+Nelson, J. 2016. “Using Conceptual Depth Criteria: Addressing the Challenge of Reaching Saturation in Qualitative
+Research.” Qualitative Research 17 (5): 554 – 570. doi:10.1177/1468794116679873.
+O’Reilly, M., and N. Parker. 2012. ““Unsatisfactory Saturation”: A Critical Exploration of the Notion of Saturated Sample
+Sizes in Qualitative Research. ” Qualitative Research 13 (2): 190 – 197. doi:10.1177/1468794112446106.
+Picariello, F., S. Ali, C. Foubister, and T. Chalder. 2017. “‘it Feels Sometimes like My House Has Burnt Down, but I Can See
+the Sky ’: A Qualitative Study Exploring Patients ’ Views of Cognitive Behavioural Therapy for Chronic Fatigue
+Syndrome.” British Journal of Health Psychology 22: 383– 413. doi:10.1111/bjhp.2017.22.issue-3.
+Reicher, S. 2000. “Against Methodolatry: Some Comments on Elliott, Fischer, and Rennie. ” British Journal of Clinical
+Psychology 39 (1): 1 – 6. doi:10.1348/014466500163031.
+Sandelowski, M. 1995. “Sample Size in Qualitative Research. ” Research in Nursing & Health 18: 179 – 183. doi: 10.1002/
+(ISSN)1098-240X.
+Saunders, B., J. Sim, T. Kingstone, S. Baker, J. Water ﬁeld, B. Bartlam, H. Burroughs, and C. Jinks. 2017. “Saturation in
+Qualitative Research: Exploring Its Conceptualization and Operationalization. ” Quality & Quantity 52 (4): 1893 – 1907.
+doi:10.1007/s11135-017-0574-8.
+Schweitzer, R., S. van Wyk, and K. Murray. 2015. “Therapeutic Practice with Refugee Clients: A Qualitative Study of
+Therapist Experience.” Counselling and Psychotherapy Research 15 (2): 109 – 118. doi:10.1002/capr.12018.
+Sim, J., B. Saunders, J. Water ﬁeld, and T. Kingstone. 2018a. “Can Sample Size in Qualitative Research Be Determined
+Apriori?” International Journal of Social Research Methodology 21 (5): 619 – 634. doi:10.1080/13645579.2018.1454643.
+Sim, J., B. Saunders, J. Water ﬁeld, and T. Kingstone. 2018b. “The Sample Size Debate: Response to Norman Blaikie. ”
+International Journal of Social Research Methodology 21 (5): 643 – 646. doi:10.1080/13645579.2018.1454642.
+QUALITATIVE RESEARCH IN SPORT, EXERCISE AND HEALTH 215
+=== PDF PAGE 17 ===
+Tong, A., P. Sainsbury, and J. Craig. 2007. “Consolidated Criteria for Reporting Qualitative Research (COREQ): A 32-item
+Checklist for Interviews and Focus Groups. ” International Journal for Quality in Health Care 19 (6): 349 – 357.
+doi:10.1093/intqhc/mzm042.
+Underhill, K., K. M. Morrow, C. Colleran, R. Holcomb, S. K. Calabrese, D. Operario, O. Galárraga, et al. 2015. “A Qualitative
+Study of Medical Mistrust, Perceived Discrimination, and Risk Behavior Disclosure to Clinicians by U.S. Male Sex
+Workers and Other Men Who Have Sex with Men: Implications for Biomedical HIV Prevention. ” Journal of Urban
+Health 92 (4): 667 – 686. doi:10.1007/s11524-015-9961-4.
+van Dijk, T. A. 1992. “Discourse and the Denial of Racism. ” Discourse & Society 3 (1): 87 – 118. doi: 10.1177/
+0957926592003001005.
+Vasileiou, K., J. Barnett, S. Thorpe, and T. Young. 2018. “Characterising and Justifying Sample Size Su ﬃciency in
+Interview-based Studies: Systematic Analysis of Qualitative Health Research over a 15-year Period. ” BMC Medical
+Research Methodology 18: 148. doi: 10.1186/s12874-018-0594-7.
+Yardley, L. 2008. “Demonstrating Validity in Qualitative Psychology. ” In Qualitative Psychology: A Practical Guide to
+Research Methods, edited by J. A. Smith, 235 – 251. London: Sage.
+216 V. BRAUN AND V. CLARKE
