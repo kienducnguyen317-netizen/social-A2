@@ -67,8 +67,15 @@ Reading order: 3, 19, 31, 5, 7, 32, 1, 25, 39, 26, 24, 2, 27, 36, 22, 10, 28, 8,
 | 3 | 31 (Tracey May) | Yes | New: choosing recovery and holding hope against others' verdict of hopelessness; a core self "untouched" by illness; purpose through advocacy |
 | 4 | 5 | Yes | New: personal growth, spirituality, self-responsibility; episodes reframed as learning |
 | 5 | 7 (Tess) | Yes | Self-directed healing without therapy or medication, by choice; healing takes time; letting herself feel grief and fear |
+| 6 | 32 | Yes | Clozapine stabilisation as the start; return to education and belonging; peer support work using lived experience; "take charge of my illness" |
+| 7 | 1 | Yes | A trusted friend got him into care; stigma in his profession; a partner's support; relearned skills; educating others about mental illness |
+| 8 | 25 | Yes | Rejected medication and taught himself to read emotions behind delusions; acceptance ("don't be ashamed"); asking "what does this mean to me" |
+| 9 | 39 (Paul) | Yes | Talking therapy enabled return to university; a framework for coping; "coming to terms" with symptoms; planning to support others; family support |
+| 10 | 26 (Johnny Cook) | Few | Pride and self-worth from qualifying as an emergency medical technician; proving people with mental illness are capable; abstaining from substances; persistence |
 
 **Memo after 5 cases (19 Dec 2026).** Two strands keep appearing. (1) Outside supports: family, a trusted professional, a medication that suits the person (Cases 3, 19). (2) The person taking charge of their own recovery: choosing it, setting its pace, finding their own tools (Cases 31, 5, 7; also Case 19 choosing activities and refusing medication). A third strand, rebuilding a valued role or purpose (study, work, writing, advocacy), appears in Cases 3, 19 and 31. No theme is fixed yet; the next batch tests whether agency, support or purpose carries across cases, and how they relate.
+
+**Memo after 10 cases (20 Dec 2026).** Rebuilding a valued role (study, paid work, a profession) now appears in Cases 3, 19, 32, 1, 39 and 26, and in each the role brings confidence or pride, not only income. A new strand recurs: using one's own experience to help others (peer support, education talks, a hearing-voices group, advocacy) in Cases 31, 32, 1, 39 and 26. Taking charge also recurs (Cases 32, 25, 7, 5, 31), and Cases 25 and 39 add acceptance of the illness as part of the self. Medication and support are present in many cases, but narrators describe them as making recovery possible, while the role, purpose and self-acceptance are where they locate recovery itself. Working idea to test: recovery is experienced as rebuilding a valued identity, as a capable person with a role, beyond the illness. Case 26 added only one new code (persistence), the first sign of fewer new codes.
 
 ## 2. Open coding
 Per case read: key passages copied with the relevant words in **bold**, an annotation, and a code. Reference = Name (or Case), case number, page, paragraph on that page, first line of the quote within the paragraph. Paragraph and line numbers come from `output/tools/case_lines.py` (layout-based); check each against the PDF before it is quoted in the report. Batch 1 references were re-checked line by line on 19 Dec 2026 (three corrected).
@@ -113,6 +120,48 @@ Per case read: key passages copied with the relevant words in **bold**, an annot
 | "I'm glad now that **I never brought a therapeutic presence into it**" (Tess, 7, 14, 3, 2) | Chose to heal without therapy or medication | Self-directed recovery |
 | "I felt it was necessary that **I allow myself to feel** the depth of that grief and fear" (Tess, 7, 14, 3, 5) | Facing emotions rather than numbing them | Emotional processing |
 | "**it takes as long as it takes**" (Tess, 7, 14, 4, 3) | She set her own pace | Own pace / time |
+
+### Read 6: Case 32 (pages 78-79)
+| Passage | Annotation | Code |
+|---|---|---|
+| "**My recovery didn't begin until I was stabilized** on an atypical antipsychotic, clozapine" (Case 32, 32, 78, 6, 1) | Medication that worked was the starting point, not the recovery itself | Finding the right medication |
+| "**It felt great to be back in the mainstream**, I had a student number" (Case 32, 32, 78, 7, 4) | Returning to study restored belonging | Rebuilding roles; belonging |
+| "passing that course... gave me **more confidence in my mental capabilities**" (Case 32, 32, 78, 7, 10) | Achievement rebuilt self-belief | Confidence through achievement |
+| "**I have been there, I know what it's like** to have schizophrenia" (Case 32, 32, 79, 2, 4) | Lived experience became a professional asset as a peer support counsellor | Using experience to help others |
+| "**I have to take charge of my illness**" (Case 32, 32, 79, 3, 4) | Ongoing self-management | Taking charge |
+
+### Read 7: Case 1 (pages 2-4)
+| Passage | Annotation | Code |
+|---|---|---|
+| "**I still had enough trust in my friend** and agreed to do as he suggested" (Case 1, 1, 3, 1, 7) | Trust in a friend made him accept care | Trusted relationship |
+| "He decided **not to write the word "schizophrenia"**" (Case 1, 1, 3, 3, 3) | The diagnosis had to be hidden to protect his career | Stigma |
+| "**successful relationships are a key factor** in overcoming serious illnesses" (Case 1, 1, 4, 3, 3) | Partner's daily support and feedback helped him grow | Support network |
+| "**I slowly relearned most of the life skills** necessary to find employment" (Case 1, 1, 4, 2, 11) | Rebuilding function after relapse | Rebuilding roles |
+| "**I now use my experiences in a positive way** to educate others" (Case 1, 1, 4, 5, 2) | Illness experience turned into education and advocacy | Using experience to help others |
+
+### Read 8: Case 25 (pages 56-57)
+| Passage | Annotation | Code |
+|---|---|---|
+| "rather than taking the conventional approach... **I instead chose a different path**" (Case 25, 25, 56, 1, 2) | Recovery on his own terms | Self-directed recovery |
+| "**I quit the drugs and proceeded to try this form of reasoning with myself**" (Case 25, 25, 56, 3, 10) | Taught himself to find the emotions behind paranoid thoughts | Self-taught coping |
+| "I start asking myself, "**What does this mean to me?**"" (Case 25, 25, 57, 2, 3) | Understanding his own experience reduced symptoms | Meaning-making |
+| "**don't be ashamed of it, be proud of it as it is who you are**" (Case 25, 25, 57, 4, 5) | Illness accepted as part of the self | Self-acceptance |
+
+### Read 9: Case 39, Paul (page 88)
+| Passage | Annotation | Code |
+|---|---|---|
+| "**Undergoing talking therapy was very positive for Paul, and enabled him to go back to university**" (Paul, 39, 88, 1, 4) | Therapy made a return to study possible (narrator's account written in third person) | Therapy as enabler; rebuilding roles |
+| "It gives me **a mental framework for coping** with symptoms" (Paul, 39, 88, 2, 5) | Tools for managing symptoms himself | Taking charge |
+| "**Coming to terms with my symptoms is quite liberating**" (Paul, 39, 88, 2, 8) | Acceptance frees him | Self-acceptance |
+| "I am hoping **to support others** in do the same by co-facilitating a hearing voices support group" (Paul, 39, 88, 2, 8) | Plans to help others; family supports this | Using experience to help others |
+
+### Read 10: Case 26, Johnny Cook (page 58)
+| Passage | Annotation | Code |
+|---|---|---|
+| "**I have Pride in being all three**" (Johnny Cook, 26, 58, 1, 2) | Pride in identity as a person with schizophrenia and an emergency medical technician | Valued identity |
+| "**I wish to show that I am capable** of doing the correct things in this world" (Johnny Cook, 26, 58, 6, 1) | Work proves capability against stigma | Proving capability |
+| "No drinking, No street drugs... **Take your medication as prescribed**" (Johnny Cook, 26, 58, 8, 1) | Basic self-care rules | Self-management |
+| "**The pride and self - worth I feel is incredible**" (Johnny Cook, 26, 58, 9, 2) | From "reduced to nothing" to self-worth | Confidence through achievement |
 
 ## 3. Axial coding
 (Open codes grouped into categories, with how they connect.)
