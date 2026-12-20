@@ -128,7 +128,7 @@ Case 21 (49, 5, 1); Janice Jordan (4, 9, 2, 1); Case 24 (55, 3, 5); Case 18 (39,
 | APA (2022), DSM-5-TR p. 14 | Optional definition | Verified by you |
 | AHMAC (2013) or Slade et al. (2014) | Recovery definition (pick one) | Research summary only |
 | Busetto et al. (2020) | Qualitative vs quantitative | Research summary only |
-| Leedy & Ormrod (2005) | Grounded theory | In hand (OCR copy; confirm edition and pages) |
+| Leedy & Ormrod (2005) | Grounded theory | In hand; 8th edition confirmed (title page); chapter 7 from p. 133 |
 | Chun Tie et al. (2019) | Coding stages | Research summary only |
 | Saunders et al. (2018) | Saturation types | Research summary only |
 | Guest et al. (2006) | Saturation definition | **Read in full** |

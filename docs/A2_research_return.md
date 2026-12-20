@@ -8,6 +8,7 @@ Scope: Introduction and Method only (research map S1, S2). No recovery factors, 
 | Date | Version | Change |
 |---|---|---|
 | 19 Dec 2026 | v1 | S1.Q1-Q7, S2.Q1-Q4 filed from Research mode; lean set selected; paywalled items to fetch list |
+| 20 Dec 2026 | v2.1 | Leedy & Ormrod (2005) edition confirmed from the title page: 8th edition; book, no DOI; chapter 7 "Qualitative Research" starts p. 133 |
 | 20 Dec 2026 | v2 | DSM-5-TR p. 14 verified; Guest et al. (2006), Braun & Clarke (2021), Azungah (2018), Ruggiano & Perry (2019) retrieved and read in full: status **retrieved**; notes in `sources/fetched_sources_notes.md`; saturation and limitation wording revised |
 
 ## Verified findings (status: extract unless stated)
@@ -77,7 +78,7 @@ Guest, G., Bunce, A., & Johnson, L. (2006). How many interviews are enough? An e
 
 Hennink, M., & Kaiser, B. N. (2022). Sample sizes for saturation in qualitative research: A systematic review of empirical tests. *Social Science & Medicine, 292*, Article 114523. https://doi.org/10.1016/j.socscimed.2021.114523
 
-Leedy, P. D., & Ormrod, J. E. (2005). *Practical research: Planning and design* (8th ed.). Pearson Merrill Prentice Hall. [Edition to confirm from the PDF title pages.]
+Leedy, P. D., & Ormrod, J. E. (2005). *Practical research: Planning and design* (8th ed.). Pearson Merrill Prentice Hall.
 
 Morgan, D. L. (1998). Practical strategies for combining qualitative and quantitative methods: Applications to health research. *Qualitative Health Research, 8*(3), 362–376. https://doi.org/10.1177/104973239800800307
 
