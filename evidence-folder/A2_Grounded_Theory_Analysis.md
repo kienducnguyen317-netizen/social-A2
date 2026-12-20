@@ -22,7 +22,7 @@ Boundaries to note: Cases 14 and 15 and Cases 22 and 23 may share an author (sim
 | 7 | 14 | Tess |
 | 8 | 15 | Vinny |
 | 9 | 16 | Unnamed ("I can't write my story") |
-| 10 | 17-22 | Unnamed (translated from Polish) |
+| 10 | 17-22 | Paweł (names himself, p20 P7 L3; translated from Polish) |
 | 11 | 23 | Unnamed (medication-free 10 years) |
 | 12 | 24 | Unnamed (diagnosed at 17, 1975) |
 | 13 | 25-26 | Unnamed ("Comments" letter) |
@@ -77,12 +77,19 @@ Reading order: 3, 19, 31, 5, 7, 32, 1, 25, 39, 26, 24, 2, 27, 36, 22, 10, 28, 8,
 | 13 | 27 | No | Repeats: immediate family help and the right medication; goal of a life beyond the patient role; career as the main factor; family acceptance; pride; inspiring others |
 | 14 | 36 | Few | New: being trusted and involved in decisions about his own treatment. Repeats: therapeutic relationship; self-made therapy through writing |
 | 15 | 22 | Few | New: hope held by parents when doctors predicted no recovery. Repeats: hiding symptoms from fear; voices accepted as "a part of me" through psychotherapy |
+| 16 | 10 (Paweł) | Few | Hope, love and faith; refusing the "incurable" label; persistence through study; meditation freed him from medication; spirituality; wanting to give others hope |
+| 17 | 28 | Few | Family support; talking and friendship returned in hospital; work identity; medication and insight; new: keeping the illness an "elaborate secret", the illness placed in a past "sick" period |
+| 18 | 8 (Vinny) | Few | New: claiming a non-illness identity ("non-schizophrenic", "100% survivor"); valued role ("Health and Wellness Guru"); prayer; choosing the positive |
+| 19 | 9 | Few | Not yet in recovery: "not mentally ill"; has hidden her story as "someone else's"; wants to change; social contact draining |
+| 20 | 13 | Few | Harm from over-medication; devoted family; came home "mentally stronger" with new confidence; no longer concerned about being seen as a "mental-case" |
 
 **Memo after 5 cases (19 Dec 2026).** Two strands keep appearing. (1) Outside supports: family, a trusted professional, a medication that suits the person (Cases 3, 19). (2) The person taking charge of their own recovery: choosing it, setting its pace, finding their own tools (Cases 31, 5, 7; also Case 19 choosing activities and refusing medication). A third strand, rebuilding a valued role or purpose (study, work, writing, advocacy), appears in Cases 3, 19 and 31. No theme is fixed yet; the next batch tests whether agency, support or purpose carries across cases, and how they relate.
 
 **Memo after 10 cases (20 Dec 2026).** Rebuilding a valued role (study, paid work, a profession) now appears in Cases 3, 19, 32, 1, 39 and 26, and in each the role brings confidence or pride, not only income. A new strand recurs: using one's own experience to help others (peer support, education talks, a hearing-voices group, advocacy) in Cases 31, 32, 1, 39 and 26. Taking charge also recurs (Cases 32, 25, 7, 5, 31), and Cases 25 and 39 add acceptance of the illness as part of the self. Medication and support are present in many cases, but narrators describe them as making recovery possible, while the role, purpose and self-acceptance are where they locate recovery itself. Working idea to test: recovery is experienced as rebuilding a valued identity, as a capable person with a role, beyond the illness. Case 26 added only one new code (persistence), the first sign of fewer new codes.
 
 **Memo after 15 cases (20 Dec 2026).** New codes are now rare (three in five cases: financial aid, being trusted with treatment decisions, hope held by family). The strongest pattern across all 15 cases is a change in how the person sees themselves: from a patient defined by the illness or by others' low expectations, to a capable person with a valued role (worker, student, professional, helper), who accepts the illness as one part of the self (Cases 24, 25, 39, 22 say so directly). Supports (family, a professional who treats them "like a human being", a medication that suits them, a job that makes room for them) appear as what makes that change possible. Case 22 is still in the middle of recovery; her case fits as acceptance of the voices as part of herself and her parents keeping hope, so the theme must describe a process, not only an outcome. Candidate core theme to test in the remaining cases: **reclaiming a valued identity beyond the illness**, built through meaningful roles and self-acceptance, made possible by others who hold hope.
+
+**Memo after 20 cases (20 Dec 2026).** Few new codes (the only new one is keeping the illness secret or outside the self). The identity pattern holds in every case so far but has two forms. Some narrators integrate the illness into who they are ("part of who I am": Cases 24, 25, 39, 22). Others place it outside the self: "non-schizophrenic" (Vinny, Case 8), "not mentally ill" (Case 9), a past period called "sick" (Case 28), a "mental-case" label she refuses to worry about (Case 13). Both forms share one process: the person stops letting the diagnosis, or other people's view of it, define who they are, and builds a self around their own strengths, roles and values. The candidate theme is broadened accordingly: **reclaiming a self not defined by the illness**. Case 9, still at the start, fits as the point before this change ("This, I need to change").
 
 ## 2. Open coding
 Per case read: key passages copied with the relevant words in **bold**, an annotation, and a code. Reference = Name (or Case), case number, page, paragraph on that page, first line of the quote within the paragraph. Paragraph and line numbers come from `output/tools/case_lines.py` (layout-based); check each against the PDF before it is quoted in the report. Batch 1 references were re-checked line by line on 19 Dec 2026 (three corrected).
@@ -216,6 +223,52 @@ Per case read: key passages copied with the relevant words in **bold**, an annot
 | "from repeated psychotherapy sessions... **the Voices and Sights are a part of me**" (Case 22, 22, 51, 4, 11) | Therapy led to accepting symptoms as part of herself | Self-acceptance |
 
 (Case 22 also describes suicidal thoughts in detail; these passages are not quoted.)
+
+### Read 16: Case 10, Paweł (pages 17-22)
+| Passage | Annotation | Code |
+|---|---|---|
+| "I was healed by Love and Faith... **I have never given up and never lost my hope**" (Paweł, 10, 17, 2, 1) | His own summary of recovery | Hope; persistence; spirituality |
+| "**in no way could I accept the fact of my illness' presumed incurability**" (Paweł, 10, 17, 9, 2) | Rejected the label of incurable and "socially useless" | Resisting imposed hopelessness |
+| "**Thanks to my determination and persistence I finished my studies**" (Paweł, 10, 18, 4, 11) | Study as proof of capacity | Rebuilding roles; persistence |
+| "**I was always doing everything to be equal with normal people**" (Paweł, 10, 19, 3, 7) | Wanting to be seen as equal, not as ill | Proving capability |
+| "**I felt like a free man, reborn** and eager to live" (Paweł, 10, 21, 2, 7) | Meditation and affirmations ended 25 years of medication | Self-directed recovery |
+| "**Today I have found the piece of my soul**" (Paweł, 10, 22, 5, 2) | Identity found through spiritual practice | Spirituality; finding self |
+| "to provide them with **a glimmer of hope**" (Paweł, 10, 22, 1, 6) | His story now supports readers | Using experience to help others |
+
+### Read 17: Case 28 (pages 61-67)
+| Passage | Annotation | Code |
+|---|---|---|
+| "**With the family support that I had**, I was not close to being homeless" (Case 28, 28, 64, 5, 1) | Father, uncle and sister housed her | Family support |
+| "**I had never been without a job** since I graduated from college" (Case 28, 28, 64, 5, 4) | Work central to her sense of self | Work identity |
+| "For the first time in nearly a year, **I had some friends who I could talk to**" (Case 28, 28, 65, 7, 3) | Connection returned on the ward | Connection |
+| "**I could move. I could talk.**" (Case 28, 28, 66, 2, 3) | Ordinary self returning | Regaining self |
+| "**I have good insight to my illness and I have always followed my prescribed regimen**" (Case 28, 28, 66, 7, 2) | Self-management through medication | Self-management |
+| "**It is an elaborate secret** that I refer to when necessary only as "sick"" (Case 28, 28, 67, 1, 2) | Illness kept apart from her present self | Keeping illness outside the self |
+
+### Read 18: Case 8, Vinny (page 15)
+| Passage | Annotation | Code |
+|---|---|---|
+| "you stood up for **my right to call myself non-schizophrenic**" (Vinny, 8, 15, 1, 1) | Claims an identity beyond the diagnosis | Keeping illness outside the self |
+| "both call me **the "Health and Wellness Guru"** there" (Vinny, 8, 15, 1, 3) | Valued role in his clubhouse | Valued identity |
+| "I am a **100% survivor**" (Vinny, 8, 15, 1, 4) | Survivor rather than patient | Valued identity |
+| "showing me how to **choose the positive over the negative** in the role of being schizophrenic" (Vinny, 8, 15, 3, 2) | Choosing his stance towards the illness | Taking charge |
+
+### Read 19: Case 9 (page 16)
+| Passage | Annotation | Code |
+|---|---|---|
+| "I think I may be schizophrenic, but **I know I'm not mentally ill**" (Case 9, 9, 16, 1, 2) | Separates self from the illness label | Keeping illness outside the self |
+| "**I love people, but being around other people is incredibly draining**" (Case 9, 9, 16, 2, 4) | Connection wanted but costly | Connection |
+| "I've **always told my own story as if it were someone elses.** I knew it was something to hide" (Case 9, 9, 16, 2, 10) | Has not yet owned her story | Hiding symptoms; stigma |
+| "**This, I need to change.**" (Case 9, 9, 16, 2, 10) | Start of wanting change | Wanting change |
+
+### Read 20: Case 13 (pages 25-26)
+| Passage | Annotation | Code |
+|---|---|---|
+| "**in the total care of my husband**" (Case 13, 13, 25, 5, 1) | Husband and parents carried her care | Family support |
+| "after much pressure from **my devoted family**" (Case 13, 13, 25, 6, 1) | Family advocated for her against the psychiatrist | Family support; not being heard |
+| "came home **mentally stronger**, I think" (Case 13, 13, 26, 1, 5) | Recovery after medication was stopped | Regaining self |
+| "**I have a certain strength and confidence that I didn't have before**" (Case 13, 13, 26, 2, 2) | Ordeal left her stronger | Confidence |
+| "some of whom may think I am a "mental-case"... **I simply can't concern myself with these things**" (Case 13, 13, 26, 2, 4) | Refuses to let others' labels define her | Keeping illness outside the self |
 
 ## 3. Axial coding
 (Open codes grouped into categories, with how they connect.)
