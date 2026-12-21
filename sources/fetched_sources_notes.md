@@ -38,7 +38,7 @@ Ruggiano, N., & Perry, T. E. (2019). Conducting secondary analysis of qualitativ
 - **Use in A2:** Discussion limitations. The case narratives were written by their authors for websites and publications, not for this study, so no follow-up questions or member checking were possible, and each narrative reflects what its author chose to tell. **Evaluation:** peer-reviewed synthesis, recent (within 10 years), directly about the limitation; it concerns re-analysis of research data, whereas the case set is published first-person writing, so it applies by analogy (state this).
 
 ## Effect on the plan
-1. Method wording on saturation: report no new codes or category properties after read 20 (Case 13), with all 40 analysed. Cite Guest et al. (2006) for the concept, and say plainly that the benchmark comes from structured interviews. Do not call it full theoretical saturation, because there was no theoretical sampling (Braun & Clarke, 2021).
+1. Method wording on saturation: report no new codes after read 23 (Case 40; revised 21 Dec 2026), with all 40 analysed. Cite Guest et al. (2006) for the concept, and say plainly that the benchmark comes from structured interviews. Do not call it full theoretical saturation, because there was no theoretical sampling (Braun & Clarke, 2021).
 2. Discussion limitations (two, each with a consequence): (a) pre-existing published narratives, written for another purpose, with no follow-up possible (Ruggiano & Perry, 2019); (b) a single analyst's judgement in coding and in deciding saturation (Azungah, 2018, p. 394; Braun & Clarke, 2021). Neither concerns sample size.
 
 ---

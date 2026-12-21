@@ -9,7 +9,7 @@ As at 19 December 2026. Due [TO FILL: due date and time as posted on Canvas].
 | Case data | `data/cases/A2_case_material_2026.pdf` (90 pages, 40 cases) + text extract |
 | Sources in hand | Leedy & Ormrod (2005, OCR extract), Morgan (1998, OCR extract) in `sources/` |
 | Plan | v1 done 19 Dec (`docs/A2_report_plan.md`, `docs/A2_research_map.md`); theme-dependent answers pending Stage 3 |
-| Coding | All 40 cases open-coded in random order (File 1); axial coding, mind map and selective coding drafted; saturation at read 20 (Case 13) |
+| Coding | All 40 cases open-coded in random order (File 1); axial coding, mind map and selective coding drafted; saturation at read 23 (Case 40; revised 21 Dec) |
 | Core category | Locked 20 Dec: "Finding oneself again" (CLAUDE.md, File 1 section 5) |
 | Research | Intro/Method filed 19 Dec (`docs/A2_research_return.md`, status extract); all 5 fetch-list items retrieved and read (20 Dec); Discussion research filed 20 Dec (research return, Section 4) |
 | Draft | None yet |

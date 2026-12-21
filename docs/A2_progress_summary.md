@@ -66,7 +66,7 @@ Full list with reasons: `docs/decisions_log.md`.
 10. **Case boundaries:** 40 cases. Cases 14/15 and 22/23 may share an author but are separate narratives, counted separately.
 11. **Reading order** drawn once before reading and recorded in File 1: 3, 19, 31, 5, 7, 32, 1, 25, 39, 26, 24, 2, 27, 36, 22, 10, 28, 8, 9, 13, 29, 17, 40, 4, 20, 18, 30, 15, 6, 16, 37, 14, 12, 11, 35, 21, 33, 34, 23, 38.
 12. **All 40 cases analysed** at your request (the case file advises against reading all, but this tests the core category against the whole set). The saturation point is still recorded.
-13. **Saturation wording (revised 20 Dec):** the point at which further cases added no new codes or category properties, reached at read 20 (Case 13). Cite Guest et al. (2006, p. 65) and Saunders et al. (2018) for the concept. **Do not claim full theoretical saturation:** that requires theoretical sampling (choosing each case from the analysis so far; Braun & Clarke, 2021, p. 202), and cases here were drawn at random. Guest et al.'s 12-interview figure comes from structured interviews and is not used.
+13. **Saturation wording (revised 20 Dec):** the point at which further cases added no new codes or category properties, reached at read 23 (Case 40; revised 21 Dec from read 20). Cite Guest et al. (2006, p. 65) and Saunders et al. (2018) for the concept. **Do not claim full theoretical saturation:** that requires theoretical sampling (choosing each case from the analysis so far; Braun & Clarke, 2021, p. 202), and cases here were drawn at random. Guest et al.'s 12-interview figure comes from structured interviews and is not used.
 
 ### Research and sources
 14. **No psychosis statistics in the Introduction.** They would name the case set's disorder before the analysis, which the FAQs advise against. Held for the Discussion.
@@ -114,7 +114,7 @@ Every case fits. Cases still early in recovery or held back (9, 22, 37, 38) show
 - By read 10 (Case 26): rebuilding a valued role with pride recurring.
 - By read 15: the identity pattern was the working idea.
 - Reads 17 to 20 (Cases 28, 8, 9, 13): broadened to include people who keep the illness outside the self.
-- Last new code at read 17; reads 18 to 20 added properties only; reads 21 to 40 added nothing new.
+- Last new code at read 23 (Case 40, "understanding the illness"); reads 24 to 40 (17 cases) added nothing new. New codes per five reads: 18, 5, 4, 3, 1, 0, 0, 0.
 
 ### Strongest quotes shortlisted for the Results
 Case 21 (49, 5, 1); Janice Jordan (4, 9, 2, 1); Case 24 (55, 3, 5); Case 18 (39, 1, 1, "to reconstruct myself"); Case 27 (59, 2, 5, "I knew I could do better"); Tracey May (31, 74, 3, 1, "I was told I was hopeless"); Vinny (8, 15, 1, 1); Case 32 (78, 6, 1); Tammy Lambert (30, 71, 4, 1). Check each against the PDF before use.
