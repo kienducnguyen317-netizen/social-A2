@@ -69,3 +69,22 @@ Slade, M., Amering, M., Farkas, M., Hamilton, B., O'Hagan, M., Panther, G., Perk
 
 ## Recommendation for the Introduction definition
 Use **AHMAC (2013, p. 2)** for the definition of personal recovery: it is Australian and official, matches the ABS statistic, and the glossary gives the clinical recovery contrast (p. 79) in the same source, keeping the Introduction to the rubric's "one or two references". Keep **Slade et al. (2014)** for the Discussion (clinical vs personal recovery, CHIME identity, compulsory treatment).
+
+---
+
+## Stuart, Tansey & Quayle (2017) (read in full, 21 December 2026)
+Stuart, S. R., Tansey, L., & Quayle, E. (2017). What we talk about when we talk about recovery: A systematic review and best-fit framework synthesis of qualitative literature. *Journal of Mental Health, 26*(3), 291–304. https://doi.org/10.1080/09638237.2016.1222056
+
+- **Design:** systematic review; 15 papers quality-appraised, 12 included in a best-fit framework synthesis against CHIME; 236 participants with severe and enduring mental illness, mostly in community settings (pp. 293–294). Line-by-line coding of results sections; new themes added where CHIME did not fit (p. 294).
+- **Result:** CHIME accounted for 68% of the data; four new master themes were added: Difficulties (14.8%), Therapeutic input (6.9%), Acceptance and mindful awareness (5.2%), Returning to or desiring normality (4.7%) (p. 294; Table 4, p. 299).
+- **Identity was the least coded CHIME theme: 7.6% of all data**, no more than 13.4% in any paper (p. 300). The authors suggest overlap with other themes, and cite Davidson and Strauss (1992): selfhood is reconstructed through activity and agency, so identity change may be a secondary process (p. 300). Identity data included feeling like a person again through work, being validated as someone with something to offer, returning to a former self, and overcoming stigma (p. 300).
+- **Difficulties** (ambivalence, disempowerment, money worries, loss, struggle) appeared in every paper; CHIME may rest on an optimistic view in which difficulties are a major but missing part (pp. 299–300). Celebrating only those who appear to succeed risks blaming people who struggle (p. 301).
+- **Therapeutic input** included positive views of medication, which CHIME did not capture well (p. 300).
+- **Grey literature:** the review excluded service-user writing in books and online, and calls synthesis of such data "a valuable critical step" (p. 302).
+- **Limitations stated:** subjectivity of coding (first author, half audited); modal quality rating as inclusion rule; English-language, mainly USA and UK data, a westernised view (pp. 301–302).
+- **Use in A2 (Discussion):**
+  1. *Contrast:* identity was a minor share of recovery talk in interview studies (7.6%), whereas it is the core category here. The authors' own explanation supports the current process: identity is rebuilt *through* activity and agency (Categories C and D), so it can be under-counted as a separate theme while organising the others.
+  2. *Contrast:* difficulties are a large part of recovery; the current Category A and the constrained cases (9, 22, 37, 38) are the study's version of this, and the Discussion should not present recovery as only positive.
+  3. *Strength of the current data:* the study analyses the published first-person writing that Stuart et al. (2017, p. 302) identify as a gap.
+  4. *Support:* medication and professional input valued by participants (p. 300) matches Category B.
+- **Evaluation:** peer-reviewed systematic synthesis with quality appraisal; 9 years old (within the 10-year ceiling); small (12 studies) and coded mainly by one author; directly comparable because it tests CHIME against participants' own accounts.

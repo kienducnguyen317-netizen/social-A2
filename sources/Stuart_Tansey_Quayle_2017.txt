@@ -1,0 +1,1835 @@
+
+=== PDF PAGE 1 ===
+Journal of Mental Health
+ISSN: 0963-8237 (Print) 1360-0567 (Online) Journal homepage: www.tandfonline.com/journals/ijmh20
+What we talk about when we talk about recovery:
+a systematic review and best-ﬁt framework
+synthesis of qualitative literature
+Simon Robertson Stuart, Louise Tansey & Ethel Quayle
+To cite this article: Simon Robertson Stuart, Louise Tansey & Ethel Quayle (2017)
+What we talk about when we talk about recovery: a systematic review and best-ﬁt
+framework synthesis of qualitative literature, Journal of Mental Health, 26:3, 291-304, DOI:
+10.1080/09638237.2016.1222056
+To link to this article:  https://doi.org/10.1080/09638237.2016.1222056
+Published online: 20 Sep 2016.
+Submit your article to this journal 
+Article views: 7424
+View related articles 
+View Crossmark data
+Citing articles: 68 View citing articles 
+Full Terms & Conditions of access and use can be found at
+https://www.tandfonline.com/action/journalInformation?journalCode=ijmh20
+=== PDF PAGE 2 ===
+http://tandfonline.com/ijmh
+ISSN: 0963-8237 (print), 1360-0567 (electronic)
+J Ment Health, 2017; 26(3): 291–304
+! 2016 Informa UK Limited, trading as Taylor & Francis Group. DOI: 10.1080/09638237.2016.1222056
+REVIEW ARTICLE
+What we talk about when we talk about recovery: a systematic review
+and best-fit framework synthesis of qualitative literature
+Simon Robertson Stuart 1,2,3, Louise Tansey 2, and Ethel Quayle 3
+1Clydesdale Psychological Therapies Team, NHS Lanarkshire, Carluke, UK, 2Clinical Psychology, NHS Lothian, Edinburgh, UK, and 3Department of
+Clinical Psychology, School of Health in Social Science, University of Edinburgh, UK
+Abstract
+Background: The recovery approach is increasingly popular among mental-health services, but
+there is a lack of consensus about its applicability and it has been criticised for imposing
+professionalised ideas onto what was originally a service-user concept.
+Aims: To carry out a review and synthesis of qualitative research to answer the question: ‘‘What
+do we know about how service users with severe and enduring mental illness experience the
+process of recovery?’’ It was hoped that this would improve clarity and increase understanding.
+Method: A systematic review identified 15 peer-reviewed articles examining experiences of
+recovery. Twelve of these were analysed using best-fit framework synthesis, with the CHIME
+model of recovery providing the exploratory framework.
+Results: The optimistic themes of CHIME accounted for the majority of people’s experiences, but
+more than 30% of data were not felt to be encapsulated. An expanded conceptualisation of
+recovery is proposed, in which difficulties are more prominently considered.
+Conclusions: An overly optimistic, professionally imposed view of recovery might homogenise
+or even blame individuals rather than empower them. Further understanding is needed of
+different experiences of recovery, and of people’s struggles to recover.
+Keywords
+Recovery, qualitative, synthesis
+History
+Received 1 November 2015
+Revised 24 March 2016
+Accepted 8 July 2016
+Published online 14 September 2016
+Introduction
+Recovery from serious mental illness is not a straightforward
+concept. Davidson & Roe (2007) argue that it has become a
+conflation of two ideas: clinical recovery, or ‘‘recovery from’’,
+defined by the amelioration of symptoms and a move towards
+what might be deemed normal functioning; and a person-
+focused definition, or ‘‘recovery in’’. By this second concep-
+tualisation, popularised by Deegan (1988), symptomatology
+can still be present and recovery is defined subjectively as an
+overcoming of difficulties to an extent that a person feels they
+have regained some control over life. Pilgrim (2008) describes
+a trichotomy: a biomedical/treatment approach about recovery
+from illness, a psychiatric/rehabilitation approach about
+recovery from impairment, and a personal/survivor approach
+about recovery from invalidation.
+Anthony (1993) explored how the principles outlined by
+Deegan (1988) might be adopted by mental-health services
+through a focus not just on treatment but on collaborative
+efforts to develop and empower, giving rise to what has
+become popularised as the recovery model or recovery
+approach. Clinically, initiatives such as Wellness Recovery
+Action Planning (Cook et al., 2009) – a service-user-
+designed, manualised and copyrighted recovery plan – have
+been adopted; more generally, the recovery approach has
+gained traction among services and decision-makers in the
+UK and elsewhere, perhaps because it offers a collaborative
+and optimistic paradigm in which to work with people
+(Bradstreet & McBrierty, 2012; Roberts & Boardman,
+2013). Anthony (1993) considered recovery in relation to
+people with severe and enduring mental illness, but the
+concept has been broadened to include such diagnoses as
+depression and first-episode psychosis (Stickley & Wright,
+2011).
+Perhaps because of the lack of consensus about both at
+whom the recovery approach is aimed, and what constitutes
+successful recovery within the paradigm, the concept has been
+criticised as ambiguous and vague (Beresford, 2015; Smith-
+Merry et al., 2011). In their review of implementation, Smith-
+Merry et al. (2011) also caution that a risk with the recovery
+approach is that, despite its collaborative nature, its applica-
+tion remains controlled by services. This consolidates power
+and might ultimately require people to conform to a
+professionalised idea of recovery: what Beresford (2015)
+summarises as the colonisation by services of progressive
+ideas. Furthermore, some service users have expressed fears
+that the individual-empowerment aspect of recovery might
+provide UK National Health Service providers with an excuse
+to make cuts in support (Bird et al., 2014; Roberts &
+Correspondence: Dr. Simon Robertson Stuart, Clydesdale Psychological
+Therapies Team, Carluke Health Centre, 40 Chapel Street, Carluke,
+South Lanarkshire, ML8 4BA, UK. Tel: 01555 777425. E-mail:
+simonstuart@nhs.net
+=== PDF PAGE 3 ===
+Boardman, 2013). A clearer understanding of people’s
+experiences of recovery may therefore be of benefit, both to
+clarify the contemporary meaning of the recovery approach,
+and to guide services in how best it might be implemented.
+Such understanding might be improved by systematic reviews
+of individual service users’ narratives: this paper aims to
+provide such a review, in keeping with the original concept of
+recovery from severe and enduring mental illness (Anthony,
+1993).
+Operationalising and measuring recovery
+In a systematic review of recovery literature – though one in
+which quality was not appraised – Stickley & Wright (2011)
+identified salient themes including hope, optimism and
+meaningful social activity. Warner (2010) offers a brief,
+selective review, concluding that empowerment is salient,
+while Roberts & Boardman (2013) suggest that the principal
+factors are hope, control and opportunity: nevertheless, this is
+a commentary, not a comprehensive review. Other reviews of
+literature exist (Andresen et al., 2003; Bonney & Stickley,
+2008) but the selection of articles appears more subjective
+than systematic, and methods of analysis are unclear. Brown
+& Kandirikirira (2007) provide a report of the narratives of 64
+people in Scotland who identified as being in recovery, from
+which is drawn a division between internal elements of
+recovery (e.g. belief in oneself) and external ones (e.g.
+community support). Once again, the method of analysis is
+unclear: furthermore, this is a non-peer-reviewed document
+which aimed to promote discussion, rather than providing
+scientific analysis.
+A more rigorous review is that of Leamy et al. (2011). This
+is based on a systematic analysis of 97 published conceptu-
+alisations of recovery, with service-user input into the final
+modelling. Three overlapping models are presented: charac-
+teristics of the recovery journey, recovery stages and,
+primarily, a framework for recovery processes given the
+acronym CHIME after its five superordinate categories:
+Connectedness, Hope and optimism about the future,
+Identity, Meaning in life, and Empowerment. The model has
+been used within various studies by the research group that
+created it: Shanks et al. (2013) employed CHIME to validate
+pre-existing measures of recovery; Slade et al. (2011, 2015)
+state that it informed aspects of the design of a randomised
+control trial to explore a recovery-focused intervention with
+staff; and Williams et al. (2015) used it as a framework for
+part of a measure of staff support for recovery, carrying out
+exploratory factor analysis with data from 92 service users.
+While the pattern of correlations observed for Empowerment
+appears unreliable, they suggest that a five-factor CHIME-
+based approach was appropriate. Bird et al. (2014) carried out
+a validation study of CHIME based on thematic analysis of
+data from focus groups ( N ¼ 48) with diagnoses including
+schizophrenia, bipolar disorder and depression. This sup-
+ported the category structure but highlighted areas that were
+not included, such as a desire for practical support, issues
+around diagnosis and medication, and scepticism about the
+concept of recovery. This is pertinent, given that it has been
+observed that the CHIME categories tend towards the positive
+or optimistic (Connell et al., 2014). Researchers independent
+from the CHIME group have also considered and adopted the
+model (Brijnath, 2015; Eriksen et al., 2014).
+Generally, assessing recovery is a complex concept (Roe
+et al., 2007). While attempts exist to produce reliable
+measures of individual recovery (Monger et al., 2013;
+Shanks et al., 2013), their construct validity is debatable: if
+recovery is entirely individual (Smith-Merry et al., 2011),
+against what can it be normed? As might be expected for a
+concept in which symptom reduction is not paramount,
+correlations with traditional clinical outcome measures may
+be poor (Andresen et al., 2010) and convergent validity low. It
+is notable that the research group that constructed CHIME
+have proposed an individualised outcome measure with just
+two components: goal attainment and personalised primary
+outcome (Pesola et al., 2015). Nonetheless, researchers and
+services alike may require a more complex approach to
+personal narratives and construction of meaning if individual
+recovery is to be more clearly understood (Browne, 2006;
+Roberts & Boardman, 2013).
+Qualitative research and synthesis
+Slade et al. (2012b) proposed that to understand recovery, we
+have to understand lived experience. From a research
+perspective, qualitative methodology allows for exactly this:
+the exploration of individual experience in context (Barker
+et al., 2002), which may be particularly useful when the focus
+is on process rather than outcome (Poortman & Schildkamp,
+2012). Qualitative synthesis – sometimes called metasynth-
+esis, though this is contested terminology (Dixon-Woods,
+2011; Thorne et al., 2004) – allows for the integration and
+contextual interpretation of existing qualitative studies
+(Dixon-Woods et al., 2006; Harden, 2010). While the findings
+of individual qualitative studies are not generalisable to a
+population (Malterud, 2001), through synthesis we can
+nevertheless explore and illuminate themes across a corpus
+of research. A body of work exists examining experiences of
+recovery from severe and enduring mental illness (SEMI), as
+considered by Davidson & Roe (2007), but the only system-
+atic attempt to synthesise this evidence appears to be a review
+of narrative-inquiry studies (n ¼ 4; Rhodes & De Jager, 2013).
+Various methods exist of synthesising qualitative data,
+many of which are adaptations of primary analytical tech-
+niques and all of which involve some form of ordering,
+describing and integrating or reinterpreting existing studies
+(Dixon-Woods et al., 2005). Best-fit framework synthesis has
+been proposed as a pragmatic, flexible approach using an a
+priori framework, such as a published theoretical model
+which appears applicable to the area under review (Carroll
+et al., 2011, 2013). A model can be applied, tested and if
+necessary refined to better integrate the data. As a succinct
+encapsulation of recovery processes which is increasingly
+well validated through its use in research endeavours, CHIME
+appears a promising model for best-fit framework synthesis.
+Aims of review
+The primary aim of this review was to employ a systematic
+approach to searching for and analysing published qualitative
+research in order to answer the question: ‘‘What do we know
+about how service users with severe and enduring mental
+292 S. R. Stuart et al. J Ment Health, 2017; 26(3): 291–304
+=== PDF PAGE 4 ===
+illness experience the process of recovery?’’ This is not a
+question which has yet been addressed by systematic literature
+review. The present work therefore has the potential to make a
+major contribution to the knowledge base around recovery,
+providing much-needed clarity about the contemporary
+meaning of the concept, improving understanding for both
+services and service users. Additionally, it provides an
+opportunity to establish the extent to which the CHIME
+model (Leamy et al., 2011) accounts for people’s recovery
+experiences; methodologically, it allows for further explor-
+ation of best-fit framework synthesis (Carroll et al., 2013).
+Method
+Qualitative research is based on an interpretivist epistemology
+in which the goal is not to establish an objective ‘‘truth’’ but
+to understand and interpret meanings in context (Walsh &
+Downe, 2006). In keeping with this philosophy, units of
+analysis were the results sections of published journal articles:
+in short, we did not try to divorce data from their
+interpretation.
+Search strategy
+The search was limited to articles available in English. To
+establish a workable boundary for a time-constrained review,
+only articles published in peer-reviewed journals indexed
+in the PsycINFO, Medline, Embase or Joanna Briggs Institute
+electronic databases were considered. It is noted that
+suboptimal indexing can affect systematic searches,
+particularly for qualitative studies (Dixon-Woods et al.,
+2006; Grayson & Gomersall, 2003; Papaioannou et al.,
+2010). The SPIDER strategy (Sample, Phenomenon of
+Interest, Design, Evaluation, Research type) offers a nascent
+standardised method of searching for qualitative material
+(Cooke et al., 2012), and a modified version was employed
+that prioritised sensitivity over specificity. The final search
+string applied to each database was: [(‘‘mental health’’ OR
+‘‘service use$’’) AND (‘‘recovery’’ AND ‘‘disorders’’ OR
+‘‘model’’ OR ‘‘approach’’)] AND ‘‘interview$’’ OR ‘‘experi-
+enc$’’ OR ‘‘qualitative’’. Databases were searched in August
+2014, from their inception. Searches were re-run in November
+2014 to identify whether further eligible articles had been
+published.
+The large number of records necessitated a lengthy manual
+screening process, though this was expedited by carefully
+selected reference-management software (Center for History
+and New Media, 2014). Figure 1 shows the process by which
+studies were appraised and selected. Twelve articles identified
+in the database search met the inclusion criteria. Reference
+lists were examined, and three further articles were identified,
+and subsequently assessed as meeting the inclusion criteria,
+which had not been found in the electronic searches.
+Articles were considered for inclusion if they met the
+following criteria:
+/C15 Provided qualitative analysis of primary-source interview
+data from adult users (or former users) of mental-health
+services, who had experienced severe and enduring
+Figure 1. Flowchart showing the process by
+which studies were appraised and selected.
+DOI: 10.1080/09638237.2016.1222056 Recovery: A systematic review and synthesis 293
+=== PDF PAGE 5 ===
+mental illness, e.g. schizophrenia, bipolar disorder or
+other psychotic condition, or severe depression, beyond a
+first episode;
+/C15 Directly addressed participants’ experiences of recovery;
+/C15 Situated the concept of recovery within a person-centred
+model, e.g. as broadly defined by Anthony (1993) and
+Deegan (1988).
+Articles were excluded if they were concerned primarily
+with the interaction of an external factor (e.g. employment or
+an intervention) with the recovery process; if participants
+were identified as recovering primarily from a non-SEMI
+condition (e.g. substance misuse or acquired brain injury); or
+if participants were also delivering services (i.e. peer
+providers).
+Quality assessment and framework synthesis
+Poor-quality research can distort a synthesis (Dixon-Woods
+et al., 2004). While some authors argue that studies should not
+be excluded based on a priori assessment (Carroll et al.,
+2011), we included only articles that were deemed to be of at
+least adequate quality (Estabrooks et al., 1994). A bespoke
+pro-forma1 enabled assessment of design, methodology,
+analysis, reporting and overall contribution, informed by
+existing guidelines and literature (Campbell et al., 2003;
+Critical Appraisal Skills Programme (CASP), 2013; Dixon-
+Woods et al., 2007, 2004; Elliott et al., 1999; Yardley, 2000).
+All articles were rated for quality by the first author; five were
+selected using computerised randomisation and co-rated by
+the third author.
+For the framework synthesis, coding of articles was based
+on the principles outlined by Carroll et al. (2011). Data were
+taken from Results sections, and consisted of direct quotations
+by participants, and of the authors’ summaries of evidence. A
+line-by-line analysis of the data was conducted, facilitated by
+NVivo software (QSR International Pty Ltd., 2014). Discrete
+units of meaning were identified (Burnard, 1994) and coded
+according to the first- and second-order CHIME categories
+described by Leamy et al. (2011). Each unit of meaning was
+assigned one code only. Where units of meaning were not felt
+to be captured adequately by CHIME, additional themes were
+identified and iteratively applied using data-driven thematic
+analysis (Braun & Clarke, 2006; Carroll et al., 2011; Dixon-
+Woods et al., 2005). Coding was carried out by the first
+author; a sample of approximately half the coded data was
+audited by the third author.
+Results
+Quality assessment: exclusions
+Table 1 is a comprehensive summary of the 15 papers
+reviewed, including a consideration of their strengths and
+weaknesses. Table 2 shows the final quality ratings for each
+paper. Co-rating showed a concordance of 76% between the
+reviewing authors, which was deemed acceptable (Stemler,
+2004). There was no disagreement about the overall quality of
+any study.
+Three of the 15 papers were rated as being of limited
+quality and excluded from the framework synthesis: Smith
+(2000), Ochocka et al. (2005) and Pitt et al. (2007). In each,
+major limitations were a lack of information about how the
+analysis was conducted, and findings which were not clearly
+induced from the data (Tables 1 and 2).
+Quality assessment: inclusions
+Based on the modal rating of the 10 quality criteria, 12 papers
+were rated as being of acceptable quality for inclusion in the
+framework synthesis. Three were considered noteworthy
+overall: Thornhill et al. (2004); Armour et al. (2009) and
+Veseth et al. (2012). Spaniol et al. (2002) had an equal
+number of categories rated as limited and acceptable, but was
+rated very highly for clarity of research question, and
+statement and discussion of findings, and hence included.
+The 12 papers accounted for a total N of 236 participants from
+primarily community settings: see Table 1 for demographic
+details. Not all participant voices were reported: indeed, even
+in the highly rated Thornhill et al. (2004), some participants
+were not quoted. It was also noted that in certain papers,
+including the noteworthy Armour et al. (2009) and Veseth
+et al. (2012), individual participants were not differentiated,
+reducing transparency. However, findings were at least
+adequately supported by data in all 12 papers.
+As shown in Table 1, various methods of qualitative
+analysis were used. It is perhaps notable that the three papers
+which scored most highly on method were the strongest
+overall (Table 2). In some cases (e.g. Piat et al., 2009) a
+method was not specified but analysis was nevertheless
+clearly described and appeared rigorous. Table 2 also shows
+that the addressing of context and reflexivity improved over
+time, perhaps as qualitative approaches have become more
+methodically formalised (Dixon-Woods et al., 2007). Ethical
+issues were poorly reported by the majority of papers but,
+again, there was a trend towards improvement over time. The
+four post-2009 papers contained reflections on their limita-
+tions: the omission of such reflection was deemed a flaw with
+many earlier papers.
+Framework synthesis
+In total, the best-fit framework synthesis resulted in nine
+master themes: five from CHIME, plus four newly identified
+(Table 3).
+The CHIME master themes accounted for 68% of the data.
+Table 4 displays the nine themes in order of coding density.
+Given that coding was a subjective process, quantification is
+disputable; the shading of the table is therefore intended to
+give a broad impression of coding density. Shading was
+applied with a 5% leeway for error.
+The CHIME master themes
+Empowerment. Empowerment was the predominantly coded
+theme in this review, at 18.4% of the total data. It accounted
+for more than 20% of the data in one-third of the papers, and
+more than 30% of that in Marin et al. (2005). The only study
+in which Empowerment accounted for less than 10% of
+coding was Mezey et al. (2010), presumably because1Available on request from the corresponding author.
+294 S. R. Stuart et al. J Ment Health, 2017; 26(3): 291–304
+=== PDF PAGE 6 ===
+Table 1. Comprehensive summary of the 15 papers reviewed in the quality assessment.
+Authors (year) and
+country Primary aim Participant information
+Study design and stated
+method
+Key findings and
+implications Strengths Weaknesses
+Young & Ensing
+(1999), USA
+Explore service users’
+meanings of recovery
+/C15 N ¼ 18 (6<,7 ,)
+/C15 Ages 26–59 ( M ¼ 41)
+/C15 5 African American, 13
+European American.
+/C15 Various diagnoses
+/C15 Recruited via local
+organisations
+/C15 Semi-structured indi-
+vidual interviews ( n ¼ 7)
+and two focus groups
+(n ¼ 5& n ¼ 6)
+/C15 Grounded theory
+/C15 Five categories over
+three phases:
+1. Overcoming stuckness
+2.
+(a) Fostering
+self-empowerment
+(b) Learning and
+self-redefinition
+(c) Returning to basic
+functioning
+3. Improving QoL
+/C15 Wide range of quotes
+(though individual
+voices
+not differentiated)
+/C15 Elucidation of themes
+such as basic functioning
+and spirituality
+/C15 Analysis does not
+follow GT principles
+/C15 Possible normative
+effect of focus groups
+/C15 Some analysis by
+uncredited junior
+researchers
+/C15 Limitations not
+acknowledged
+Smith (2000), USA Establish common elements
+among recovery stories,
+to inform services
+/C15 N ¼ 10 (5<,5 ,)
+/C15 Ages 38–60 ( M ¼ 48)
+/C15 One African American,
+nine Caucasian
+/C15 Nine college educated
+/C15 Various diagnoses
+/C15 Recruited via consumer
+newsletter
+/C15 Paid participants
+/C15 Semi-structured indi-
+vidual interviews
+/C15 Method unclear:
+no approach named or
+described
+/C15 Five major themes:
+1. Meaning of recovery
+2. Turning points
+3. Critical factors
+4. Barriers
+5. Strategies
+/C15 Interesting quotes sup-
+port the themes (though
+voices not differentiated)
+/C15 Highly educated sample
+does not match aim of
+finding ‘‘common elem-
+ents’’
+/C15 Findings are
+over-generalised
+/C15 Unclear method
+/C15 Limitations not
+acknowledged
+Spaniol et al. (2002),
+USA
+Describe the process of
+recovery, and its key
+dimensions
+and factors
+/C15 N ¼ 12 (6<,6 ,)
+/C15 Ages 30–53 ( M ¼ 41)
+/C15 Seven African
+American, one south-
+east Asian, four
+Caucasian
+/C15 Randomly selected
+from vocational study
+/C15 Met DSM-III-R schizo-
+phrenia criteria
+/C15 Educational diversity
+/C15 Paid participants
+/C15 Series of open-ended
+interviews over four
+years
+/C15 Non-specific method of
+inductive analysis; also
+refers to thematic
+analysis
+/C15 Four-phase model:
+1. Overwhelmed by the
+disability
+2. Struggling with the
+disability
+3. Living with the
+disability
+4. Living beyond
+the disability
+/C15 Input into design from
+people with lived
+experience
+/C15 Phased model has face
+validity and is con-
+sidered in social and
+clinical context
+/C15 Consideration of themes
+including race and
+disadvantage
+/C15 Methods of data collec-
+tion and analysis unclear
+/C15 As a longitudinal study
+there may be an imbal-
+ance between detailed
+and broad information
+Tooth et al. (2003),
+Australia
+Identify what service users
+consider important,
+compare with the litera-
+ture and provide a
+definition
+/C15 N ¼ 60 (44<,1 6,)
+/C15 Ages 21–60 ( M ¼ 36)
+/C15 Met DSM-IV criteria
+for schizophrenia
+/C15 Educational diversity
+/C15 58% unemployed
+/C15 Recruited via adverts
+and services
+/C15 Four-part interview
+including open-ended
+and semi-structured
+elements
+/C15 Thematic analysis
+/C15 Frequency analysis sug-
+gests most common the-
+matic category relates to
+active sense of self
+/C15 Key subthemes included
+determination to get
+better, and recognising
+need for responsibility
+/C15 Input into design from
+service users
+/C15 Frequency analysis is
+clearly tabulated and is
+based on large N for
+qualitative study
+/C15 Predicated on unusual
+idea that qualitative
+enquiry should be free of
+interpretation
+/C15 Very short results; few
+supporting quotes
+/C15 Limitations not
+acknowledged
+Thornhill et al.
+(2004), UK
+Explore genre, tone and
+narrative in accounts of
+people self-identifying
+as in recovery from
+psychosis
+/C15 N ¼ 15 (6<,9 ,)
+/C15 Ages 30–70
+/C15 Various diagnoses
+/C15 ‘‘Most’’ white
+European; two Asian
+/C15 Recruited through
+advertisements and
+word-of-mouth
+/C15 Mostly ‘‘educated’’
+/C15 Face-to-face interview
+/C15 Narrative analysis
+/C15 Three narrative genres:
+1. Escape
+2. Enlightenment
+3. Endurance
+/C15 Various tones identi-
+fied, including protest-
+ing, resigned and
+disenfranchised
+/C15 Rigorous, coherent ana-
+lytical approach
+/C15 Attention to context and
+issues of power: partici-
+pants asked to comment
+on analysis
+/C15 Consideration of related
+clinical issues
+/C15 Four participants are
+not quoted, raising con-
+cerns about transparency
+/C15 No mention of
+ethical issues
+(continued )
+DOI: 10.1080/09638237.2016.1222056 Recovery: A systematic review and synthesis 295
+=== PDF PAGE 7 ===
+Table 1. Continued
+Authors (year) and
+country Primary aim Participant information
+Study design and stated
+method
+Key findings and
+implications Strengths Weaknesses
+Davidson et al.
+(2005), Italy,
+Norway,
+Sweden, USA
+/C15 Delineate processes of
+recovery described by
+people with psychosis
+/C15 Part of a multinational,
+multi-article study
+/C15 N ¼ 12 (5<,7 ,)
+/C15 Ages 29–55
+/C15 Various diagnoses
+/C15 None married
+/C15 Range of current
+employment
+/C15 Open-ended interviews
+/C15 Non-English interviews
+translated into English
+/C15 ‘‘Established qualitative
+procedures’’
+/C15 Five salient themes:
+1. How the person deals
+with their problems
+2. Material resources
+3. Health systems
+4. Significant others
+5. Social and cultural
+factors
+/C15 Ambitious international
+study
+/C15 Substantial use of par-
+ticipant quotes
+/C15 Bespoke qualitative
+method is weakly evi-
+denced
+/C15 Does not seek to inte-
+grate with existing
+recovery literature
+/C15 Limitations not
+acknowledged
+Marin et al. (2005),
+Italy, Norway,
+Sweden, USA
+As above, but focusing on
+people’s role in their
+own recovery
+/C15 As Davidson et al.
+(2005), above
+/C15 As Davidson et al.
+(2005), above
+/C15 Three superordinate
+themes:
+1. Determination to
+succeed
+2. Self-control
+3. New identity
+/C15 Salient subthemes
+included symptom man-
+agement, and social
+demands
+/C15 Clear, thoughtful ana-
+lysis of findings in con-
+text of the aim posed by
+Davidson et al. (2005)
+/C15 Participants clearly
+individuated
+/C15 Summary offers pertin-
+ent points for clinicians
+/C15 As above, method of
+analysis is opaque
+/C15 Again, findings are not
+presented in the context
+of existing literature, and
+limitations are not
+acknowledged
+Ochocka et al.
+(2005), Canada
+Clarify the concept of
+recovery as experienced
+by people with SEMI
+/C15 N ¼ 28
+/C15 12 active in consumer/
+survivor initiatives
+/C15 No other information
+provided
+/C15 Semi-structured inter-
+views at three time
+points
+/C15 ‘‘A grounded
+theory analysis’’
+/C15 Multidimensional
+model with four main
+components:
+1. Drive to move
+forward;
+2. Spiral of life struggle;
+3. Context of self and
+circumstances;
+4. Negotiation between
+self and external
+factors
+/C15 Service users involved
+in the development, data
+gathering and analysis
+/C15 Proposed model has
+face validity; suggested
+interaction with health/
+social systems is well
+argued
+/C15 Sample unclear
+/C15 Analysis unclear
+/C15 Difficult to ascertain to
+what extent data con-
+tributes to the proposed
+model
+/C15 Limitations not
+acknowledged
+Jensen & Wadkins
+(2007), USA
+/C15 Find out what it means
+to live successfully with
+SEMI and what contrib-
+utes to recovery
+/C15 In context of evaluating
+a community initiative,
+on which funding may
+have been contingent
+/C15 N ¼ 20 (9<,1 1,)
+/C15 Ages 19–64
+/C15 14 from urban areas, six
+rural
+/C15 Purposive sampling via
+community-
+based initiative
+/C15 Various diagnoses
+/C15 Paid $10 stipend
+/C15 Semi-structured inter-
+views
+/C15 ‘‘Editing analysis style’’
+/C15 Four common master
+themes:
+1. Finding acceptance
+and understanding of
+illness
+2. Redefining identity &
+preventing relapse
+3. Finding a way to
+advocate and help
+others
+4. Barriers in the paths to
+recovery
+/C15 Clearly described, con-
+textually aware research
+/C15 Findings situated within
+wider context of recov-
+ery & care
+/C15 Interesting points made,
+based on the data, about
+the value of integrating
+formal and informal
+services
+/C15 Individual voices are
+not differentiated, so
+contributions to each
+theme are not entirely
+clear
+/C15 Analysis based on
+simple themes: a more
+interpretative approach
+may have been of benefit
+Pitt et al. (2007), UK Carry out service-user-led
+research into recovery,
+exploring experiences
+and defining recovery
+/C15 N ¼ 7( 5<,2 ,)
+/C15 Ages 18–65
+/C15 Six white, one
+mixed-race
+/C15 Recruited through
+mental-health groups
+/C15 Personal experience of
+psychosis
+/C15 Semi-structured inter-
+views
+/C15 Method is stated to be
+interpretative phenom-
+enological analysis
+/C15 Seven definitions of
+recovery, plus three
+superordinate themes:
+1. Rebuilding of self
+2. Rebuilding of life
+3. Hope for a better
+future
+/C15 Service-user-led pro-
+ject: first two authors,
+who conducted the
+study, were user-
+researchers
+/C15 Actual method seems
+incongruent with IPA:
+themes appear to be
+decided by a committee
+/C15 Evidence from less than
+50% of sample is pre-
+sented
+/C15 Findings are discussed
+in terms of
+(continued )
+296 S. R. Stuart et al. J Ment Health, 2017; 26(3): 291–304
+=== PDF PAGE 8 ===
+Table 1. Continued
+Authors (year) and
+country Primary aim Participant information
+Study design and stated
+method
+Key findings and
+implications Strengths Weaknesses
+generalisability: not in
+keeping with IPA
+Borg & Davidson
+(2008), Norway
+Explore how individuals
+with SEMI experience
+their illness, and how
+they find a sense of
+meaning and purpose
+/C15 N ¼ 13 (6<,7 ,)
+/C15 Ages 26–54
+/C15 Two married,
+two engaged,
+two with children
+/C15 Six higher educated
+/C15 Various diagnoses and
+social situations
+/C15 Open-ended interviews,
+twice over one year
+/C15 Narrative
+phenomenological
+approach, described as
+thematic and step-wise
+/C15 Four major themes:
+1. Being normal
+2. Just doing it
+3. Making life easier
+4. Being good to yourself
+/C15 People with lived
+experience had input into
+the design and were
+consulted during ana-
+lysis
+/C15 Detailed, interpretative
+analysis of experience is
+offered
+/C15 Two participants did not
+wish to be audiotaped:
+analysis of these inter-
+views is based on written
+notes
+/C15 Limitations not
+acknowledged
+/C15 Findings possibly over-
+stated based on the data
+presented
+Armour et al.
+(2009), USA
+Understand the lived
+experience of recovery
+for African Americans
+with SEMI
+/C15 N ¼ 9( 4<,5 ,)
+/C15 Ages 25–54 (M ¼ 36)
+/C15 Various diagnoses
+/C15 Part of sample recruited
+from a community
+programme
+/C15 Semi-structured
+interviews at three time
+points
+/C15 Hermeneutic
+phenomenological
+method
+/C15 Four major themes:
+1. Striving for normalcy
+2. Striving to stay ‘‘up’’
+3. Coping with
+consequences of
+illness
+4. Leaning on support
+from others
+/C15 Culturally aware study
+with extensive
+contextual validation
+/C15 Consideration of social
+& care context
+/C15 Suggestions made for
+future research
+/C15 Individual voices are
+not differentiated
+/C15 Some themes and inter-
+pretations appear more
+descriptive than
+phenomenological
+Piat et al. (2009),
+Canada
+/C15 Determine the under-
+standing of recovery
+among a sample of ser-
+vice users in Canada
+/C15 Part of wider study
+exploring meaning of
+recovery for service
+users, providers and
+planners
+/C15 N ¼ 54 (26<,2 8,)
+/C15 Mean age 43.6
+/C15 47% had post-secondary
+education
+/C15 45% in work
+/C15 Various diagnoses
+/C15 Recruitment by
+self-referral following
+awareness-raising
+/C15 Small honorarium
+/C15 Semi-structured inter-
+views over a two-year
+period
+/C15 ‘‘No pre-set theoretical
+framework influenced
+data analysis’’ (p. 201)
+/C15 Two meanings with
+three themes each:
+1. Recovery in relation
+to illness:
+i. Cure
+ii. Medication
+iii. Returning to
+former self
+2. Recovery in relation
+to wellness:
+i. Taking charge of life
+ii. Process
+iii. A new self
+/C15 Research overseen by
+an advisory committee
+including service users
+/C15 Very large sample for a
+qualitative study: a sig-
+nificant research
+undertaking
+/C15 Seems to have been
+conducted in both
+English and French:
+however, no related
+interpretative issues are
+considered
+/C15 Lack of any analytical
+framework reduces
+transparency
+Mezey et al. (2010),
+UK
+/C15 Explore forensic inpati-
+ent perceptions of
+recovery & identify
+whether these were dif-
+ferent from others’
+/C15 Extension of study
+including people with
+eating disorders and
+substance issues (Turton
+et al., 2011)
+/C15 N ¼ 10 (8<,2 ,)
+/C15 Ages 24–56 ( M ¼ 37)
+/C15 Four white
+/C15 Diagnoses of schizo-
+phrenia or schizoaffec-
+tive disorder
+/C15 Recruited from one
+medium-secure unit
+/C15 Paid £20
+/C15 Face-to-face interviews
+in two parts: open-
+ended, then semi-struc-
+tured
+/C15 Preliminary thematic
+analysis using grounded
+theory coding tools; then
+directed content analysis
+/C15 Three key areas:
+1. Definitions and
+understandings of
+recovery
+2. What helps to bring
+about recovery
+3. Impediments to
+recovery
+/C15 Only study to include
+voices of forensic
+patients
+/C15 Analysis and discussion
+raise points about rele-
+vance of recovery model
+to different populations
+/C15 Directed-content-ana-
+lysis element is not clear,
+reducing transparency
+/C15 Despite aim, findings
+are not contrasted with
+other literature
+/C15 Individual voices not
+differentiated
+Veseth et al. (2012),
+Norway
+Explore lived experiences
+of improvement in bipo-
+lar disorder, including
+what people do to pro-
+mote their own recovery
+/C15 N ¼ 13 (6<,7 ,)
+/C15 Ages 27–65 ( M ¼ 47)
+/C15 Diagnoses of bipolar I
+& II, plus comorbidities
+/C15 Six employed
+/C15 Various relationship
+statuses
+/C15 Recruitment via news-
+paper advert ( n ¼ 3) and
+outpatient clinic (n ¼ 10)
+/C15 Paid participants
+/C15 Open-ended interviews
+/C15 Hermeneutic-phenom-
+enological approach
+/C15 Four major themes:
+1. Handling ambivalence
+about letting go of
+manic states
+2. Finding something to
+hang on to
+3. Becoming aware of
+signals from self and
+others
+4. Finding ways of
+caring for oneself
+/C15 12 service-user
+co-researchers very
+involved in designing
+and running study
+/C15 Reflexively aware col-
+laborative analysis with
+‘‘bias... as an important
+focus’’ (p.130)
+/C15 Detailed extracts
+/C15 Method of analysis is
+complex. Use of a more
+obvious model (e.g. IPA)
+may have increased
+transparency
+/C15 Individual voices are
+not differentiated: unu-
+sual for such a person-
+focused study
+DOI: 10.1080/09638237.2016.1222056 Recovery: A systematic review and synthesis 297
+=== PDF PAGE 9 ===
+Table 2. Quality ratings for the 15 papers reviewed.
+Quality criteria
+1. 2. 3. 4. 5. 6. 7. 8. 9. 10. Overall
+Study
+Research
+questions
+are clear
+Research
+questions are
+suited to
+qualitative
+enquiry
+Participants are
+appropriate
+to the questions;
+recruitment is
+clearly
+described
+Contextual
+and reflective
+issues are
+acknowledged
+appropriately
+Ethical
+issues are
+acknowledged
+appropriately
+Method of
+data collection
+is appropriate
+and is clearly
+described
+Method of
+data analysis
+is appropriate
+and is clearly
+described
+Data
+analysis is
+rigorous &
+supports
+interpretations
+made by
+the authors
+Findings are
+clearly stated
+& discussed
+in the wider
+research
+context
+The paper
+offers a
+useful contribution
+to the recovery
+knowledge base
+Overall
+rating based
+on mode of
+the 10 criteria
+Young & Ensing (1999) ++ + + /C0/C0 + /C0 + /C0 ++
+Smith (2000)a ++ /C0/C0 /C0 + /C0/C0/C0 /C0 /C0
+Spaniol et al. (2002) ++ + + /C0/C0 + /C0/C0 ++ + +
+Tooth et al. (2003) ++ + + + + + + – + +
+Thornhill et al. (2004) ++ ++ + ++ – + ++ + + ++ ++
+Davidson et al. (2005) ++ + /C0/C0 + /C0 + /C0 ++
+Marin et al. (2005) ++ + /C0/C0 + /C0 + /C0 ++
+Ochocka et al. (2005) a + /C0/C0 ++ /C0 + /C0/C0/C0 + /C0
+Jensen & Wadkins (2007) ++ + + + ++ + + + + ++ +
+Pitt et al. (2007) a ++ + + + /C0 + /C0/C0/C0 /C0 /C0
+Borg & Davidson (2008) ++ + /C0 ++ +++ /C0 ++
+Armour et al. (2009) ++ ++ + ++ /C0 ++ ++ + + + + +
+Piat et al. (2009) ++ /C0 + + ++ + /C0 ++ + + +
+Mezey et al. (2010) ++ + + + ++ + + + + ++ +
+Veseth et al. (2012) ++ + + ++ ++ + ++ + ++ ++ ++
+aExcluded from framework analysis after quality assessment.
+298 S. R. Stuart et al. J Ment Health, 2017; 26(3): 291–304
+=== PDF PAGE 10 ===
+interviewees felt disempowered in forensic secure care.
+Second-order subthemes of Empowerment within CHIME
+are personal responsibility, control over life and focus on
+strengths, to which this analysis added self-compassion, and
+exercise and maintaining good physical health. It should be
+noted that exercise is included as a third-order category of
+Empowerment in online supplementary data by Leamy et al.
+(2011). Much of the data coded at Empowerment support the
+idea that recovery is something which is ultimately up to the
+individual to pursue (Davidson & Roe, 2007). This might best
+be summarised by the participant Susanne, in Borg &
+Davidson (2008), who likens recovery to the sportswear
+slogan ‘‘Just Do It’’; or Jan, in Marin et al. (2005), who states
+that his recovery began with the decision to get out of bed.
+Hope and optimism about the future. This theme accounted
+for 14.6% of data. Participants talked of their hopes of better
+health, prosperity and relationships, and their beliefs that
+these were possible. Carol, in Davidson et al. (2005),
+described optimism that there would be an end to struggle:
+‘‘Hope of knowing that everything that is, that I go
+through, would not continue the rest of my life, that there
+would be an end of it; and just knowing that I knew that, I
+could keep going’’ (p. 184).
+This theme was particularly strong in Armour et al. (2009),
+accounting for 29.6% of coding. It is possible that the African-
+American participants in this study were more socially
+disadvantaged than other interviewees, and therefore put
+more emphasis on hope for change: however, Armour et al.
+(2009) also query whether participants’ optimism might be
+related to efforts to seem credible to a white interviewer. The
+theme appears disproportionately low in Jensen & Wadkins
+(2007), at 4.1% of coding: while this may be related to those
+authors’ non-interpretative approach (Table 1), dynamic
+interplay between the CHIME themes might also render
+them difficult to delineate. For example, within the CHIME
+subthemes, motivation to change is an aspect of Hope, but
+interplay can be seen between this and the Empowerment
+subthemes of control and responsibility.
+The original CHIME subthemes within Hope suggest
+movement towards a desired goal (Table 3). Our new
+subtheme of escape is aversive, but fits within a general
+theme of positively believing that one’s life could be better.
+For example, Piat et al. (2009) report that ‘‘several [partici-
+pants] advocated forgetting the past and its negative conno-
+tations’’ (p. 204).
+Meaning in life. This accounted for 14.1% of data, and was
+the most heavily coded theme in Borg & Davidson (2008) and
+Thornhill et al. (2004). It included the sense of meaning that
+comes from involvement with social groups and rewarding
+activities, including employment; and the meaning that can
+arise from a positive evaluation of the experience of mental
+illness itself. This latter process involved not just a realisation
+that psychosis might be rooted in previous aversive experi-
+ences – a recurring theme in Thornhill et al. (2004) – but a
+reconsideration of one’s place in society:
+Table 3. The original CHIME themes (Leamy et al., 2011) and newly added themes.
+Master theme Prominent subthemes
+Connectedness Peer support and support groups; relationships; support from others; being part of the community
+Hope and optimism about the future Belief in possibility of recovery; motivation to change; hope-inspiring relationships; positive thinking and
+valuing success; having dreams and aspirations
+Escape from something undesirable
+Identity Dimensions of identity; Rebuilding/redefining positive sense of identity; Overcoming stigma
+Meaning in life Meaning of mental illness experiences; Spirituality; Quality of life; Meaningful life and social roles;
+Meaningful life and social goals; Rebuilding life
+Empowerment Personal responsibility; Control over life; Focusing upon strengths
+Self-compassion; Exercise and maintaining good physical health a
+Difficulties Ambivalence and contradiction; disempowerment; financial concerns; loss and negative life
+changes; stumbling, struggling and suffering; substance use comorbid with mental illness
+Therapeutic input Benefiting from specific therapeutic or professional input; having concern about specific
+therapeutic or professional input, including medication side-effects
+Acceptance and mindful awareness Acceptance; grounding in present moment
+Returning to, or desiring, normality Return to or desire for normality, including symptom reduction; having the basics
+Roman type: Original CHIME theme or second-order subtheme. Bold type: New theme or subtheme .
+aA similar subtheme was acknowledged in online supplementary data by Leamy et al. (2011) as a third-order category. In the present analysis, it
+appeared more prominent.
+Table 4. The nine master themes in order of coding density.
+Master theme
+Percentage of data
+accounted for by theme
+Empowermenta 18.4%
+Difficultiesb 14.8%
+Hope and optimism about future a 14.6%
+Meaning in life a 14.1%
+Connectednessa 13.7%
+Identitya 7.6%
+Therapeutic inputb 6.9%
+Acceptance and mindful awareness b 5.2%
+Returning to, or desiring, normality b 4.7%
+Key to shading
+4251 units of meaning
+201–250 units of meaning
+151–200 units of meaning
+101–150 units of meaning
+5101 units of meaning
+aCHIME master theme.
+bNew master theme.
+DOI: 10.1080/09638237.2016.1222056 Recovery: A systematic review and synthesis 299
+=== PDF PAGE 11 ===
+‘‘I think it has to do with my learning to be a better person
+... that I have to learn to appreciate those who are sick, those
+who have a hard time’’ (Marin et al., 2005, p. 240).
+Several participants described finding meaning in helping
+others: for example the participants interviewed by Jensen and
+Wadkins (2007) who talked proudly of their advocacy work.
+An overlap with Empowerment can be observed: for instance,
+Marin et al. (2005) describe how two participants found new
+meaning in life after taking increased responsibility for their
+physical wellbeing.
+Connectedness. Just under 14% of data were coded at this
+theme: a similar density to the previous two themes. It was the
+most densely coded theme in Jensen & Wadkins (2007).
+Connectedness indicates that empowerment is not always
+self-empowerment, and that recovery is rarely a solo journey:
+‘‘If I come here and see that there are others who have the
+same kind of life as me – well, we can help each other, give
+and take. That’s how human relationships work’’ (Davidson
+et al., 2005, p. 190).
+Forensic inpatients interviewed by Mezey et al. (2010)
+talked of feeling valued by others:
+‘‘When I was unwell I never had any kind of, any support
+from anyone, I was totally alone ... now I’m here it is
+important to have recognition and support by people because
+it helps’’ (Mezey et al., 2010, p. 690).
+Non-human contact also matters: pets are discussed by
+participants in three papers (Armour et al., 2009; Borg &
+Davidson, 2008; Davidson et al., 2005). Participants in Jensen
+& Wadkins (2007) talked of the connections they felt from
+advocacy work, which was coded at Meaning: another
+example of the overlapping of themes.
+Identity. At 7.6% of all data and no more than 13.4% of any
+individual paper, Identity accounted for substantially less of
+the coding than the other CHIME themes. This is possibly
+because of further thematic overlap. For instance, one man
+quoted in Armour et al. (2009) talks about sticking with a job
+(social role; personal responsibility) in order to feel like a
+person again (reclaiming identity). Davidson & Strauss (1992)
+note that recovery is likely to involve the reconstruction of
+selfhood though activity and agency, suggesting that identity
+change might be a secondary process. Nevertheless, the theme
+sheds further light on what it means to be in recovery. For
+example, participants talk of being validated as an individual
+with something to offer the world (Davidson et al., 2005), of
+feeling a return to their former selves (Piat et al., 2009), and of
+overcoming stigma:
+‘‘It wasn’t until I started learning about my rights that I
+started searching for the ability to be treated as an individual’’
+(Jensen & Wadkins, 2007, p. 332).
+Additional master themes
+Difficulties. This theme emerged at 14.8% of all data: a
+similar density to the CHIME themes of Hope, Meaning and
+Connectedness. It accounted for no less than 6% of any paper,
+and in three cases it accounted for more than 20% (Mezey
+et al., 2010; Spaniol et al., 2002; Veseth et al., 2012). Indeed,
+40.5% of data in Spaniol et al. (2002) were coded at this
+theme: the most of any theme in any paper. That study, in
+which two of the four primary themes proposed by the authors
+were overwhelmingly negative (Table 1), was a longitudinal
+design with research input from people with lived experience,
+suggesting ecological validity.
+Participants in all papers described dealing with an array of
+struggles and concerns as part of the recovery process,
+including the intrapsychic, the interpersonal and the financial.
+Some appeared ambivalent about recovery; others were blunt.
+One participant in Mezey et al. (2010), asked about the
+importance of hope, replied: ‘‘Hope will get you nowhere I
+don’t think’’ (p. 688). Piat et al. (2009) describe participants
+feeling like they were moving backwards in their recovery,
+and quote one, Janet, as saying: ‘‘I don’t just take one step,
+two steps back, I take five or six’’ (p. 204). Davidson et al.
+(2005) note that the process of recovery is made more
+difficult by the deleterious effects of long-term psychotic
+illness upon cognitive ability: a challenge to the dominant
+theme of empowerment. The CHIME model may, then, be
+predicated on an optimistic view of recovery, and difficulties
+may in fact be a major part of the process.
+Therapeutic input. This theme, which accounted for just less
+than 7% of total data, could arguably be subsumed into
+Connectedness, and indeed Leamy et al. (2011) consider
+professional support as a third-order element of
+Connectedness in their online supplementary data. However,
+therapeutic input more generally was identified as a process in
+11 of the 12 papers, with more than 20% of the data in Tooth
+et al. (2003) coded at the theme, suggesting particular
+salience. Concerns around therapeutic input, including prob-
+lems with medication, talking therapy and staff attitudes, were
+identified in eight of the 12 papers. Participants in seven
+papers (Davidson et al., 2005; Jensen & Wadkins, 2007;
+Marin et al., 2005; Mezey et al., 2010; Piat et al., 2009;
+Spaniol et al., 2002; Tooth et al., 2003) talked explicitly about
+the positive aspects of medication, an aspect of their recovery
+process which is not adequately captured elsewhere.
+Acceptance and mindful awareness. Identified in 11 papers,
+but never at more than 8%, this theme accounted for just over
+5% of total data. Those participants who endorsed it spoke of
+accepting limitations, having patience, and learning to focus
+their attention on the present, not the past or future. Leamy
+et al. (2011) consider acceptance as a third-order element of
+both Identity and Meaning in their online data, but it may be
+of more practical benefit to consider it as a theme which can
+inform every aspect of a person’s recovery.
+Returning to, or desiring, normality. Less than 5% of total
+data were coded at this theme, though it captured 11% in Borg
+& Davidson (2008). While it could be linked to the theme of
+Hope, it was sometimes expressed without optimism: for
+example, Marin et al. (2005) note that trying to live a normal
+life can involve ‘‘finding the strength to ‘fight twice as hard’’’
+(p. 237). Davidson et al. (2005) describe participants’ ‘‘need
+for material resources and a sense of home’’ (p. 183). While
+there are echoes of the subtheme of rebuilding life within
+Meaning, this is more about a desire for the very basics,
+which may not be being met.
+300 S. R. Stuart et al. J Ment Health, 2017; 26(3): 291–304
+=== PDF PAGE 12 ===
+Discussion
+The master themes
+This review used best-fit framework synthesis to explore the
+question: ‘‘What do we know about how service users with
+severe and enduring mental illness experience the process of
+recovery?’’ The framework employed was the CHIME model
+(Leamy et al., 2011). The results suggest that the five CHIME
+processes (Connectedness, Hope, Identity, Meaning and
+Empowerment) encapsulate the majority of recovery experi-
+ences, which in turn offers support for previous conceptual-
+isations of the salient elements of recovery (e.g. Roberts &
+Boardman, 2013; Stickley & Wright, 2011). However, the five
+CHIME processes were not sufficient, and four further master
+themes were identified: these plus CHIME allowed for a
+comprehensive consideration of recovery processes as
+described by up to 236 participants in 12 peer-reviewed
+journal articles. Expansion of the CHIME model may
+therefore be warranted, perhaps also incorporating dynamic
+interplay both within and between themes. The construction
+of a dynamic model is beyond the scope of this review:
+however, we believe the present work provides an important
+step to further exploration.
+Of particular note is the new theme of Difficulties. The
+wider conceptualisation of recovery by Leamy et al. (2011)
+acknowledges that it frequently involves elements of struggle,
+so it is puzzling that this is absent from CHIME, which seems
+to consider only positive aspects of the process. In a review of
+recovery literature, Onken et al. (2007) caution against
+celebrating only the strengths of those who appear successful,
+as this can perpetuate the idea that recovery is something
+achievable by everyone who simply applies themselves. An
+unintended consequence might be that people who struggle
+with recovery concepts are perceived as not trying hard
+enough, and become marginalised and even blamed for not
+conforming to a recovery ideal. This has been identified as a
+concern about services’ adoption of the recovery approach
+(Arenella, 2015; Rose, 2014): at worst, it might promote a
+neo-liberal narrative of responsibility in which the individual
+can always prevail, regardless of social or material circum-
+stances. As noted above, Brown & Kandirikirira (2007)
+highlight a division between internal elements of recovery
+and external ones, and in the context of the current review we
+would echo the call by Harper & Speed (2012) to consider
+carefully the difference between empowerment as an individ-
+ual process, and empowerment as a redistribution of societal
+power. Just as people might initiate their own recovery,
+communities and policymakers also have a vital role.
+Although the theme of Returning to or Desiring Normality
+accounted for less than 5% of data, we would argue that it is
+essential in a critical consideration of recovery. In an echo of
+the hierarchy of needs (Maslow, 1943), Onken et al. (2007)
+propose that individuals cannot hope to gain control over their
+symptoms without basic needs such as housing, income and
+healthcare being met. However, while moving towards a
+concept of societal normality is likely to be an aspect of
+recovery for many people, others might rightly reject the idea
+that they must conform to any expectation of what is normal
+(Rose, 2014). For services in the UK, this poses a fundamen-
+tal question: do we focus resources on assisting people to
+conform to a society that, as Rose (2014) argues, fears mental
+ill-health; or do we divert resources to become more involved
+in challenging stigma (Arboleda-Florez & Stuart, 2012)?
+The other two new master themes might be of particular
+interest to practitioners seeking to understand how to apply a
+workable recovery approach in clinical settings. Acceptance
+and Mindful Awareness are prominent components of third-
+wave cognitive-behavioural therapies, and there is ongoing
+research effort in this area (Hayes et al., 2013). It is also
+notable that self-compassion, which we propose as an
+additional Empowerment subtheme, may have clinical rele-
+vance in the psychological treatment of psychosis (Gumley
+et al., 2010): whether this involves a mediating relationship
+with empowerment might be an interesting hypothesis to
+explore. More generally, the dyadic theme of Therapeutic
+Input indicates both the value of positive relationships with
+different professionals, and the difficulties that can arise when
+such relationships are felt to be suboptimal. It also draws
+explicit attention to the value that many participants placed on
+medication, a topic which remains the source of considerable
+debate (DCP, 2014).
+Methodological considerations and limitations
+Best-fit framework synthesis was felt to be an appropriate and
+applicable technique for this review. In any qualitative
+synthesis, just as in primary qualitative research, there is
+subjectivity: while steps such as co-rating and audit do not
+remove this (Yardley, 2000), they offer a transparent and open
+account of the process, and we would argue that reflexive
+recognition of the partial and situated nature of knowledge is
+in fact a strength of the qualitative method (Malterud, 2001).
+We share the concerns of Cooke et al. (2012) and Dixon-
+Woods et al. (2006) about locating qualitative research in
+electronic databases. Manual screening was arduous, and it is
+concerning that an inclusive database search failed to identify
+three peer-reviewed papers (Smith, 2000; Spaniol et al., 2002;
+Tooth et al., 2003). Despite our rigorous search, it remains
+possible that a salient article did not come to light. If
+qualitative research is to improve its standing in relation to
+quantitative work, addressing the vexed issue of indexing
+is vital.
+The use of a priori quality criteria allowed for the
+systematic consideration of rigour, credibility and relevance
+(Chenail, 2011; Dixon-Woods et al., 2007), and categorical
+rather than ordinal scoring was felt to provide some
+epistemological congruity with qualitative data.
+Nevertheless, this approach was arguably flawed by the use
+of a modal rating as an inclusion criterion, as each category
+was not of identical importance: for example, the clarity of a
+research question is not necessarily as significant as whether
+that question is suited to qualitative enquiry. While it might
+have been possible to construct an algorithmic approach to
+category weighting (Boeije et al., 2011), it may have been
+preferable to avoid imposing quantification on the quality
+analysis altogether, and a post-hoc sensitivity analysis could
+instead have ascertained the contribution of studies identified
+as weaker (Carroll et al., 2013).
+Including only peer-reviewed journal articles excluded
+a significant amount of what Grayson & Gomersall (2003)
+DOI: 10.1080/09638237.2016.1222056 Recovery: A systematic review and synthesis 301
+=== PDF PAGE 13 ===
+describe as ‘‘grey’’ literature. Our exclusion of the service-
+user-led Pitt et al. (2007) on quality grounds is in the context
+of that paper appearing in a peer-reviewed journal: however,
+there is a wealth of service-user-generated data in non-
+scientific publications, in books, and published online.
+Further synthesis of such data would be a challenging task
+but a valuable critical step. Where a consumer-focused
+concept such as recovery is concerned, it might be argued
+that the definition of ‘‘evidence’’ should be broadened beyond
+traditional paradigms.
+The CHIME model was constructed using English-
+language data, predominantly from studies carried out in the
+USA and UK. The inclusion in the present review of non-
+USA and UK studies does not negate the fact that the overall
+synthesis represents a westernised view; as Slade et al.
+(2012a) identify, cross-cultural exploration of recovery would
+be welcome.
+Conclusion and implications for research and practice
+Leamy et al. (2011) do not claim that CHIME is conclusive,
+and are clear that recovery will involve a different combin-
+ation of processes for different individuals. Rethink (2005)
+suggest that recovery can often feel like two steps forward,
+one step back: in keeping with this observation, a key finding
+of this review is the omission from the increasingly prominent
+CHIME model of the difficulties inherent in recovery. We
+propose that it would therefore be beneficial to build on the
+work of Johnson & Montgomery (1999) and Topor et al.
+(2011), and to examine in more detail the specific difficulties
+described by people in different recovery situations. Clearer
+understanding of to what extent difficulties are contextually
+dependent would also be of value in ascertaining how services
+can best assist people. While part of this will be about
+improving psychological treatments that address both the
+symptomatology and putative underlying aetiology of psych-
+osis (DCP, 2014; Gumley & Schwannauer, 2006), multi-
+systemic interventions promoting social inclusion will also be
+of practical benefit (Onken et al., 2007; Rhodes & De Jager,
+2013; Smyth et al., 2011; Warner, 2010).
+We suggest that the nature of the extended themes
+proposed in this review – again, in particular Difficulties –
+might also inform more collaborative research into under-
+standing recovery as experienced by service users. The
+recovery approach has been criticised as overly professiona-
+lised and voluntaristic (Harper & Speed, 2012; Rose, 2014),
+and it is vital to heed service-user voices. The democratising
+effect of social media offers new potential for service users
+and professional researchers to work together, and efforts are
+being made to open mental-health research beyond traditional
+paradigms (British Psychological Society, 2012; McKirdy,
+2015). Ultimately, perhaps the goal of services should be to
+provide a choice of the best available professional or peer-led
+services to those that want it (Silverstein & Bellack, 2008). At
+present, we are in danger of imposing professional ideas of
+recovery onto what was originally a service-user-led concept:
+it is time to redress the balance.
+Finally, it might be incumbent upon clinicians and
+professional researchers to recognise the power and privilege
+of their positions, and to use that to more loudly challenge the
+social inequities which are repeatedly linked to serious mental
+ill-health (Dohrenwend, 2000; Hagan & Smail, 1997;
+Midlands Psychology Group, 2012). The simple expansion
+of the CHIME model of recovery into CHIME-D, more
+explicitly acknowledging Difficulties, might be a small step
+towards this end. Political engagement by mental-health
+professionals to expose and challenge the structural deficits
+that might be both causing distress and preventing recovery
+would be a greater one (Harper & Speed, 2012; Psychologists
+Against Austerity, 2015).
+Declaration of interest
+The authors report no conflicts of interest. The authors alone
+are responsible for the content and writing of this article.
+References
+Andresen R, Caputi P, Oades LG. (2010). Do clinical outcome measures
+assess consumer-defined recovery? Psychiatry Res, 177, 309–17.
+Andresen R, Oades L, Caputi P. (2003). The experience of recovery from
+schizophrenia: Towards an empirically validated stage model. Aust
+NZ J Psychiatry, 37, 586–94.
+Anthony WA. (1993). Recovery from mental illness: The guiding vision
+of the mental health service system in the 1990s. Psychosoc Rehabil J,
+16, 11–23.
+Arboleda-Florez J, Stuart H. (2012). From sin to science: Fighting the
+stigmatization of mental illnesses. Can J Psychiatry, 57, 457–63.
+Arenella J. (2015). Challenges for the recovery movement in the
+US: Will its light reach the darkest corners? Clin Psychol Forum, 268,
+7–9.
+Armour MP, Bradshaw W, Roseborough D. (2009). African Americans
+and recovery from severe mental illness. Social Work Mental Health,
+7, 602–22.
+Barker C, Pistrang N, Elliott R. (2002). Research methods in clinical
+psychology: An introduction for students and practitioners.
+Chichester: Wiley. Available from: http://discovery.ucl.ac.uk/61215/
+[last accessed 27 Jan 2015].
+Beresford P. (2015). From ‘recovery’ to reclaiming madness. Clin
+Psychol Forum, 268, 16–20.
+Bird V, Leamy M, Tew J, et al. (2014). Fit for purpose? Validation of a
+conceptual framework for personal recovery with current mental
+health consumers. Aust NZ J Psychiatry, 48, 644–53.
+Boeije HR, van Wesel F, Alisic E. (2011). Making a difference: Towards
+a method for weighing the evidence in a qualitative synthesis. J Eval
+Clin Prac, 17, 657–63.
+Bonney S, Stickley T. (2008). Recovery and mental health: A review of
+the British literature. J Psychiatric Mental Health Nurs, 15, 140–53.
+Borg M, Davidson L. (2008). The nature of recovery as lived in everyday
+experience. J Mental Health, 17, 129–40.
+Bradstreet S, McBrierty R. (2012). Recovery in Scotland: Beyond
+service development. Int Rev Psychiatry, 24, 64–9.
+Braun V, Clarke V. (2006). Using thematic analysis in psychology.
+Qualitat Res Psychol, 3, 77–101.
+Brijnath B. (2015). Applying the CHIME recovery framework in two
+culturally diverse Australian communities: Qualitative results. Int J
+Soc Psychiatry, 61, 660–7.
+British Psychological Society. (2012). e–Professionalism: Guidance on
+the use of social media by clinical psychologists. Leicester: British
+Psychological Society.
+Browne G. (2006). Outcome measures: Do they fit with a recovery
+model? Australian & New Zealand. Int J Ment Health Nurs, 15,
+153–4.
+Brown W, Kandirikirira N. (2007). Recovering mental health in
+Scotland. Report on narrative investigation of mental health recovery.
+Glasgow: Scottish Recovery Network.
+Burnard P. (1994). Searching for meaning: A method of analysing
+interview transcripts with a personal computer. Nurse Educ Today, 14,
+111–17.
+Campbell R, Pound P, Pope C, et al. (2003). Evaluating meta-
+ethnography: A synthesis of qualitative research on lay experiences
+of diabetes and diabetes care. Soc Sci Med, 56, 671–84.
+302 S. R. Stuart et al. J Ment Health, 2017; 26(3): 291–304
+=== PDF PAGE 14 ===
+Carroll C, Booth A, Cooper K. (2011). A worked example of ‘best fit’
+framework synthesis: A systematic review of views concerning the
+taking of some potential chemopreventive agents. BMC Med Res
+Methodol, 11, 29.
+Carroll C, Booth A, Leaviss J, Rick J. (2013). Best fit’ framework
+synthesis: Refining the method. BMC Med Res Methodol, 13,
+37–2288.
+Center for History and New Media. (2014). Zotero. Fairfax (VA): Center
+for History and New Media. Available from: https://www.zotero.org.
+Chenail RJ. (2011). Learning to appraise the quality of qualitative
+research articles: A contextualized learning object for constructing
+knowledge. Qualitat Rep, 16, 236–48.
+Connell J, O’Cathain A, Brazier J. (2014). Measuring quality of life in
+mental health: Are we asking the right questions? Soc Sci Med, 120,
+12–20.
+Cooke A, Smith D, Booth A. (2012). Beyond PICO: The SPIDER tool
+for qualitative evidence synthesis. Qualitat Health Res, 22, 1435–43.
+Cook JA, Copeland ME, Hamilton MM, et al. (2009). Initial outcomes of
+a mental illness self-management program based on wellness recovery
+action planning. Psychiatric Serv, 60, 246–9.
+Critical Appraisal Skills Programme (CASP). (2013). CASP qualitative
+research checklist. CASP. Available from: http://www.casp-uk.net/
+#!casp-tools-checklists/c18f8 [last accessed 21 Apr 2014].
+Davidson L, Borg M, Mann I, et al. (2005). Processes of recovery in
+serious mental illness: Findings from a multinational study.
+Psychiatric Rehabil Skills, 8, 177–201.
+Davidson L, Roe D. (2007). Recovery from versus recovery in serious
+mental illness: One strategy for lessening confusion plaguing recov-
+ery. J Mental Health, 16, 459–70.
+Davidson L, Strauss JS. (1992). Sense of self in recovery from severe
+mental illness. Br J Med Psychol, 65, 131–45.
+DCP. (2014). Understanding psychosis and schizophrenia. Leicester:
+British Psychological Society Division of Clinical Psychology.
+Deegan PE. (1988). Recovery: The lived experience of rehabilitation.
+Psychosoc Rehabil J, 11, 11–19.
+Dixon-Woods M. (2011). Using framework-based synthesis for conduct-
+ing reviews of qualitative studies. BMC Med, 9, 39.
+Dixon-Woods M, Agarwal S, Jones D, et al. (2005). Synthesising
+qualitative and quantitative evidence: A review of possible methods. J
+Health Serv Res Policy, 10, 45–53.
+Dixon-Woods M, Bonas S, Booth A, et al. (2006). How can systematic
+reviews incorporate qualitative research? A Critical Perspective.
+Qualitat Res, 6, 27–44.
+Dixon-Woods M, Shaw RL, Agarwal S, Smith JA. (2004). The problem
+of appraising qualitative research. Qual Saf Health Care, 13, 223–5.
+Dixon-Woods M, Sutton A, Shaw R, et al. (2007). Appraising qualitative
+research for inclusion in systematic reviews: A quantitative and
+qualitative comparison of three methods. J Health Serv Res Policy, 12,
+42–7.
+Dohrenwend BP. (2000). The role of adversity and stress in psychopath-
+ology: Some evidence and its implications for theory and research.
+J Health Soc Behav, 41, 1–19.
+Elliott R, Fischer CT, Rennie DL. (1999). Evolving guidelines for
+publication of qualitative research studies in psychology and related
+fields. Br J Clin Psychol, 38, 215–29.
+Eriksen KA˚, Arman M, Davidson L, et al. (2014). Challenges in relating
+to mental health professionals: Perspectives of persons with severe
+mental illness. Int J Mental Health Nurs, 23, 110–17.
+Estabrooks CA, Field PA, Morse JM. (1994). Aggregating qualitative
+findings: An approach to theory development. Qualitat Health Res, 4,
+503–11.
+Grayson L, Gomersall A. (2003). A difficult business: Finding the
+evidence for social science reviews. London: ESRC UK Centre for
+Evidence Based Policy and Practice, Queen Mary University of
+London.
+Gumley A, Braehler C, Laithwaite H, et al. (2010). A compassion
+focused model of recovery after psychosis. Int J Cognitive Ther, 3,
+186–201.
+Gumley A, Schwannauer M. (2006). Staying well after psychosis: A
+cognitive interpersonal approach to recovery and relapse prevention.
+Vol. xvi. New York (NY): John Wiley & Sons Ltd.
+Hagan T, Smail D. (1997). Power-mapping—I. Background and basic
+methodology. J Commun Appl Social Psychol, 7, 257–67.
+Harden A. (2010). Mixed-methods systematic reviews: Integrating
+quantitative and qualitative findings. Focus: A Publication of the
+National Center for the Dissemination of Disability Research
+(NCDDR) Technical Brief. Available from: http://ktdrr.org/ktlibrary/
+articles_pubs/ncddrwork/focus/focus25/Focus25.pdf.
+Harper D, Speed E. (2012). Uncovering recovery: The resistible rise of
+recovery and resilience. Stud Social Justice, 6, 9–26.
+Hayes SC, Levin ME, Plumb-Vilardaga J, et al. (2013). Acceptance and
+commitment therapy and contextual behavioral science: Examining
+the progress of a distinctive model of behavioral and cognitive
+therapy. Behav Ther, 44, 180–98.
+Jensen LW, Wadkins TA. (2007). Mental health success stories: Finding
+paths to recovery. Issues Mental Health Nurs, 28, 325–40.
+Johnson B, Montgomery P. (1999). Chronic mentally ill individuals
+reentering the community after hospitalization. Phase II: The urban
+experience. J Psychiatric Mental Health Nurs, 6, 445–51.
+Leamy M, Bird V, Le Boutillier C, et al. (2011). Conceptual framework
+for personal recovery in mental health: Systematic review and
+narrative synthesis. Br J Psychiatry, 199, 445–52.
+Malterud K. (2001). Qualitative research: Standards, challenges, and
+guidelines. The Lancet, 358, 483–8.
+Marin I, Mezzina R, Borg M, et al. (2005). The person’s role in recovery.
+Psychiatric Rehabil Skills, 8, 223–42.
+Maslow AH. (1943). A theory of human motivation. Psychol Rev, 50,
+370–96.
+McKirdy J. (2015). Patient and public involvement in research. DCP-S
+Rev, 11, 15–17.
+Mezey GC, Kavuma M, Turton P, et al. (2010). Perceptions, experiences
+and meanings of recovery in forensic psychiatric patients. J Forensic
+Psychiatry Psychol, 21, 683–96.
+Midlands Psychology Groups. (2012). Draft manifesto for a social
+materialist psychology of distress. J Critic Psychol Counsel
+Psychother, 12, 93–107.
+Monger B, Hardie SM, Ion R, et al. (2013). The Individual recovery
+outcomes counter: Preliminary validation of a personal recovery
+measure. The Psychiatrist, 37, 221–7.
+Ochocka J, Nelson G, Janzen R. (2005). Moving forward: Negotiating
+self and external circumstances in recovery. Psychosocial Rehabil J,
+28, 315–22.
+Onken SJ, Craig CM, Ridgway P, et al. (2007). An analysis of the
+definitions and elements of recovery: A review of the literature.
+Psychiatr Rehabil J, 31, 9–22.
+Papaioannou D, Sutton A, Carroll C, et al. (2010). Literature searching
+for social science systematic reviews: Consideration of a range of
+search techniques. Health Inform Libraries J, 27, 114–22.
+Pesola F, Williams J, Bird V, et al. (2015). Development and evaluation
+of an Individualized Outcome Measure (IOM) for randomized
+controlled trials in mental health. Int J Methods Psychiatric Res, 24,
+257–65.
+Piat M, Sabetti J, Couture A, et al. (2009). What does recovery mean for
+me? Perspectives of Canadian mental health consumers. Psychosocial
+Rehabil J, 32, 199–207.
+Pilgrim D. (2008). ‘Recovery’ and current mental health policy. Chronic
+Illness, 4, 295–304.
+Pitt L, Kilbride M, Nothard S, et al. (2007). Researching recovery from
+psychosis: A user-led project. Psychiatric Bull Psychiatrist, 31, 55–60.
+Poortman C, Schildkamp K. (2012). Alternative quality standards in
+qualitative research? Quality Quantity, 46, 1727–51.
+Psychologists Against Austerity. (2015). The psychological impact of
+austerity: A briefing paper. Available from https://psychagainstauster-
+ity.wordpress.com/psychological-impact-of-austerity-briefing-paper/.
+QSR International Pty Ltd. (2014). NVivo qualitative data analysis
+software, Version 10.
+Rethink. (2005). A report on the work of the recovery learning sites and
+other recovery-orientated activities and its incorporation into The
+Rethink Plan 2004-08. Birmingham: Rethink.
+Rhodes P, De Jager A. (2013). Narrative studies of recovery: A critical
+resource for clinicians. Clin Psychol, 18, 99–107.
+Roe D, Rudnick A, Gill KJ. (2007). The Concept of being in recovery.
+Psychiatric Rehabil J, 30, 171–3.
+Roberts G, Boardman J. (2013). Understanding ‘recovery’. Adv
+Psychiatric Treat, 19, 400–9.
+Rose D. (2014). The mainstreaming of recovery. J Ment Health, 23,
+217–18.
+Shanks V, Williams J, Leamy M, et al. (2013). Measures of personal
+recovery: A systematic review. Psychiatr Serv, 64, 974–80.
+DOI: 10.1080/09638237.2016.1222056 Recovery: A systematic review and synthesis 303
+=== PDF PAGE 15 ===
+Silverstein SM, Bellack AS. (2008). A scientific agenda for the concept of
+recovery as it applies to schizophrenia. Clin Psychol Rev, 28, 1108–24.
+Slade M, Bird V, Le Boutillier C, et al. (2011). REFOCUS trial: Protocol
+for a cluster randomised controlled trial of a pro-recovery interven-
+tion within community based mental health teams. BMC Psychiatry,
+11, 185.
+Slade M, Bird V, Clarke E, et al. (2015). Supporting recovery in patients
+with psychosis through care by community-based adult mental health
+teams (REFOCUS): A multisite, cluster, randomised, controlled trial.
+The Lancet Psychiatry, 2, 503–14.
+Slade M, Leamy M, Bacon F, et al. (2012a). International differences in
+understanding recovery: Systematic review. Epidemiol Psychiatric
+Sci, 21, 353–64.
+Slade M, Williams J, Bird V, et al. (2012b). Recovery grows up. J Ment
+Health, 21, 99–103.
+Smith-Merry J, Freeman R, Sturdy S. (2011). Implementing recovery:
+An analysis of the key technologies in Scotland. Int J Mental Health
+Syst, 5, 11.
+Smith MK. (2000). Recovery from a severe psychiatric disability:
+Findings of a qualitative study. Psychiatric Rehabil J, 24, 149–58.
+Smyth G, Harries P, Dorer G. (2011). Exploring mental health service
+users’ experiences of social inclusion in their community occupations.
+Br J Occup Ther, 74, 323–31.
+Spaniol L, Wewiorski NJ, Gagne C, Anthony WA. (2002). The process
+of recovery from schizophrenia. Int Rev Psychiatry, 14, 327–36.
+Stemler SE. (2004). A comparison of consensus, consistency, and
+measurement approaches to estimating interrater reliability. Prac
+Assess Res Eval, 9, 66–78.
+Stickley T, Wright N. (2011). The British research evidence for
+recovery, papers published between 2006 and 2009 (inclusive).
+Part One: A review of the peer-reviewed literature using a systematic
+approach. J Psychiatric Mental Health Nurs, 18, 247–56.
+Thorne S, Jensen L, Kearney MH, et al. (2004). Qualitative metasynth-
+esis: Reflections on methodological orientation and ideological
+agenda. Qualitat Health Res, 14, 1342–65.
+Thornhill H, Clare L, May R. (2004). Escape, enlightenment and
+endurance: Narrative of recovery from psychosis. Anthropol Med, 11,
+181–99.
+Tooth B, Kalyanasundaram V, Glover H, Momenzadah S. (2003). Factors
+consumers identify as important to recovery from schizophrenia. Aust
+Psychiatry, 11, S70–7.
+Topor A, Borg M, Di Girolamo S, Davidson L. (2011). Not just an
+individual journey: Social aspects of recovery. Int J Soc Psychiatry,
+57, 90–9.
+Turton P, Demetriou A, Boland W, MH, et al. (2011). One size fits all: or
+horses for courses? Recovery-based care in specialist mental health
+services. Soc Psychiatry Psychiatr Epidemiol, 46, 127–36.
+Veseth M, Binder P, Borg M, Davidson L. (2012). Toward caring for
+oneself in a life of intense ups and downs: A reflexive-collaborative
+exploration of recovery in bipolar disorder. Qualitat Health Res, 22,
+119–33.
+Walsh D, Downe S. (2006). Appraising the quality of qualitative
+research. Midwifery, 22, 108–19.
+Warner R. (2010). Does the scientific evidence support the recovery
+model? The Psychiatrist, 34, 3–5.
+Williams J, Leamy M, Bird V, et al. (2015). Development and
+evaluation of the INSPIRE measure of staff support for
+personal recovery. Social Psychiatry Psychiatric Epidemiol, 50,
+777–86.
+Yardley L. (2000). Dilemmas in qualitative health research. Psychol
+Health, 15, 215–28.
+Young SL, Ensing DS. (1999). Exploring recovery from the perspective
+of people with psychiatric disabilities. Psychiatr Rehabil J, 22,
+219–31.
+304 S. R. Stuart et al. J Ment Health, 2017; 26(3): 291–304

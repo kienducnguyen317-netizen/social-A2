@@ -138,6 +138,7 @@ Case 21 (49, 5, 1); Janice Jordan (4, 9, 2, 1); Case 24 (55, 3, 5); Case 18 (39,
 | Braun & Clarke (2021) | Saturation critique; limitation | **Read in full** |
 | Azungah (2018) | Inductive vs deductive; subjectivity | **Read in full** (viewpoint paper) |
 | Ruggiano & Perry (2019) | Limitation: pre-existing data | **Read in full** |
+| Stuart et al. (2017) | Discussion contrast: identity 7.6%, difficulties 14.8% | **Read in full** |
 | Morgan (1998) | Mixed-methods follow-up | In hand (OCR copy) |
 
 "Research summary only" sources are free to read; cite-audit will check them in full before submission.
