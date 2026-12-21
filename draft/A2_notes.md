@@ -4,7 +4,7 @@ One file for the whole drafting history. The detailed records (cite-audits, crit
 
 ## Current state
 
-- **Current version:** v1 (first draft, 21 Dec 2026), 6,611 counted words (limit 2,000).
+- **Current version:** v2 (Results rewritten case by case, 22 Dec 2026), 7,901 counted words (limit 2,000).
 - **Stage:** first-draft done. **Next:** cite-audit of v1.
 - **Waiting on the author:** Canvas URL; school name for the title page; decision on the case file's "exclusion criteria" note (open item 1); AI-use declaration check.
 
@@ -23,6 +23,24 @@ Draft `draft/A2_draft_vN.md`. Records: <cite-audit / critique / stage 2 / trim f
 ### Open items carried forward
 ### Minor edits made in this version (one line per round)
 -->
+
+## v2: Results rewritten case by case (22 December 2026)
+
+Draft `draft/A2_draft_v2.md`; build `output/A2_draft_v2-formatted.docx`.
+
+### What changed from v1
+- Author's request: show each quote with its own case, as in course Example 1, not several cases' quotes stacked under one linking sentence. Every quote now has the narrator named, a short context from that case, the quote, its reference, and a linking sentence (or a closing sentence for a short run of related quotes from different named narrators).
+- Case references changed to [Name, page, paragraph, line] (or [Case N, ...] where no name is given); Materials sentence updated; CLAUDE.md and plan Section 7 updated.
+- The inductive-path paragraph no longer lists "Cases 28, 8, 9 and 13" without quotes: each case named there now has its own quote (Case 3, Case 19, Tracey May, Johnny Cook, Case 28, Case 9, Stuart).
+- Results given four level-3 subheadings (the axial categories) for navigation; optional, may be removed in the trim to save 17 words.
+- Context claims checked against the PDF (Case 19's three activities; Case 36 released by hospital managers; Case 6 heavily medicated; Stuart's base-camp trek; Case 27's rejection of the long-term patients' life; Case 28 quote order).
+- 110 case references verified (`output/tools/verify_quotes.py`, now reads bracket references): 0 problems; all 40 cases quoted.
+
+### Word count
+Total 7,901 (about 3.95 times the limit, above the 3.5 times soft ceiling): Results about 4,400. The trimming guide's bottom rows mark what goes first.
+
+### Open items carried forward
+As v1, plus: the first-person and "published by their authors" wording in the title, Abstract, Participants and limitations is awaiting the author's decision (proposed fix in chat, 22 Dec).
 
 ## v1: first draft (21 December 2026)
 

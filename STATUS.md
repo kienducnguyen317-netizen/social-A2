@@ -12,7 +12,7 @@ As at 21 December 2026. Due [TO FILL: due date and time as posted on Canvas].
 | Coding | All 40 cases open-coded in random order (File 1); axial coding, mind map and selective coding drafted; saturation at read 23 (Case 40; revised 21 Dec) |
 | Core category | Locked 20 Dec: "Finding oneself again" (CLAUDE.md, File 1 section 5) |
 | Research | Intro/Method filed 19 Dec (`docs/A2_research_return.md`, status extract); all 5 fetch-list items retrieved and read (20 Dec); Discussion research filed 20 Dec (research return, Section 4) |
-| Draft | v1 first draft, 21 Dec (`draft/A2_draft_v1.md`, about 6,650 counted words, 3.3 times the limit); formatted build `output/A2_draft_v1-formatted.docx` |
+| Draft | v2, 22 Dec (`draft/A2_draft_v2.md`, 7,901 counted words; Results case by case, [Name, page, paragraph, line] references); build `output/A2_draft_v2-formatted.docx` |
 | Word file | Not built |
 
 ## Author to do now

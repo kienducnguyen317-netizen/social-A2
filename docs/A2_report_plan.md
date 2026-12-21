@@ -138,7 +138,7 @@ Literature on the theme is searched only after Stage 3 (CLAUDE.md, inductive int
 
 ## 7. Format rules
 
-- Referencing: APA 7th edition (overrides RMIT Harvard in report-instructions); Australian spelling. Case quotes cited as (Name, case, page, paragraph, line); hyphen form allowed; one form throughout; not in the reference list.
+- Referencing: APA 7th edition (overrides RMIT Harvard in report-instructions); Australian spelling. Case quotes cited as [Name, page, paragraph, line] (or [Case N, page, paragraph, line] where no name is given), as in Example 1; each quote introduced with its narrator and context; one form throughout; not in the reference list.
 - Page size A4; Times New Roman 12; double spacing (APA student paper); no table of contents, no heading numbers, no tables in the body.
 - Title page: bold title, name, student number, school, BESC1186 Social Psychology, tutor, date, word count. No running head, no participation code.
 

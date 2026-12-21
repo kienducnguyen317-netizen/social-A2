@@ -15,9 +15,9 @@ spans=[];pos=[i for i,c in enumerate(t) if c=='"']
 for a,b in zip(pos[0::2],pos[1::2]): spans.append((a,b,t[a+1:b]))
 
 bad=0;n=0
-for m in re.finditer(r'\(([A-Z][^(),]*), (\d+), (\d+), (\d+), (\d+)\)',t):
+for m in re.finditer(r'\[([A-Z][^\[\],]*?), (\d+), (\d+), (\d+)\]',t):
     n+=1
-    name,case,p,pa,li=m.group(1),*map(int,m.groups()[1:])
+    name=m.group(1);p,pa,li=map(int,m.groups()[1:])
     qs=[q for a,b,q in spans if b<m.start() and b>m.start()-400]
     if not qs: print('NOQUOTE',m.group(0)); bad+=1; continue
     q=qs[-1].split('...')[0]
