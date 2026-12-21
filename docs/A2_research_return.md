@@ -119,7 +119,9 @@ Above, per source. Common limits: mostly Western, English-language samples; synt
 Ruggiano & Perry (2019); Azungah (2018); Braun & Clarke (2021). Add the selection point from Conneely et al. (2021) contrast above: published recovery narratives may over-represent growth.
 
 ### S4.Q6 Mixed methods and triangulation
-Morgan (1998) in hand (OCR copy): sequential designs where qualitative work is followed by a quantitative study. One extra triangulation source is optional.
+Morgan (1998) in hand (OCR copy), read 21 Dec 2026. Priority-Sequence Model: a priority decision (principal method) and a sequence decision (complementary method before or after) give four designs (p. 362 abstract; Figure 1, p. 368). This study fits Cell 4, a quantitative follow-up to a principally qualitative study, used to explore whether qualitative conclusions transfer to a larger sample or other settings and to test parts of an emerging theory (p. 370). Health example on p. 370: Borkan et al. (1991) found that hip-fracture patients' meanings from narrative interviews were related to their later functioning on a survey. Triangulation: Denzin's term for seeking convergent results across methods; Morgan notes the term now has many meanings and prefers "convergence" or "confirmation", and argues complementarity is the more common and practical goal (p. 365). Caution: Cell 4 designs can suggest that qualitative results are tentative until confirmed, which Morgan rejects (p. 371).
+
+Noble, H., & Heale, R. (2019), read 21 Dec 2026 (BMJ full text; page of each point not shown, cite without page or as pp. 67–68). Triangulation combines theories, methods or observers to raise credibility and validity and reduce single-method bias; Denzin's four types: data (different times, places or people), investigator, theory and methodological; mixing qualitative and quantitative methods described as triangulation in their second example. Limits: complexity, inconsistent application, conflicting results, does not fix a weak method. Evaluation: a two-page methods explainer in a nursing journal, not empirical; use for definitions only.
 
 ### S4.Q7 Validated scale
 - **Recommended: Questionnaire about the Process of Recovery, 15-item version (QPR-15).** Developed with service users with psychosis in England (Neil et al., 2009). Independent evaluation (**Williams et al., 2015**, *British Journal of Psychiatry, 207*(6), 551–555, https://doi.org/10.1192/bjp.bp.114.161695): internal consistency .89, test–retest reliability .74, convergent validity .73, one-factor structure with good fit, recommended for research and practice. A systematic review of recovery measures (Shanks et al., 2013) found the QPR was the only measure whose items all map onto CHIME. Validated in Singapore (α = .93) and Spain (α = .92) (2019, 2023). Open (Nottingham ePrints). Item wording to confirm from Neil et al. (2009) or Law et al. (2014) before describing items.
@@ -130,6 +132,10 @@ Morgan (1998) in hand (OCR copy): sequential designs where qualitative work is f
 Conneely, M., McNamee, P., Gupta, V., Richardson, J., Priebe, S., Jones, J. M., & Giacco, D. (2021). Understanding identity changes in psychosis: A systematic review and narrative synthesis. *Schizophrenia Bulletin, 47*(2), 309–322. https://doi.org/10.1093/schbul/sbaa124
 
 Hansson, L., Lexén, A., & Holmén, J. (2017). The effectiveness of narrative enhancement and cognitive therapy: A randomized controlled study of a self-stigma intervention. *Social Psychiatry and Psychiatric Epidemiology, 52*(11), 1415–1423. https://doi.org/10.1007/s00127-017-1385-x
+
+Morgan, D. L. (1998). Practical strategies for combining qualitative and quantitative methods: Applications to health research. *Qualitative Health Research, 8*(3), 362–376. https://doi.org/10.1177/104973239800800307
+
+Noble, H., & Heale, R. (2019). Triangulation in research, with examples. *Evidence-Based Nursing, 22*(3), 67–68. https://doi.org/10.1136/ebnurs-2019-103145
 
 Leamy, M., Bird, V., Le Boutillier, C., Williams, J., & Slade, M. (2011). Conceptual framework for personal recovery in mental health: Systematic review and narrative synthesis. *British Journal of Psychiatry, 199*(6), 445–452. https://doi.org/10.1192/bjp.bp.110.083733
 
