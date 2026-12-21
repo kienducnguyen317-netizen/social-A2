@@ -40,7 +40,10 @@ Draft `draft/A2_draft_v2.md`; build `output/A2_draft_v2-formatted.docx`.
 Total 7,901 (about 3.95 times the limit, above the 3.5 times soft ceiling): Results about 4,400. The trimming guide's bottom rows mark what goes first.
 
 ### Open items carried forward
-As v1, plus: the first-person and "published by their authors" wording in the title, Abstract, Participants and limitations is awaiting the author's decision (proposed fix in chat, 22 Dec).
+As v1.
+
+### Minor edits made in this version
+- 22 Dec (author approved): removed "first-person" and "published by their authors" (not true of every case: Case 39 is written about Paul; publication not stated in the case file). Title now "Finding Oneself Again: A Grounded Theory Study of Recovery From Mental Illness"; Abstract "written recovery narratives from a class case set"; Participants describes most as self-written, some written about the person, and psychosis/schizophrenia as a commonality found on reading, not a criterion (FAQ); Conneely contrast, Stuart gap sentence, limitation (a), future-research sample and conclusion reworded to "pre-existing written accounts prepared for readers".
 
 ## v1: first draft (21 December 2026)
 
