@@ -4,9 +4,9 @@ One file for the whole drafting history. The detailed records (cite-audits, crit
 
 ## Current state
 
-- **Current version:** none yet.
-- **Stage:** set up. **Next:** Stage 1, plan.
-- **Waiting on the author:** (list files, decisions or data the author must supply)
+- **Current version:** v1 (first draft, 21 Dec 2026), 6,611 counted words (limit 2,000).
+- **Stage:** first-draft done. **Next:** cite-audit of v1.
+- **Waiting on the author:** Canvas URL; school name for the title page; decision on the case file's "exclusion criteria" note (open item 1); AI-use declaration check.
 
 ---
 
@@ -23,3 +23,29 @@ Draft `draft/A2_draft_vN.md`. Records: <cite-audit / critique / stage 2 / trim f
 ### Open items carried forward
 ### Minor edits made in this version (one line per round)
 -->
+
+## v1: first draft (21 December 2026)
+
+Draft `draft/A2_draft_v1.md`; presentation build `output/A2_draft_v1-formatted.docx` (APA 7, A4, DRAFT marker, placeholders highlighted; built with the new `output/tools/build_apa_docx.py`).
+
+### What changed
+First full master draft from plan v2 and the genre model (R31). All 40 cases quoted in the Results; no case quotes in the Discussion.
+
+### Word count by section (wordcount.py, Abstract to References) against the plan budget
+Abstract 252 (150); Title + Introduction 563 (250); Method 1 + Participants 221 + Materials 110 + Procedure ~470 (200); Results 3,178 (650); Discussion 1,853 (740). Total about 6,650 (3.3 times the limit).
+
+### Locked answers: where each sits
+BQ1-6 Abstract sentences 1-7; BQ7-8 Introduction P1-P2; BQ9-11 Introduction P3; BQ12 Participants; BQ13 Materials; BQ14-15 Procedure; BQ16-17 Results P1; BQ18-19 Results P3-P8; BQ20 Results last paragraph; BQ21 Discussion P1; BQ22 Discussion P2-P3; BQ23 Discussion P4; BQ24 Discussion P5; BQ25 Discussion P6 (locked mixed-methods paragraph); BQ26 References.
+
+### Corrections and decisions
+- Quote check: 98 case citations verified against the PDF layout (`output/tools/verify_quotes.py` logic): 13 line numbers corrected where the quote starts later in the paragraph than File 1's reference (File 1 references the start of a longer passage), e.g. Case 22 (51, 2, 7), Paweł (17, 9, 3), Case 2 (5, 2, 4), Case 21 (49, 5, 2). Case 3 "rescued" is on line 19, not 18. **File 1 is unchanged** (its references point to the start of the longer passages it copies).
+- Results wording: removed counts of new codes per batch ("18 ... one") because the Results may not contain statistics; kept "17 cases" (a count of cases, not a statistic).
+- Mental disorder definition uses DSM-5-TR (p. 14, verified) instead of the WHO fact sheet (year unknown).
+- Slade et al. (2014) wording softened from "evidence of effectiveness" to "practices that support personal recovery" (what the read notes support).
+
+### Open items carried forward
+1. **Exclusion criteria.** The case file says some material is not relevant and "should have been described as part of the exclusion criteria". The locked decision is no inclusion or exclusion criteria, and every case fitted. Author to decide whether to state an inclusion criterion (e.g. a narrative describing the writer's own recovery) in Participants.
+2. Sources still at "extract" status, to be checked in cite-audit: Busetto et al. (2020, pages), Leamy et al. (2011), Wood & Alsawy (2018, including the integrate/separate finding), Conneely et al. (2021), Hansson et al. (2017), Williams et al. (2015); ABS figures (E1, E2 REPORTED).
+3. Evidence needed: QPR-15 response format and items (Neil et al., 2009, or Law et al., 2014); a validated self-stigma or self-esteem measure with its source.
+4. Canvas URL; school name; date; word count on the title page.
+5. AI use: the coding was done with Claude's help (lecturer approved). Check whether Canvas requires an AI-use declaration; the limitation on a single analyst may need to mention it.

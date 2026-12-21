@@ -28,3 +28,4 @@ Every draft and every refine step is saved here, so each change can be traced, c
 
 | Version | Date | Stage | Counted words | Record |
 |---|---|---|---|---|
+| v1 | 21 Dec 2026 | first-draft | ~6,650 | `A2_notes.md` v1 section; `output/A2_draft_v1-formatted.docx` |

@@ -12,7 +12,7 @@ As at 21 December 2026. Due [TO FILL: due date and time as posted on Canvas].
 | Coding | All 40 cases open-coded in random order (File 1); axial coding, mind map and selective coding drafted; saturation at read 23 (Case 40; revised 21 Dec) |
 | Core category | Locked 20 Dec: "Finding oneself again" (CLAUDE.md, File 1 section 5) |
 | Research | Intro/Method filed 19 Dec (`docs/A2_research_return.md`, status extract); all 5 fetch-list items retrieved and read (20 Dec); Discussion research filed 20 Dec (research return, Section 4) |
-| Draft | None yet |
+| Draft | v1 first draft, 21 Dec (`draft/A2_draft_v1.md`, about 6,650 counted words, 3.3 times the limit); formatted build `output/A2_draft_v1-formatted.docx` |
 | Word file | Not built |
 
 ## Author to do now
@@ -20,4 +20,4 @@ As at 21 December 2026. Due [TO FILL: due date and time as posted on Canvas].
 3. Ask the tutor: two-file or five-file evidence folder; that no participation code is needed.
 
 ## Next session (start here)
-First draft (first-draft skill) against plan v2 and the genre model. Optional: fetch exemplar 3 (fetch list item 10, structure only).
+Cite-audit of v1 (cite-audit skill). Open items in `draft/A2_notes.md` v1 section.
