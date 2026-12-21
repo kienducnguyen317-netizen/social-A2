@@ -13,7 +13,8 @@ Deliverables: Lab report (.docx, APA 7) and a coding evidence folder (grounded t
 - [ ] Every case quote matches the PDF and carries name, case, page, paragraph, line; at least one quote per cited case
 - [ ] Results: no literature, theory or statistics; Discussion: no direct case quotes
 - [ ] Introduction: no literature on causes of recovery; aim broad, no disorder named
-- [ ] Limitations do not mention sample size; mixed-methods follow-up names a validated tool (Morgan, 1998)
+- [ ] Limitations do not mention sample size
+- [ ] Discussion P5 present in full: Morgan (1998) cited for the mixed-methods design (Cell 4, quantitative follow-up); triangulation named and referenced (Noble & Heale, 2019); validated tool (QPR-15) named with how it tests the core category; both Morgan and Noble & Heale in the reference list
 - [ ] APA 7 title page (bold title, no running head, no participation code); references on a new page; Australian spelling
 - [ ] Evidence folder: grounded theory analysis (open, axial, selective) and lab report plan (four bullets per paragraph); FAQ extras if required
 - [ ] Final version snapshotted in `draft/` and recorded in `draft/A2_notes.md`
