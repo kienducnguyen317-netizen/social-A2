@@ -4,9 +4,9 @@ One file for the whole drafting history. The detailed records (cite-audits, crit
 
 ## Current state
 
-- **Current version:** v6 (refine cycle 4 applied, 22 Dec 2026), 8,936 counted words (limit 2,000).
-- **Stage:** refine Phase A, cycle 5 critique of v6 written (`draft/A2_refine_c5_critique.md`). **Next:** the author's response, then v7.
-- **Waiting on the author:** response to K1 to K11. The author is completing the AI-assistance sentence, Canvas URL, school name and date without reminders.
+- **Current version:** v7 (refine cycle 5 applied, 22 Dec 2026), 9,073 counted words (limit 2,000).
+- **Stage:** refine Phase A, cycle 6 critique of v7 written (`draft/A2_refine_c6_critique.md`). **Next:** the author's response, then v8.
+- **Waiting on the author:** response to L1 to L15 and D4. The author is completing the AI-assistance sentence, Canvas URL, school name and date without reminders.
 
 ---
 
@@ -24,6 +24,15 @@ Draft `draft/A2_draft_vN.md`. Records: <cite-audit / critique / stage 2 / trim f
 ### Minor edits made in this version (one line per round)
 -->
 
+## v7: refine cycle 5 applied (22 December 2026)
+
+Draft `draft/A2_draft_v7.md`; record `draft/A2_refine_c5_stage2.md`. Counted words: 9,073.
+
+- Follow-up study: QPR-15 samples, both overlapping items, shared authorship with CHIME, and Morgan's strongest warning with his answer.
+- Implications: Slade et al. named as a conceptual review; waiting-list comparison stated for the self-stigma trial.
+- Two unsourced claims removed (abstract, Introduction).
+- Cycle 6 critique (S7, Precision): `draft/A2_refine_c6_critique.md`, 15 findings and one decision (Cases 22 and 23), awaiting the author.
+
 ## v6: refine cycle 4 applied (22 December 2026)
 
 Draft `draft/A2_draft_v6.md`; record `draft/A2_refine_c4_stage2.md`. Counted words: 8,936.
@@ -31,7 +40,7 @@ Draft `draft/A2_draft_v6.md`; record `draft/A2_refine_c4_stage2.md`. Counted wor
 - Results: definition first, then the path, then the categories; new section "Fit of the core category across cases".
 - Discussion: comparison with research ordered by point instead of by source; the cautions on the follow-up study stand together; short conclusion.
 - Corrected: "up to 236 participants" and Stuart et al.'s treatment theme (positive and negative).
-- Cycle 5 critique (S6, Evidence): `draft/A2_refine_c5_critique.md`, 11 findings awaiting the author's response.
+- Cycle 5 critique (S6, Evidence): `draft/A2_refine_c5_critique.md`, 11 findings, all approved and applied in v7.
 
 ## v5: refine cycle 3 applied (22 December 2026)
 
