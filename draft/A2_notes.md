@@ -4,9 +4,9 @@ One file for the whole drafting history. The detailed records (cite-audits, crit
 
 ## Current state
 
-- **Current version:** v9 (refine cycle 7 applied, 22 Dec 2026), 9,297 counted words (limit 2,000).
-- **Stage:** refine Phase A, cycle 8 critique of v9 written (`draft/A2_refine_c8_critique.md`). **Next:** the author's response, then v10.
-- **Waiting on the author:** response to N1 to N9. The author is completing the AI-assistance sentence, Canvas URL, school name and date without reminders.
+- **Current version:** v10 (refine cycle 8 applied, 22 Dec 2026), 9,188 counted words (limit 2,000).
+- **Stage:** refine Phase A, final recheck of v10 written (`draft/A2_refine_c9_critique.md`). **Next:** the author's response, then Phase B when the author says so.
+- **Waiting on the author:** response to P1 to P4, and the go-ahead for the trim. The author is completing the AI-assistance sentence, Canvas URL, school name and date without reminders.
 
 ---
 
@@ -24,6 +24,14 @@ Draft `draft/A2_draft_vN.md`. Records: <cite-audit / critique / stage 2 / trim f
 ### Minor edits made in this version (one line per round)
 -->
 
+## v10: refine cycle 8 applied (22 December 2026)
+
+Draft `draft/A2_draft_v10.md`; record `draft/A2_refine_c8_stage2.md`. Counted words: 9,188.
+
+- Past tense for statements about this study; more varied links between quotes and the core category; long sentences split; plain wording.
+- Corrected: Case 23 no longer described as having hidden the illness (that is Case 22).
+- Final recheck (S5, S4, S1): `draft/A2_refine_c9_critique.md`, 4 findings awaiting the author.
+
 ## v9: refine cycle 7 applied (22 December 2026)
 
 Draft `draft/A2_draft_v9.md`; record `draft/A2_refine_c7_stage2.md`. Counted words: 9,297.
@@ -31,7 +39,7 @@ Draft `draft/A2_draft_v9.md`; record `draft/A2_refine_c7_stage2.md`. Counted wor
 - Results: "major theme" named, what contributed to recovery stated, selection sentence restored, path runs to the final name of the core category.
 - Follow-up study: sample limited to people with psychosis or schizophrenia; role of each scale stated; hypotheses paired.
 - Long paragraphs split; technical terms explained.
-- Cycle 8 critique (S9, Voice): `draft/A2_refine_c8_critique.md`, 9 findings awaiting the author.
+- Cycle 8 critique (S9, Voice): `draft/A2_refine_c8_critique.md`, 9 findings, applied in v10.
 
 ## v8: refine cycle 6 applied in part (22 December 2026)
 
