@@ -21,6 +21,9 @@ Draft `draft/A2_draft_vN.md`. Records: <cite-audit / critique / stage 2 / trim f
 ### Locked answers: where each sits
 ### Corrections and decisions
 ### Open items carried forward
+### Refine cycle 1, Stage 1 (22 December 2026)
+Record: `draft/A2_refine_c1_critique.md` (S5 and S4; 36 findings; cite-audit items carried in as F27 to F33). Draft text not changed; waiting for the author's response.
+
 ### Minor edits made in this version (one line per round)
 -->
 
