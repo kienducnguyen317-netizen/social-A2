@@ -7,7 +7,8 @@ Keep this file short and stable: rules, locked facts and pointers. **Where the w
 ## Read first, every session
 1. `STATUS.md`: current stage, current draft version and its word count, what the author must supply next.
 2. `draft/A2_notes.md`: the running note between versions (what changed in each version, open items carried forward).
-3. `SETUP.md`: the cloud environment (which sites work, which fail) and how files reach the repository.
+3. `docs/HANDOFF.md`: the move to Claude Code (22 Dec 2026): setup, current stage, open items, tool commands.
+4. `SETUP.md`: the cloud environment (which sites work, which fail) and how files reach the repository.
 
 ## Sources of truth (in priority order)
 1. `brief/`: `A2_FAQs_2026.txt` (newest; wins on conflicts), `A2_rubric_2025.txt` (marking criteria; its topic line "discrimination" and Qualtrics-code row are left over from 2025, see decisions log), `A2_evidence_folder_requirement.txt`. `brief/exemplars/` holds two past HD-style lab reports (genre models only, different topics) and the author's A1 (for the self-review layer of report-planner). Never copy wording or structure-level phrasing from exemplars.
