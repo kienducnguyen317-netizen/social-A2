@@ -4,9 +4,9 @@ One file for the whole drafting history. The detailed records (cite-audits, crit
 
 ## Current state
 
-- **Current version:** v4 (refine cycle 2 applied, 22 Dec 2026), 8,741 counted words (limit 2,000).
-- **Stage:** refine Phase A, cycle 3 critique of v4 written (`draft/A2_refine_c3_critique.md`). **Next:** the author's response, then v5.
-- **Waiting on the author:** response to H1 to H11. The author is completing the AI-assistance sentence, Canvas URL, school name and date without reminders.
+- **Current version:** v5 (refine cycle 3 applied, 22 Dec 2026), 8,990 counted words (limit 2,000).
+- **Stage:** refine Phase A, cycle 4 critique of v5 written (`draft/A2_refine_c4_critique.md`). **Next:** the author's response, then v6.
+- **Waiting on the author:** response to J1 to J11. The author is completing the AI-assistance sentence, Canvas URL, school name and date without reminders.
 
 ---
 
@@ -24,6 +24,15 @@ Draft `draft/A2_draft_vN.md`. Records: <cite-audit / critique / stage 2 / trim f
 ### Minor edits made in this version (one line per round)
 -->
 
+## v5: refine cycle 3 applied (22 December 2026)
+
+Draft `draft/A2_draft_v5.md`; record `draft/A2_refine_c3_stage2.md`. Counted words: 8,990.
+
+- Method: axial coding linked to the four categories; saturation count matches the reported point; reason for Grounded Theory corrected.
+- Results: definition no longer circular; conditions not all necessary; order is not a fixed sequence.
+- Discussion: verdict on concurrent validity; overlap between the two scales handled in the analysis.
+- Cycle 4 critique (S3, Structure): `draft/A2_refine_c4_critique.md`, 11 findings, waiting for the author.
+
 ## v4: refine cycle 2 applied (22 December 2026)
 
 Draft `draft/A2_draft_v4.md`; record `draft/A2_refine_c2_stage2.md`. Counted words: 8,741.
@@ -31,7 +40,7 @@ Draft `draft/A2_draft_v4.md`; record `draft/A2_refine_c2_stage2.md`. Counted wor
 - Results: links for Cases 1, 20 and 24 limited to the passages; unfinished cases matched to the definition.
 - Discussion: what the core category would not fit; method difference from Stuart et al.; implications softened; evidence for peer support and supported employment evaluated; what the survey can and cannot test; limit on transfer.
 - Minor edit, 22 Dec: Noble and Heale (2019) checked against the author's PDF; p. 67 cited three times in the mixed-methods paragraph.
-- Cycle 3 critique (S2, Logic): `draft/A2_refine_c3_critique.md`, 11 findings, waiting for the author.
+- Cycle 3 critique (S2, Logic): `draft/A2_refine_c3_critique.md`, 11 findings, all approved and applied in v5.
 
 ## v3: refine cycle 1 applied (22 December 2026)
 
