@@ -3,7 +3,7 @@
 **Date:** 22 December 2026. **Read:** `draft/A2_draft_v10.md` (P1 to P4 applied) and `draft/A2_trimming_guide.md`. **Produced:** `draft/A2_draft_v11.md`. **Author's decisions:** start the trim; quote 15 to 18 cases.
 
 ## 1. Word count
-From 9,284 (v10) to **1,986** of 2,000. Counted: abstract, restated title, headings, body, quotes and case references. Not counted: title page, reference list and the two bracketed author markers. The Canvas URL will add about one word.
+From 9,284 (v10) to **1,991** of 2,000. Counted: abstract, restated title, headings, body, quotes and case references. Not counted: title page, reference list and the two bracketed author markers. The Canvas URL will add about one word.
 
 | Section | v11 | Suggested |
 |---|---|---|
@@ -11,7 +11,7 @@ From 9,284 (v10) to **1,986** of 2,000. Counted: abstract, restated title, headi
 | Introduction (with title) | 222 | 250 |
 | Method | 261 | 200 |
 | Results | 682 | 650 |
-| Discussion | 675 | 750 |
+| Discussion | 680 | 750 |
 
 ## 2. P1 to P4 (in v10 before the trim)
 P1: the abstract says what supported recovery. P2: Case 12 (writing a book) and Case 28 (work as a science writer) given evidence of a valued role. P3: "could reduce". P4: Case 12 named as close to the limit of the core category.
@@ -43,7 +43,7 @@ Cases 3, 11, 12, 18, 21, 22, 27, 28, 32, 36, Tracey May (31), Johnny Cook (26), 
 | No case quotes in the Discussion | Pass |
 | No sample-size limitation | Pass |
 | No causes of recovery in the Introduction; aim broad | Pass |
-| Mixed-methods element: Morgan, triangulation (Noble & Heale), QPR-15, hypotheses, how it tests the core category | Pass |
+| Mixed-methods element: Morgan, triangulation (Noble & Heale), QPR-15, hypotheses, how it tests the core category | Pass. Two small details of the locked plan did not fit: the QPR-15's test-retest reliability and its 0 to 4 rating scale |
 | Third person, past tense, no contractions, no em-dashes, Australian spelling | Pass |
 | Required sections in order | Pass |
 | Open markers | Open: Canvas URL, AI sentence, school name, date, word count on the title page (author) |

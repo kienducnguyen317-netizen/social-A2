@@ -38,4 +38,4 @@ Every draft and every refine step is saved here, so each change can be traced, c
 | v8 | 22 Dec 2026 | refine cycle 6 (L1 to L5) | 9,074 | `A2_refine_c6_stage2.md`; `A2_refine_c7_critique.md` (S8 on v8) |
 | v9 | 22 Dec 2026 | refine cycle 7 (L6 to L15, M1 to M10) | 9,297 | `A2_refine_c7_stage2.md`; `A2_refine_c8_critique.md` (S9 on v9) |
 | v10 | 22 Dec 2026 | refine cycle 8 (N1 to N9) | 9,188 | `A2_refine_c8_stage2.md`; `A2_refine_c9_critique.md` (S5, S4, S1 on v10) |
-| v11 | 22 Dec 2026 | Phase B trim (P1 to P4 applied to v10 first; v10 now 9,284) | 1,986 | `A2_refine_v11_trim.md` |
+| v11 | 22 Dec 2026 | Phase B trim (P1 to P4 applied to v10 first; v10 now 9,284) | 1,991 | `A2_refine_v11_trim.md` |

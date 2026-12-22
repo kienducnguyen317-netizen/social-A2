@@ -4,7 +4,7 @@ One file for the whole drafting history. The detailed records (cite-audits, crit
 
 ## Current state
 
-- **Current version:** v11 (trimmed, 22 Dec 2026), 1,986 counted words (limit 2,000).
+- **Current version:** v11 (trimmed, 22 Dec 2026), 1,991 counted words (limit 2,000).
 - **Stage:** Phase B done to the compliance check (`draft/A2_refine_v11_trim.md`). **Next:** the author's review, then the Word build.
 - **Waiting on the author:** review of v11. The author is completing the AI-assistance sentence, Canvas URL, school name and date without reminders.
 
@@ -26,7 +26,7 @@ Draft `draft/A2_draft_vN.md`. Records: <cite-audit / critique / stage 2 / trim f
 
 ## v11: trimmed to the word limit (22 December 2026)
 
-Draft `draft/A2_draft_v11.md`; record `draft/A2_refine_v11_trim.md`. Counted words: 1,986.
+Draft `draft/A2_draft_v11.md`; record `draft/A2_refine_v11_trim.md`. Counted words: 1,991.
 
 - 18 cases quoted; all 40 stated as analysed.
 - Mixed-methods element kept in full; what was cut is listed in the record.
