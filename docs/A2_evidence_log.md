@@ -18,3 +18,4 @@ Data files: keep the original download untouched (`data/` is read-only once adde
 | E8 | Stuart et al.: studies; participants; CHIME share; difficulties; identity | 12; 236; 68%; 14.8%; 7.6% | Stuart et al. (2017, pp. 294, 299-300), `sources/Stuart_Tansey_Quayle_2017.txt` | 22 Dec 2026 | VERIFIED | Discussion |
 | E9 | Hansson et al.: randomised; analysed; six-month follow-up (intervention group only) | 106; 87; 35 | Hansson et al. (2017), `sources/Hansson_Lexen_Holmen_2017.txt` | 22 Dec 2026 | VERIFIED | Discussion |
 | E10 | QPR-15: internal consistency; test-retest reliability; response scale | .89; .74; 0 to 4 | Williams et al. (2015, pp. 551-553) | 22 Dec 2026 | VERIFIED | Discussion |
+| E11 | Rosenberg Self-Esteem Scale: items; internal consistency in the trial | 10; .87 to .89 | Hansson et al. (2017), `sources/Hansson_Lexen_Holmen_2017.txt` (Measures) | 22 Dec 2026 | VERIFIED | Discussion |

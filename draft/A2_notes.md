@@ -4,9 +4,9 @@ One file for the whole drafting history. The detailed records (cite-audits, crit
 
 ## Current state
 
-- **Current version:** v2 (Results rewritten case by case, 22 Dec 2026), 7,945 counted words (limit 2,000).
-- **Stage:** cite-audit of v2 done (`draft/A2_cite_audit_v2.md`). **Next:** refine Phase A.
-- **Waiting on the author:** Canvas URL; school name for the title page; decision on the case file's "exclusion criteria" note (open item 1); AI-use declaration check.
+- **Current version:** v3 (refine cycle 1 applied, 22 Dec 2026), 8,312 counted words (limit 2,000).
+- **Stage:** refine Phase A, cycle 2 critique of v3 written (`draft/A2_refine_c2_critique.md`). **Next:** the author's response, then v4.
+- **Waiting on the author:** response to G1 to G13; AI-assistance sentence and Canvas AI policy; Noble and Heale (2019) pages; Canvas URL; school name; date.
 
 ---
 
@@ -21,11 +21,18 @@ Draft `draft/A2_draft_vN.md`. Records: <cite-audit / critique / stage 2 / trim f
 ### Locked answers: where each sits
 ### Corrections and decisions
 ### Open items carried forward
-### Refine cycle 1, Stage 1 (22 December 2026)
-Record: `draft/A2_refine_c1_critique.md` (S5 and S4; 36 findings; cite-audit items carried in as F27 to F33). Draft text not changed; waiting for the author's response.
-
 ### Minor edits made in this version (one line per round)
 -->
+
+## v3: refine cycle 1 applied (22 December 2026)
+
+Draft `draft/A2_draft_v3.md`; record `draft/A2_refine_c1_stage2.md`. Counted words: 8,312.
+
+- Results rewritten around one linked quote at a time: 92 case references (v2 had 110), all 40 cases kept; past tense; inductive path follows the dated memos.
+- Method now states how quotes were used, the AI assistance, the order of coding and literature, and possible shared authorship.
+- Discussion: Conneely and Wood and Alsawy comparisons corrected; follow-up study names the QPR-15 format and the Rosenberg Self-Esteem Scale.
+- Cycle 2 critique (S1, Argument): `draft/A2_refine_c2_critique.md`, 13 findings, waiting for the author.
+- Open: AI sentence and policy, Noble and Heale pages, Canvas URL, school name, date.
 
 ## v2: Results rewritten case by case (22 December 2026)
 
@@ -47,6 +54,9 @@ As v1.
 
 ### Cite-audit (22 December 2026)
 Record: `draft/A2_cite_audit_v2.md`. 43 source citations: 34 verified, 7 partial, 2 locked. 110 case references exact; two quotes misread (Case 9, Vinny) and six with wrong or incomplete context. Draft text not changed.
+
+### Refine cycle 1, Stage 1 (22 December 2026)
+Record: `draft/A2_refine_c1_critique.md` (S5 and S4; 36 findings; cite-audit items carried in as F27 to F33). Draft text not changed; the author approved all findings the same day, applied in v3.
 
 ### Minor edits made in this version
 - 22 Dec (author approved): removed "first-person" and "published by their authors" (not true of every case: Case 39 is written about Paul; publication not stated in the case file). Title now "Finding Oneself Again: A Grounded Theory Study of Recovery From Mental Illness"; Abstract "written recovery narratives from a class case set"; Participants describes most as self-written, some written about the person, and psychosis/schizophrenia as a commonality found on reading, not a criterion (FAQ); Conneely contrast, Stuart gap sentence, limitation (a), future-research sample and conclusion reworded to "pre-existing written accounts prepared for readers".
