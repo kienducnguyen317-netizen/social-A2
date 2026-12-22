@@ -36,3 +36,4 @@ Every draft and every refine step is saved here, so each change can be traced, c
 | v6 | 22 Dec 2026 | refine cycle 4 (J1 to J11) | 8,936 | `A2_refine_c4_stage2.md`; `A2_refine_c5_critique.md` (S6 on v6) |
 | v7 | 22 Dec 2026 | refine cycle 5 (K1 to K11) | 9,073 | `A2_refine_c5_stage2.md`; `A2_refine_c6_critique.md` (S7 on v7) |
 | v8 | 22 Dec 2026 | refine cycle 6 (L1 to L5) | 9,074 | `A2_refine_c6_stage2.md`; `A2_refine_c7_critique.md` (S8 on v8) |
+| v9 | 22 Dec 2026 | refine cycle 7 (L6 to L15, M1 to M10) | 9,297 | `A2_refine_c7_stage2.md`; `A2_refine_c8_critique.md` (S9 on v9) |

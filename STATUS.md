@@ -12,9 +12,9 @@ As at 22 December 2026. Due [TO FILL: due date and time as posted on Canvas].
 | Coding | All 40 cases open-coded in random order (File 1); axial coding, mind map and selective coding drafted; saturation at read 23 (Case 40; revised 21 Dec) |
 | Core category | Locked 20 Dec: "Finding oneself again" (CLAUDE.md, File 1 section 5) |
 | Research | Intro/Method filed 19 Dec (`docs/A2_research_return.md`, status extract); all 5 fetch-list items retrieved and read (20 Dec); Discussion research filed 20 Dec (research return, Section 4) |
-| Draft | v8, 22 Dec (`draft/A2_draft_v8.md`, 9,074 counted words; L1 to L5 of refine cycle 6 applied; all 40 cases quoted, 92 references). No Word build of v8 |
+| Draft | v9, 22 Dec (`draft/A2_draft_v9.md`, 9,297 counted words; refine cycles 6 and 7 applied; all 40 cases quoted, 92 references). No Word build of v9 |
 | Cite-audit | v2 audited 22 Dec: 36 of 43 source citations verified, 7 partial (corrected in v3), 0 locked; 2 case quotes misread, 6 with context to correct |
-| Refine Phase A | Cycles 1 to 5 applied, cycle 6 in part (L1 to L5). Cycle 7 critique of v8 written (`draft/A2_refine_c7_critique.md`, S8, 10 findings); waiting for the author's response, with L6 to L15 still open |
+| Refine Phase A | Cycles 1 to 7 applied. Cycle 8 critique of v9 written (`draft/A2_refine_c8_critique.md`, S9, 9 findings); waiting for the author's response |
 | Word file | Formatted draft builds only; no submission build |
 
 ## Author to do now
@@ -24,4 +24,4 @@ As at 22 December 2026. Due [TO FILL: due date and time as posted on Canvas].
 3. Ask the tutor: two-file or five-file evidence folder; that no participation code is needed.
 
 ## Next session (start here)
-Refine Phase A, cycle 7: the author answers findings M1 to M10 and the open findings L6 to L15. Then Stage 2 applies them as `draft/A2_draft_v9.md` and the critic runs S9. No trimming yet. Other open items in `docs/HANDOFF.md`.
+Refine Phase A, cycle 8: the author answers findings N1 to N9. Then Stage 2 applies them as `draft/A2_draft_v10.md` and the critic re-runs S5, S4 and S1 in one short pass. If that is clean, the author can start Phase B (the trim). Other open items in `docs/HANDOFF.md`.

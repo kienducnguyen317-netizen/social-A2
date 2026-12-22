@@ -4,9 +4,9 @@ One file for the whole drafting history. The detailed records (cite-audits, crit
 
 ## Current state
 
-- **Current version:** v8 (L1 to L5 of refine cycle 6 applied, 22 Dec 2026), 9,074 counted words (limit 2,000).
-- **Stage:** refine Phase A, cycle 7 critique of v8 written (`draft/A2_refine_c7_critique.md`). **Next:** the author's response, then v9.
-- **Waiting on the author:** response to M1 to M10 and L6 to L15. The author is completing the AI-assistance sentence, Canvas URL, school name and date without reminders.
+- **Current version:** v9 (refine cycle 7 applied, 22 Dec 2026), 9,297 counted words (limit 2,000).
+- **Stage:** refine Phase A, cycle 8 critique of v9 written (`draft/A2_refine_c8_critique.md`). **Next:** the author's response, then v10.
+- **Waiting on the author:** response to N1 to N9. The author is completing the AI-assistance sentence, Canvas URL, school name and date without reminders.
 
 ---
 
@@ -24,6 +24,15 @@ Draft `draft/A2_draft_vN.md`. Records: <cite-audit / critique / stage 2 / trim f
 ### Minor edits made in this version (one line per round)
 -->
 
+## v9: refine cycle 7 applied (22 December 2026)
+
+Draft `draft/A2_draft_v9.md`; record `draft/A2_refine_c7_stage2.md`. Counted words: 9,297.
+
+- Results: "major theme" named, what contributed to recovery stated, selection sentence restored, path runs to the final name of the core category.
+- Follow-up study: sample limited to people with psychosis or schizophrenia; role of each scale stated; hypotheses paired.
+- Long paragraphs split; technical terms explained.
+- Cycle 8 critique (S9, Voice): `draft/A2_refine_c8_critique.md`, 9 findings awaiting the author.
+
 ## v8: refine cycle 6 applied in part (22 December 2026)
 
 Draft `draft/A2_draft_v8.md`; record `draft/A2_refine_c6_stage2.md`. Counted words: 9,074.
@@ -31,7 +40,7 @@ Draft `draft/A2_draft_v8.md`; record `draft/A2_refine_c6_stage2.md`. Counted wor
 - Abstract now matches the Discussion on what the reviews found.
 - Cases 22 and 23 are two different cases (confirmed by the lecturer); no doubt about them is stated.
 - Claims about Case 2, Case 22 and medication narrowed to what the cases show.
-- Cycle 7 critique (S8, Marker's-eye): `draft/A2_refine_c7_critique.md`, 10 findings awaiting the author, with L6 to L15 still open.
+- Cycle 7 critique (S8, Marker's-eye): `draft/A2_refine_c7_critique.md`, 10 findings, applied in v9 with L6 to L15.
 
 ## v7: refine cycle 5 applied (22 December 2026)
 
@@ -40,7 +49,7 @@ Draft `draft/A2_draft_v7.md`; record `draft/A2_refine_c5_stage2.md`. Counted wor
 - Follow-up study: QPR-15 samples, both overlapping items, shared authorship with CHIME, and Morgan's strongest warning with his answer.
 - Implications: Slade et al. named as a conceptual review; waiting-list comparison stated for the self-stigma trial.
 - Two unsourced claims removed (abstract, Introduction).
-- Cycle 6 critique (S7, Precision): `draft/A2_refine_c6_critique.md`, 15 findings; L1 to L5 applied in v8, L6 to L15 open. The lecturer confirmed Cases 22 and 23 are two different cases.
+- Cycle 6 critique (S7, Precision): `draft/A2_refine_c6_critique.md`, 15 findings; L1 to L5 applied in v8, L6 to L15 applied in v9. The lecturer confirmed Cases 22 and 23 are two different cases.
 
 ## v6: refine cycle 4 applied (22 December 2026)
 

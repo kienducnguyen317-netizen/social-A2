@@ -33,3 +33,11 @@ The analysis, discussions, evidence and points worth keeping when the draft is c
 | 17 | Discussion summary paragraph | Discussion P1 | Rubric: summarise theme | 80 | body |
 | 18 | Abstract, one sentence per element | Abstract | Rubric: abstract | 150 | body |
 | 19 | Optional extras: Case 31 preserved self, Tess emotional processing, Case 6 INTJ, extra role quotes (Richard, Case 16, Case 23, Paul), helping-others extra quotes, growth extras (Case 34, Case 14), conclusion paragraph | Results/Discussion | Supporting only; cut first | 0 | appendix/cut |
+
+## Must survive the trim (added with v9, 22 December 2026)
+
+1. First sentence of the Results: core category = "the major theme of this study", then its definition.
+2. One sentence on what contributed to recovery (conditions, and taking charge).
+3. Results sentence: cases selected at random, no inclusion or exclusion criteria.
+4. Inductive path: first case, when the pattern solidified, the case that broadened it, the working label and the final name.
+5. Mixed-methods paragraph: which scale measures what, and the paired hypotheses (locked element).
