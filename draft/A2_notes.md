@@ -4,9 +4,9 @@ One file for the whole drafting history. The detailed records (cite-audits, crit
 
 ## Current state
 
-- **Current version:** v5 (refine cycle 3 applied, 22 Dec 2026), 8,990 counted words (limit 2,000).
-- **Stage:** refine Phase A, cycle 4 critique of v5 written (`draft/A2_refine_c4_critique.md`). **Next:** the author's response, then v6.
-- **Waiting on the author:** response to J1 to J11. The author is completing the AI-assistance sentence, Canvas URL, school name and date without reminders.
+- **Current version:** v6 (refine cycle 4 applied, 22 Dec 2026), 8,936 counted words (limit 2,000).
+- **Stage:** refine Phase A, cycle 5 critique of v6 written (`draft/A2_refine_c5_critique.md`). **Next:** the author's response, then v7.
+- **Waiting on the author:** response to K1 to K11. The author is completing the AI-assistance sentence, Canvas URL, school name and date without reminders.
 
 ---
 
@@ -24,6 +24,15 @@ Draft `draft/A2_draft_vN.md`. Records: <cite-audit / critique / stage 2 / trim f
 ### Minor edits made in this version (one line per round)
 -->
 
+## v6: refine cycle 4 applied (22 December 2026)
+
+Draft `draft/A2_draft_v6.md`; record `draft/A2_refine_c4_stage2.md`. Counted words: 8,936.
+
+- Results: definition first, then the path, then the categories; new section "Fit of the core category across cases".
+- Discussion: comparison with research ordered by point instead of by source; the cautions on the follow-up study stand together; short conclusion.
+- Corrected: "up to 236 participants" and Stuart et al.'s treatment theme (positive and negative).
+- Cycle 5 critique (S6, Evidence): `draft/A2_refine_c5_critique.md`, 11 findings awaiting the author's response.
+
 ## v5: refine cycle 3 applied (22 December 2026)
 
 Draft `draft/A2_draft_v5.md`; record `draft/A2_refine_c3_stage2.md`. Counted words: 8,990.
@@ -31,7 +40,7 @@ Draft `draft/A2_draft_v5.md`; record `draft/A2_refine_c3_stage2.md`. Counted wor
 - Method: axial coding linked to the four categories; saturation count matches the reported point; reason for Grounded Theory corrected.
 - Results: definition no longer circular; conditions not all necessary; order is not a fixed sequence.
 - Discussion: verdict on concurrent validity; overlap between the two scales handled in the analysis.
-- Cycle 4 critique (S3, Structure): `draft/A2_refine_c4_critique.md`, 11 findings, waiting for the author.
+- Cycle 4 critique (S3, Structure): `draft/A2_refine_c4_critique.md`, 11 findings, all approved and applied in v6.
 
 ## v4: refine cycle 2 applied (22 December 2026)
 

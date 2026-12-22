@@ -15,7 +15,7 @@ Data files: keep the original download untouched (`data/` is read-only once adde
 | E5 | Leamy et al.: studies with identity; with rebuilding a positive identity | 65 of 87; 57 | Leamy et al. (2011, p. 448, Table 2) | 22 Dec 2026 | VERIFIED | Discussion |
 | E6 | Wood & Alsawy: studies synthesised | 17 | Wood & Alsawy (2018), accepted manuscript p. 7 | 22 Dec 2026 | VERIFIED | Discussion |
 | E7 | Conneely et al.: studies; growth understanding; possible identity gain | 59; 8; 43 | Conneely et al. (2021), `sources/Conneely_et_al_2021.txt` | 22 Dec 2026 | VERIFIED | Discussion |
-| E8 | Stuart et al.: studies; participants; CHIME share; difficulties; identity | 12; 236; 68%; 14.8%; 7.6% | Stuart et al. (2017, pp. 294, 299-300), `sources/Stuart_Tansey_Quayle_2017.txt` | 22 Dec 2026 | VERIFIED | Discussion |
+| E8 | Stuart et al.: studies; participants; CHIME share; difficulties; identity | 12; up to 236; 68%; 14.8%; 7.6% | Stuart et al. (2017, pp. 294, 299-300), `sources/Stuart_Tansey_Quayle_2017.txt` | 22 Dec 2026 | VERIFIED | Discussion |
 | E9 | Hansson et al.: randomised; analysed; six-month follow-up (intervention group only) | 106; 87; 35 | Hansson et al. (2017), `sources/Hansson_Lexen_Holmen_2017.txt` | 22 Dec 2026 | VERIFIED | Discussion |
 | E10 | QPR-15: internal consistency; test-retest reliability; response scale | .89; .74; 0 to 4 | Williams et al. (2015, pp. 551-553) | 22 Dec 2026 | VERIFIED | Discussion |
 | E11 | Rosenberg Self-Esteem Scale: items; internal consistency in the trial | 10; .87 to .89 | Hansson et al. (2017), `sources/Hansson_Lexen_Holmen_2017.txt` (Measures) | 22 Dec 2026 | VERIFIED | Discussion |
