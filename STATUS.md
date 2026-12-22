@@ -15,7 +15,7 @@ As at 22 December 2026. Due [TO FILL: due date and time as posted on Canvas].
 | Draft | v11, 22 Dec (`draft/A2_draft_v11.md`, 1,991 counted words of 2,000; 18 cases quoted, 19 references). No Word build of v11 |
 | Cite-audit | v2 audited 22 Dec: 36 of 43 source citations verified, 7 partial (corrected in v3), 0 locked; 2 case quotes misread, 6 with context to correct |
 | Refine Phase A | Closed 22 Dec. All nine strategies run; P1 to P4 applied in v10 |
-| Refine Phase B | Trim, post-trim check and compliance check done (`draft/A2_refine_v11_trim.md`); waiting for the author to review v11 |
+| Refine Phase B | Trim and compliance check done (`draft/A2_refine_v11_trim.md`). Multi-strategy critique of v11 written (`draft/A2_refine_v11_critique.md`, S1 to S9, 13 findings); waiting for the author's response |
 | Word file | Formatted draft builds only; no submission build |
 
 ## Author to do now
@@ -25,4 +25,4 @@ As at 22 December 2026. Due [TO FILL: due date and time as posted on Canvas].
 3. Ask the tutor: two-file or five-file evidence folder; that no participation code is needed.
 
 ## Next session (start here)
-The author reviews v11. Then the Word build (Stage 10 onwards in `docs/WORKFLOW.md`), with the word count confirmed in the .docx. Other open items in `docs/HANDOFF.md`.
+The author answers findings Q1 to Q13, which go into v12 within the word limit. Then the Word build (Stage 10 onwards in `docs/WORKFLOW.md`), with the word count confirmed in the .docx. Other open items in `docs/HANDOFF.md`.

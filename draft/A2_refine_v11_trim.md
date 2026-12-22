@@ -48,4 +48,4 @@ Cases 3, 11, 12, 18, 21, 22, 27, 28, 32, 36, Tracey May (31), Johnny Cook (26), 
 | Required sections in order | Pass |
 | Open markers | Open: Canvas URL, AI sentence, school name, date, word count on the title page (author) |
 | Word count in the built .docx | Not done: no Word build of v11 yet |
-| Morgan (1998) DOI | Not confirmed on Crossref |
+| Morgan (1998) DOI | Pass (confirmed on Crossref, 22 December 2026) |

@@ -5,8 +5,8 @@ One file for the whole drafting history. The detailed records (cite-audits, crit
 ## Current state
 
 - **Current version:** v11 (trimmed, 22 Dec 2026), 1,991 counted words (limit 2,000).
-- **Stage:** Phase B done to the compliance check (`draft/A2_refine_v11_trim.md`). **Next:** the author's review, then the Word build.
-- **Waiting on the author:** review of v11. The author is completing the AI-assistance sentence, Canvas URL, school name and date without reminders.
+- **Stage:** Phase B; multi-strategy critique of v11 written (`draft/A2_refine_v11_critique.md`, 13 findings). **Next:** the author's response, then v12 and the Word build.
+- **Waiting on the author:** response to Q1 to Q13. The author is completing the AI-assistance sentence, Canvas URL, school name and date without reminders.
 
 ---
 
