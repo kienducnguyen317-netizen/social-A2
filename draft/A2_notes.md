@@ -4,9 +4,9 @@ One file for the whole drafting history. The detailed records (cite-audits, crit
 
 ## Current state
 
-- **Current version:** v11 (trimmed, 22 Dec 2026), 1,991 counted words (limit 2,000).
-- **Stage:** Phase B; multi-strategy critique of v11 written (`draft/A2_refine_v11_critique.md`, 13 findings). **Next:** the author's response, then v12 and the Word build.
-- **Waiting on the author:** response to Q1 to Q13. The author is completing the AI-assistance sentence, Canvas URL, school name and date without reminders.
+- **Current version:** v12 (22 Dec 2026), 1,994 counted words (limit 2,000).
+- **Stage:** refine finished. **Next:** the author's review, then the Word build.
+- **Waiting on the author:** review of v12. The author is completing the AI-assistance sentence, Canvas URL, school name and date without reminders.
 
 ---
 
@@ -23,6 +23,14 @@ Draft `draft/A2_draft_vN.md`. Records: <cite-audit / critique / stage 2 / trim f
 ### Open items carried forward
 ### Minor edits made in this version (one line per round)
 -->
+
+## v12: multi-strategy critique applied (22 December 2026)
+
+Draft `draft/A2_draft_v12.md`; record `draft/A2_refine_v12_stage2.md`. Counted words: 1,994.
+
+- Two claims bent by the trim corrected (Vinny, Case 22); claim limited to psychosis; limit of the survey stated.
+- Four categories named; path ends with the name of the core category.
+- Case 18 cut; 17 cases quoted.
 
 ## v11: trimmed to the word limit (22 December 2026)
 
