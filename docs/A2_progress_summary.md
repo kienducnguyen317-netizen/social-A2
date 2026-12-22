@@ -63,7 +63,7 @@ Full list with reasons: `docs/decisions_log.md`.
 ### Method
 8. **Random selection** with a number generator; no inclusion or exclusion criteria.
 9. **Case numbering by order of appearance.** Named narrators are cited by name, e.g. (Tess, 7, 14, 3, 2); unnamed ones by case number, e.g. (Case 12, 12, 24, 2, 1). Format: name, case, page, paragraph on page, line in paragraph.
-10. **Case boundaries:** 40 cases. Cases 14/15 and 22/23 may share an author but are separate narratives, counted separately.
+10. **Case boundaries:** 40 cases. Cases 14/15 may share an author but are separate narratives, counted separately. Cases 22 and 23 are two different cases (lecturer, 22 Dec 2026).
 11. **Reading order** drawn once before reading and recorded in File 1: 3, 19, 31, 5, 7, 32, 1, 25, 39, 26, 24, 2, 27, 36, 22, 10, 28, 8, 9, 13, 29, 17, 40, 4, 20, 18, 30, 15, 6, 16, 37, 14, 12, 11, 35, 21, 33, 34, 23, 38.
 12. **All 40 cases analysed** at your request (the case file advises against reading all, but this tests the core category against the whole set). The saturation point is still recorded.
 13. **Saturation wording (revised 20 Dec):** the point at which further cases added no new codes or category properties, reached at read 23 (Case 40; revised 21 Dec from read 20). Cite Guest et al. (2006, p. 65) and Saunders et al. (2018) for the concept. **Do not claim full theoretical saturation:** that requires theoretical sampling (choosing each case from the analysis so far; Braun & Clarke, 2021, p. 202), and cases here were drawn at random. Guest et al.'s 12-interview figure comes from structured interviews and is not used.

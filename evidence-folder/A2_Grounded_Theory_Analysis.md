@@ -9,7 +9,7 @@ Course: BESC1186 Social Psychology. Author: Vu Anh My (s4198378).
 ### 1.1 Case index
 Cases are numbered by order of appearance in the class case file (decisions log, 19 December 2026). The file labels only one case ("Case Study 7: Tess' Story", page 14); the index places Tess at number 7, which confirms the numbering. Page numbers are the printed page numbers. Unnamed narrators are cited by case number, e.g. (Case 12, 24, 2, 1).
 
-Boundaries to note: Cases 14 and 15 and Cases 22 and 23 may share an author (similar style), but each is a separate narrative with its own opening, so each is counted as a case; counting them separately gives the 40 cases the file states.
+Boundaries to note: Cases 14 and 15 may share an author (similar style), but each is a separate narrative with its own opening, so each is counted as a case. Cases 22 and 23 are two different cases (confirmed by the lecturer, 22 December 2026; an earlier version of this note said they might share an author). Counting them separately gives the 40 cases the file states.
 
 | Case | Pages | Narrator (citation name) |
 |---|---|---|
