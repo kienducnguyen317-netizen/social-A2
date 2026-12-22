@@ -31,4 +31,4 @@ Every draft and every refine step is saved here, so each change can be traced, c
 | v1 | 21 Dec 2026 | first-draft | ~6,650 | `A2_notes.md` v1 section; `output/A2_draft_v1-formatted.docx` |
 | v2 | 22 Dec 2026 | Results rewrite (author request) | 7,901 | `A2_notes.md` v2 section; `A2_cite_audit_v2.md`; `A2_refine_c1_critique.md`; `output/A2_draft_v2-formatted.docx` |
 | v3 | 22 Dec 2026 | refine cycle 1 (F1 to F36) | 8,312 | `A2_refine_c1_stage2.md`; `A2_refine_c2_critique.md` (S1 on v3) |
-| v4 | 22 Dec 2026 | refine cycle 2 (G1 to G13) | 8,718 | `A2_refine_c2_stage2.md`; `A2_refine_c3_critique.md` (S2 on v4) |
+| v4 | 22 Dec 2026 | refine cycle 2 (G1 to G13) | 8,741 | `A2_refine_c2_stage2.md`; `A2_refine_c3_critique.md` (S2 on v4) |

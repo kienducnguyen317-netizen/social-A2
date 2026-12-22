@@ -88,3 +88,11 @@ Stuart, S. R., Tansey, L., & Quayle, E. (2017). What we talk about when we talk 
   3. *Strength of the current data:* the study analyses the published first-person writing that Stuart et al. (2017, p. 302) identify as a gap.
   4. *Support:* medication and professional input valued by participants (p. 300) matches Category B.
 - **Evaluation:** peer-reviewed systematic synthesis with quality appraisal; 9 years old (within the 10-year ceiling); small (12 studies) and coded mainly by one author; directly comparable because it tests CHIME against participants' own accounts.
+
+## Noble and Heale (2019): publisher PDF supplied by the author, read in full 22 December 2026
+Not saved in the repository: the article is marked "No commercial re-use" and the repository is public. Page numbers are the printed ones.
+- p. 67: triangulation increases the credibility and validity of findings; combining theories, methods or observers helps overcome the bias of a single method or observer.
+- p. 67: it can confirm a hypothesis when one set of findings supports another, and can refute one when a second dataset contradicts it; methods that lead to the same results give more confidence in the findings.
+- p. 67: four types (after Denzin): data (including time, space and people), investigator, theory, and methodological (several data collection methods).
+- p. 67: mixing qualitative and quantitative methods is a form of triangulation that offsets the weaknesses of single methods (Example 2).
+- p. 68: limits: more complex and time-consuming; findings from two sources may conflict; it does not always correct problems in the chosen method; its value may be overestimated.

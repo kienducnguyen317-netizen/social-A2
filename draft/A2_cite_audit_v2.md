@@ -100,3 +100,6 @@ None that must be sourced. Line 20, "The two can occur separately", is supported
 2. Soften or trim A5 to A9; correct pages A11 to A13.
 3. Remove the "status extract", "cite-audit" and E1/E2 markers, which are now resolved. Keep the markers for the Canvas URL, school name, date and exclusion criteria.
 4. Replace the QPR-15 marker with the response format above; the author chooses the self-stigma or self-esteem scale.
+
+## Update, 22 December 2026: A10 closed
+The author supplied Noble and Heale (2019). Both citations are **VERIFIED** on p. 67: the purpose of triangulation, and data and methodological triangulation. In v4 the definition now says "data, methods or observers", p. 67 is cited, and the claim that agreement raises confidence is cited to the same page. **Updated totals: 36 verified, 7 partial (all corrected in v3), 0 locked.**

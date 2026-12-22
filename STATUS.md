@@ -12,15 +12,15 @@ As at 22 December 2026. Due [TO FILL: due date and time as posted on Canvas].
 | Coding | All 40 cases open-coded in random order (File 1); axial coding, mind map and selective coding drafted; saturation at read 23 (Case 40; revised 21 Dec) |
 | Core category | Locked 20 Dec: "Finding oneself again" (CLAUDE.md, File 1 section 5) |
 | Research | Intro/Method filed 19 Dec (`docs/A2_research_return.md`, status extract); all 5 fetch-list items retrieved and read (20 Dec); Discussion research filed 20 Dec (research return, Section 4) |
-| Draft | v4, 22 Dec (`draft/A2_draft_v4.md`, 8,718 counted words; refine cycle 2 applied; all 40 cases quoted, 92 references). No Word build of v4 |
-| Cite-audit | v2 audited 22 Dec: 34 of 43 source citations verified, 7 partial, 2 locked; 2 case quotes misread, 6 with context to correct |
+| Draft | v4, 22 Dec (`draft/A2_draft_v4.md`, 8,741 counted words; refine cycle 2 applied; all 40 cases quoted, 92 references). No Word build of v4 |
+| Cite-audit | v2 audited 22 Dec: 36 of 43 source citations verified, 7 partial (corrected in v3), 0 locked; 2 case quotes misread, 6 with context to correct |
 | Refine Phase A | Cycles 1 and 2 applied. Cycle 3 critique of v4 written (`draft/A2_refine_c3_critique.md`, S2, 11 findings); waiting for the author's response |
 | Word file | Formatted draft builds only; no submission build |
 
 ## Author to do now
-0. The GitHub repository is public, although `SETUP.md` step 2 says it must be private. Supply Noble & Heale (2019), fetch list item 11.
-1. Due date and submission attempts (Canvas); case-file Canvas URL (to be confirmed later; placeholder in plan).
-2. Confirm the AI-assistance sentence in the Procedure of v4 and check the Canvas AI policy.
+0. The GitHub repository is public, although `SETUP.md` step 2 says it must be private.
+1. The author completes these without reminders (22 Dec): the AI-assistance sentence and Canvas AI policy, the Canvas URL, school name and submission date. Their markers stay in the draft until then.
+2. Due date and submission attempts (Canvas).
 3. Ask the tutor: two-file or five-file evidence folder; that no participation code is needed.
 
 ## Next session (start here)

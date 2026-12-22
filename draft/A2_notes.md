@@ -4,9 +4,9 @@ One file for the whole drafting history. The detailed records (cite-audits, crit
 
 ## Current state
 
-- **Current version:** v4 (refine cycle 2 applied, 22 Dec 2026), 8,718 counted words (limit 2,000).
+- **Current version:** v4 (refine cycle 2 applied, 22 Dec 2026), 8,741 counted words (limit 2,000).
 - **Stage:** refine Phase A, cycle 3 critique of v4 written (`draft/A2_refine_c3_critique.md`). **Next:** the author's response, then v5.
-- **Waiting on the author:** response to H1 to H11; AI-assistance sentence and Canvas AI policy; Noble and Heale (2019) pages; Canvas URL; school name; date.
+- **Waiting on the author:** response to H1 to H11. The author is completing the AI-assistance sentence, Canvas URL, school name and date without reminders.
 
 ---
 
@@ -26,10 +26,11 @@ Draft `draft/A2_draft_vN.md`. Records: <cite-audit / critique / stage 2 / trim f
 
 ## v4: refine cycle 2 applied (22 December 2026)
 
-Draft `draft/A2_draft_v4.md`; record `draft/A2_refine_c2_stage2.md`. Counted words: 8,718.
+Draft `draft/A2_draft_v4.md`; record `draft/A2_refine_c2_stage2.md`. Counted words: 8,741.
 
 - Results: links for Cases 1, 20 and 24 limited to the passages; unfinished cases matched to the definition.
 - Discussion: what the core category would not fit; method difference from Stuart et al.; implications softened; evidence for peer support and supported employment evaluated; what the survey can and cannot test; limit on transfer.
+- Minor edit, 22 Dec: Noble and Heale (2019) checked against the author's PDF; p. 67 cited three times in the mixed-methods paragraph.
 - Cycle 3 critique (S2, Logic): `draft/A2_refine_c3_critique.md`, 11 findings, waiting for the author.
 
 ## v3: refine cycle 1 applied (22 December 2026)
