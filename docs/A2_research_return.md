@@ -8,6 +8,7 @@ Scope: Introduction and Method only (research map S1, S2). No recovery factors, 
 | Date | Version | Change |
 |---|---|---|
 | 19 Dec 2026 | v1 | S1.Q1-Q7, S2.Q1-Q4 filed from Research mode; lean set selected; paywalled items to fetch list |
+| 22 Dec 2026 | v2.3 | Cite-audit read the full text of ABS (2023), Busetto et al., Conneely et al., Hansson et al., Leamy et al., Williams et al. and Wood & Alsawy; "extract" labels below for these are superseded by `draft/A2_cite_audit_v2.md`, which also corrects the Conneely, Wood & Alsawy and Hansson summaries |
 | 20 Dec 2026 | v2.2 | AHMAC (2013) and Slade et al. (2014) retrieved and read in full (after coding was complete); definition pages verified; Discussion leads recorded (CHIME identity, Andresen identity process, STORI and RAS measures) |
 | 20 Dec 2026 | v2.1 | Leedy & Ormrod (2005) edition confirmed from the title page: 8th edition; book, no DOI; chapter 7 "Qualitative Research" starts p. 133 |
 | 20 Dec 2026 | v2 | DSM-5-TR p. 14 verified; Guest et al. (2006), Braun & Clarke (2021), Azungah (2018), Ruggiano & Perry (2019) retrieved and read in full: status **retrieved**; notes in `sources/fetched_sources_notes.md`; saturation and limitation wording revised |

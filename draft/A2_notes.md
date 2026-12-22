@@ -4,8 +4,8 @@ One file for the whole drafting history. The detailed records (cite-audits, crit
 
 ## Current state
 
-- **Current version:** v2 (Results rewritten case by case, 22 Dec 2026), 7,901 counted words (limit 2,000).
-- **Stage:** first-draft done. **Next:** cite-audit of v1.
+- **Current version:** v2 (Results rewritten case by case, 22 Dec 2026), 7,945 counted words (limit 2,000).
+- **Stage:** cite-audit of v2 done (`draft/A2_cite_audit_v2.md`). **Next:** refine Phase A.
 - **Waiting on the author:** Canvas URL; school name for the title page; decision on the case file's "exclusion criteria" note (open item 1); AI-use declaration check.
 
 ---
@@ -41,6 +41,9 @@ Total 7,901 (about 3.95 times the limit, above the 3.5 times soft ceiling): Resu
 
 ### Open items carried forward
 As v1.
+
+### Cite-audit (22 December 2026)
+Record: `draft/A2_cite_audit_v2.md`. 43 source citations: 34 verified, 7 partial, 2 locked. 110 case references exact; two quotes misread (Case 9, Vinny) and six with wrong or incomplete context. Draft text not changed.
 
 ### Minor edits made in this version
 - 22 Dec (author approved): removed "first-person" and "published by their authors" (not true of every case: Case 39 is written about Paul; publication not stated in the case file). Title now "Finding Oneself Again: A Grounded Theory Study of Recovery From Mental Illness"; Abstract "written recovery narratives from a class case set"; Participants describes most as self-written, some written about the person, and psychosis/schizophrenia as a commonality found on reading, not a criterion (FAQ); Conneely contrast, Stuart gap sentence, limitation (a), future-research sample and conclusion reworded to "pre-existing written accounts prepared for readers".

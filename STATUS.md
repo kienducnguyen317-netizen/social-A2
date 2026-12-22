@@ -13,11 +13,13 @@ As at 22 December 2026. Due [TO FILL: due date and time as posted on Canvas].
 | Core category | Locked 20 Dec: "Finding oneself again" (CLAUDE.md, File 1 section 5) |
 | Research | Intro/Method filed 19 Dec (`docs/A2_research_return.md`, status extract); all 5 fetch-list items retrieved and read (20 Dec); Discussion research filed 20 Dec (research return, Section 4) |
 | Draft | v2, 22 Dec (`draft/A2_draft_v2.md`, 7,945 counted words; Results case by case, [Name, page, paragraph, line]; written-narrative wording fixed); build `output/A2_draft_v2-formatted.docx` |
+| Cite-audit | v2 audited 22 Dec: 34 of 43 source citations verified, 7 partial, 2 locked; 2 case quotes misread, 6 with context to correct |
 | Word file | Not built |
 
 ## Author to do now
+0. The GitHub repository is public, although `SETUP.md` step 2 says it must be private. Supply Noble & Heale (2019), fetch list item 11.
 1. Due date and submission attempts (Canvas); case-file Canvas URL (to be confirmed later; placeholder in plan).
 3. Ask the tutor: two-file or five-file evidence folder; that no participation code is needed.
 
 ## Next session (start here)
-Work moved to Claude Code: read `docs/HANDOFF.md` first. Next stage: cite-audit of v2. Open items in `docs/HANDOFF.md`.
+Cite-audit of v2 is done: `draft/A2_cite_audit_v2.md`. Next stage: refine Phase A, starting with items A1 to A4 and C1 to C7. Other open items in `docs/HANDOFF.md`.
