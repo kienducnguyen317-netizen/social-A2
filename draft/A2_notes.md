@@ -4,9 +4,9 @@ One file for the whole drafting history. The detailed records (cite-audits, crit
 
 ## Current state
 
-- **Current version:** v10 (refine cycle 8 applied, 22 Dec 2026), 9,188 counted words (limit 2,000).
-- **Stage:** refine Phase A, final recheck of v10 written (`draft/A2_refine_c9_critique.md`). **Next:** the author's response, then Phase B when the author says so.
-- **Waiting on the author:** response to P1 to P4, and the go-ahead for the trim. The author is completing the AI-assistance sentence, Canvas URL, school name and date without reminders.
+- **Current version:** v11 (trimmed, 22 Dec 2026), 1,986 counted words (limit 2,000).
+- **Stage:** Phase B done to the compliance check (`draft/A2_refine_v11_trim.md`). **Next:** the author's review, then the Word build.
+- **Waiting on the author:** review of v11. The author is completing the AI-assistance sentence, Canvas URL, school name and date without reminders.
 
 ---
 
@@ -24,13 +24,21 @@ Draft `draft/A2_draft_vN.md`. Records: <cite-audit / critique / stage 2 / trim f
 ### Minor edits made in this version (one line per round)
 -->
 
+## v11: trimmed to the word limit (22 December 2026)
+
+Draft `draft/A2_draft_v11.md`; record `draft/A2_refine_v11_trim.md`. Counted words: 1,986.
+
+- 18 cases quoted; all 40 stated as analysed.
+- Mixed-methods element kept in full; what was cut is listed in the record.
+- Compliance check passed except the author's own markers and the Word build.
+
 ## v10: refine cycle 8 applied (22 December 2026)
 
 Draft `draft/A2_draft_v10.md`; record `draft/A2_refine_c8_stage2.md`. Counted words: 9,188.
 
 - Past tense for statements about this study; more varied links between quotes and the core category; long sentences split; plain wording.
 - Corrected: Case 23 no longer described as having hidden the illness (that is Case 22).
-- Final recheck (S5, S4, S1): `draft/A2_refine_c9_critique.md`, 4 findings awaiting the author.
+- Final recheck (S5, S4, S1): `draft/A2_refine_c9_critique.md`, 4 findings, applied in v10 before the trim (now 9,284 words).
 
 ## v9: refine cycle 7 applied (22 December 2026)
 
