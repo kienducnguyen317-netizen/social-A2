@@ -4,9 +4,9 @@ One file for the whole drafting history. The detailed records (cite-audits, crit
 
 ## Current state
 
-- **Current version:** v3 (refine cycle 1 applied, 22 Dec 2026), 8,312 counted words (limit 2,000).
-- **Stage:** refine Phase A, cycle 2 critique of v3 written (`draft/A2_refine_c2_critique.md`). **Next:** the author's response, then v4.
-- **Waiting on the author:** response to G1 to G13; AI-assistance sentence and Canvas AI policy; Noble and Heale (2019) pages; Canvas URL; school name; date.
+- **Current version:** v4 (refine cycle 2 applied, 22 Dec 2026), 8,718 counted words (limit 2,000).
+- **Stage:** refine Phase A, cycle 3 critique of v4 written (`draft/A2_refine_c3_critique.md`). **Next:** the author's response, then v5.
+- **Waiting on the author:** response to H1 to H11; AI-assistance sentence and Canvas AI policy; Noble and Heale (2019) pages; Canvas URL; school name; date.
 
 ---
 
@@ -24,6 +24,14 @@ Draft `draft/A2_draft_vN.md`. Records: <cite-audit / critique / stage 2 / trim f
 ### Minor edits made in this version (one line per round)
 -->
 
+## v4: refine cycle 2 applied (22 December 2026)
+
+Draft `draft/A2_draft_v4.md`; record `draft/A2_refine_c2_stage2.md`. Counted words: 8,718.
+
+- Results: links for Cases 1, 20 and 24 limited to the passages; unfinished cases matched to the definition.
+- Discussion: what the core category would not fit; method difference from Stuart et al.; implications softened; evidence for peer support and supported employment evaluated; what the survey can and cannot test; limit on transfer.
+- Cycle 3 critique (S2, Logic): `draft/A2_refine_c3_critique.md`, 11 findings, waiting for the author.
+
 ## v3: refine cycle 1 applied (22 December 2026)
 
 Draft `draft/A2_draft_v3.md`; record `draft/A2_refine_c1_stage2.md`. Counted words: 8,312.
@@ -31,7 +39,7 @@ Draft `draft/A2_draft_v3.md`; record `draft/A2_refine_c1_stage2.md`. Counted wor
 - Results rewritten around one linked quote at a time: 92 case references (v2 had 110), all 40 cases kept; past tense; inductive path follows the dated memos.
 - Method now states how quotes were used, the AI assistance, the order of coding and literature, and possible shared authorship.
 - Discussion: Conneely and Wood and Alsawy comparisons corrected; follow-up study names the QPR-15 format and the Rosenberg Self-Esteem Scale.
-- Cycle 2 critique (S1, Argument): `draft/A2_refine_c2_critique.md`, 13 findings, waiting for the author.
+- Cycle 2 critique (S1, Argument): `draft/A2_refine_c2_critique.md`, 13 findings, all approved and applied in v4.
 - Open: AI sentence and policy, Noble and Heale pages, Canvas URL, school name, date.
 
 ## v2: Results rewritten case by case (22 December 2026)
