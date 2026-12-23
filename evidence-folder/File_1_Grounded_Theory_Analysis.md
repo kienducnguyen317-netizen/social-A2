@@ -71,14 +71,14 @@ Two to three key pieces of text were copied from each case. The relevant words a
 |  | "**I felt like a free man, reborn** and eager to live" [21, 2, 7] | Meditation and affirmations ended 25 years of medication | Self-directed recovery |
 | **Lolly** (27) | "**With the family support that I had**, I was not close to being homeless" [64, 5, 1] | Father, uncle and sister housed her | Family support |
 |  | "**I have good insight to my illness and I have always followed my prescribed regimen**" [66, 7, 2] | Self-management through medication | Self-management |
-|  | "**It is an elaborate secret** that I refer to when necessary only as "sick"" [67, 1, 2] | Illness kept apart from her present self | Keeping illness outside the self |
+|  | "**It is an elaborate secret** that I refer to when necessary only as 'sick'" [67, 1, 2] | Illness kept apart from her present self | Keeping illness outside the self |
 | **Vincent** (9) | "you stood up for **my right to call myself non-schizophrenic**" [15, 1, 1] | Claims an identity beyond the diagnosis | Keeping illness outside the self |
-|  | "both call me **the "Health and Wellness Guru"** there" [15, 1, 3] | Valued role in his clubhouse | Valued identity |
+|  | "both call me **the 'Health and Wellness Guru'** there" [15, 1, 3] | Valued role in his clubhouse | Valued identity |
 | **Joshua** (10) | "I think I may be schizophrenic, but **I know I'm not mentally ill**" [16, 1, 2] | Separates self from the illness label | Keeping illness outside the self |
 |  | "**This, I need to change.**" [16, 2, 10] | Wants to change feeling numb inside | Wanting change |
 | **Angel** (14) | "after much pressure from **my devoted family**" [25, 6, 1] | Family advocated for her against the psychiatrist | Family support; not being heard |
 |  | "**I have a certain strength and confidence that I didn't have before**" [26, 2, 2] | Ordeal left her stronger | Confidence |
-|  | "some of whom may think I am a "mental-case"... **I simply can't concern myself with these things**" [26, 2, 4] | Refuses to let others' labels define her | Keeping illness outside the self |
+|  | "some of whom may think I am a 'mental-case'... **I simply can't concern myself with these things**" [26, 2, 4] | Refuses to let others' labels define her | Keeping illness outside the self |
 
 **Pattern so far:** There are two forms. Some people accept the illness as part of themselves, and others keep it outside. The working idea was widened to fit both.
 
@@ -102,18 +102,18 @@ Two to three key pieces of text were copied from each case. The relevant words a
 | **Carolyn** (20) | "compared to what it was, and **the doctors' prognoses** of what it would become, I have been blessed" [42, 1, 4] | Recovered beyond predictions | Resisting imposed hopelessness |
 |  | "**I also lost my independence**, which for a while seemed the biggest loss of all" [46, 2, 12] | Independence central to her sense of self | Loss of self |
 |  | "**The combination of the two turned my life around**" [46, 3, 8] | New psychiatrist and therapist | Relational care |
-| **Lia** (18) | "an opportunity for me, as an adult, **to reconstruct myself**" [39, 1, 1] | Psychotherapy as rebuilding the self | Rebuilding self |
+| **Lia** (18) | "opportunity for me, as an adult, **to reconstruct myself**" [39, 1, 1] | Psychotherapy as rebuilding the self | Rebuilding self |
 |  | "In this way **I finally learned to love myself**" [39, 1, 4] | Therapy ended in accepting herself | Self-acceptance |
 |  | "**I feel as if I have become a fighter**" [39, 8, 5] | New, stronger self | Growth |
 | **Tammy** (30) | "**I have an awesome, supportive family** who means the world to me" [70, 4, 1] | "I would not be at this point... without them" | Family support |
 |  | "**I have turned my negative experiences around to help others**" [70, 4, 8] | Experience as a resource | Using experience to help others |
 |  | "**Recovery to me means that you are living the best life possible with meaning and purpose**" [71, 4, 1] | Her own definition; symptoms continue | Meaning and purpose |
-| **Jimmy** (15) | "**"Schizophrenia" has taught me a very precious lesson in life**" [30, 11, 1] | Illness as a source of wisdom | Meaning-making |
-|  | "**I've fully recovered from the so-called incurable** "paranoid schizophrenia"" [31, 8, 2] | Recovered against the "incurable" label | Resisting imposed hopelessness |
+| **Jimmy** (15) | "**'Schizophrenia' has taught me a very precious lesson in life**" [30, 11, 1] | Illness as a source of wisdom | Meaning-making |
+|  | "**I've fully recovered from the so-called incurable** 'paranoid schizophrenia'" [31, 8, 2] | Recovered against the "incurable" label | Resisting imposed hopelessness |
 |  | "**Nobody seemed to believe what I said**" [29, 4, 1] | Others dismissed his account | Not being heard |
 | **Gerard** (6) | "**I was told I would never recover**" [13, 1, 2] | Professionals' verdict | Imposed hopelessness |
 |  | "I **make up my own rules to suit myself**" [13, 4, 2] | Living on his own terms | Self-directed recovery |
-|  | "**I am a "schizophrenic," latitudinarian INTJ and this equates to I am free**" [13, 6, 1] | Illness one part of a self he defines | Self-acceptance; valued identity |
+|  | "**I am a 'schizophrenic,' latitudinarian INTJ and this equates to I am free**" [13, 6, 1] | Illness one part of a self he defines | Self-acceptance; valued identity |
 | **Gina** (16) | "fused together into **a wonderfully balanced person whose strength still astounds me**" [33, 3, 9] | Integration into one self | Rebuilding self |
 |  | "**I have accepted that my world is not the same as everybody's**, but whose is" [33, 4, 3] | Acceptance of her experiences | Self-acceptance |
 | **Lindsay** (37) | "**there was no talk of Recovery and life after diagnosis**" [86, 1, 2] | Fear of side effects kept her away from services | Hiding from services; imposed hopelessness |
