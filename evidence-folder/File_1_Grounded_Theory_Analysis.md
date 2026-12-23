@@ -141,6 +141,32 @@ Two to three key pieces of text were copied from each case. The relevant words a
 
 **Pattern:** The cases read after Stuart repeated codes that were already there, so data saturation was reached.
 
+### Data saturation
+
+Data saturation is the point where new cases stop adding new codes. To judge it, each case was checked for codes that had not appeared before.
+
+| Cases read | Main codes that appeared for the first time |
+|---|---|
+| Garry to Tess | Support network; finding the right medication; rejecting the label; rebuilding roles; not being heard; resisting imposed hopelessness; choosing recovery; taking charge; meaning-making; growth |
+| Toni to Johnny Cook | Confidence through achievement; using experience to help others; self-acceptance; stigma |
+| Jo to Lori | Hope from others; persistence; being trusted; hiding symptoms |
+| Pawel to Angel | Keeping the illness outside the self; regaining self; wanting change |
+| Randy S to Stuart | Understanding the illness |
+| Janice Jordan to Ingrid | None |
+
+New codes became fewer as reading went on. Stuart gave the last one. The 15 cases read after him were still coded in full, to check that nothing had been missed.
+
+Some of those later cases have labels that look new. They were compared with the earlier codes and describe the same thing in different words:
+
+| Later label | Earlier code it repeats |
+|---|---|
+| Accepting the illness (Janice Jordan, Larry, Hick) | Self-acceptance |
+| Loss of self (Carolyn, Lindsay, Ingrid) | The other side of regaining self (Lolly [66, 2, 3]; Angel [26, 1, 5]) |
+| Rebuilding self (Lia, Gina) | Regaining self |
+| Meaning and purpose (Tammy) | Meaning-making |
+| Hiding from services (Lindsay) | Hiding symptoms |
+| Being involved, or not involved, in decisions (Lindsay, Ingrid) | Being trusted; not being heard (Clive) |
+| Identity beyond the illness (Teddy) | Keeping the illness outside the self |
 
 ## 2. Axial coding
 
@@ -153,20 +179,80 @@ Open codes from across the cases were compared and grouped into four categories.
 | **3. Taking charge** | Choosing recovery (Patricia); own pace (Tess); taking charge of treatment (Richard, Clive); self-directed recovery (Reece) | The decisions differ, but the person makes them |
 | **4. A valued identity** | Rebuilding roles (Garry); confidence through achievement (Johnny Cook); self-acceptance (Lori, Janice Jordan); keeping the illness outside the self (Lolly, Vincent) | Each describes who the person has become, beyond being a patient |
 
-**How the categories connect:** The self is lost to the illness and to others' views (1). Outside support makes change possible (2). The person then takes charge (3) and builds a valued identity (4). When support or choice is missing, as for Ingrid under a treatment order, the process is held back.
+### How the categories fit into a storyline
+
+1. **The beginning: losing the self.** The illness changes how people see themselves, and other people add to it. Patricia was told she was hopeless [74, 3, 1]. Lori was too afraid to tell anyone about her voices [51, 2, 1]. Teddy could not accept the "role or identity" that came with his diagnosis [49, 3, 2]. The person becomes "the patient", and their own view of who they are is lost.
+2. **What makes change possible: conditions for change.** Something from outside opens a way forward. For Toni it was a medication that worked [78, 6, 1]. For Lori it was parents who never gave up hope [51, 2, 10]. For Julie it was a psychiatrist who treated her "like a human being" [59, 5, 6]. These supports answer what was lost: hope replaces hopelessness, and being treated as a person replaces being treated as a case.
+3. **The turning point: taking charge.** Support alone does not finish the story. The person starts to decide for themselves. Patricia chose recovery [74, 3, 4], Tess set her own pace [14, 3, 3] and Richard decided to stay on medication [80, 9, 3]. A few people, such as Tess, reached this point without professional help.
+4. **Where it leads: a valued identity.** By making decisions and acting on them, people build a self they can value. Johnny Cook felt pride in his work [58, 9, 2]. Janice Jordan is a person with schizophrenia and also a college graduate [9, 2, 1]. Lolly and Vincent built a self that keeps the illness outside it [67, 1, 2]; [15, 1, 1].
+
+**When the story stops or slows.** The order is not always smooth. Ingrid found the right medication [87, 3, 1], but under a treatment order she felt she had no choice [87, 3, 3]. She has a condition for change but cannot fully take charge, so her recovery is still unfinished. This shows that the categories depend on each other.
+
+**The storyline in one case: Toni**
+
+| Category | What happened to Toni |
+|---|---|
+| 1. Losing the self | Lost school friends and "was afraid of being called crazy or a nut" [78, 5, 4] |
+| 2. Conditions for change | "My recovery didn't begin until I was stabilized" on a new medication [78, 6, 1] |
+| 3. Taking charge | Went back to study [78, 7, 2]; "I have to take charge of my illness" [79, 3, 4] |
+| 4. A valued identity | Gained confidence from passing a course [78, 7, 10] and was hired as a peer support counsellor [79, 2, 1] |
 
 ## 3. Selective coding
 
 **Core category: Finding oneself again**
 
-How the final core code was identified:
+Selective coding looked for the one idea that joins all four categories and answers the question.
 
-1. **Looking for what joined the four categories.** Categories 1 and 4 are both about the self: first lost, then found. Categories 2 and 3 explain how people moved from one to the other.
-2. **Testing other options.** Support and medication were common, but they could not be the core. Tess and Reece recovered without medication, and Toni said medication came before recovery began.
-3. **First version.** After Lori, the working idea was "reclaiming a valued identity beyond the illness".
-4. **Broadening it.** Lolly kept her illness "an elaborate secret" [67, 1, 2] and Vincent called himself "non-schizophrenic" [15, 1, 1]. They did not accept the illness as part of themselves, so the idea was widened to include people who keep it outside the self.
-5. **Final name.** "Finding oneself again" was chosen because it is short and covers both forms.
-6. **Checking it.** Stuart gave the last new code, *understanding the illness* [89, 8, 2]. The cases read after him added no new codes and fitted the core category, so data saturation was reached.
+### Step 1: Asking what each category says about recovery
+
+| Category | What it says about the self |
+|---|---|
+| 1. Losing the self | The self is taken over by the illness and by other people's views |
+| 2. Conditions for change | Other people and treatment give the person a chance to get it back |
+| 3. Taking charge | The person acts as themselves again, by making their own decisions |
+| 4. A valued identity | The person has a self they recognise and value |
+
+All four are about the self. Category 1 is where it is lost, category 4 is where it is found, and categories 2 and 3 explain how people move from one to the other.
+
+### Step 2: Testing other ideas for the core
+
+Other ideas also appeared often, so each was tested against the cases.
+
+| Idea | Why it could not be the core |
+|---|---|
+| Medication | Tess and Reece recovered without it [14, 2, 4]; [23, 1, 2]. Toni said it came before recovery began [78, 6, 1] |
+| Support from others | Tess and Patricia went through recovery largely alone [14, 2, 2]; [74, 3, 4]. Support explains how recovery became possible, not what it is |
+| Taking charge | Ingrid had little choice but was still recovering [87, 3, 3]. It explains how people changed, not what they changed into |
+| Having a role, such as a job | Roles mattered because of what they gave people: confidence, pride and a sense of who they were. The role was a way to a valued self |
+
+Each idea explains one part of the storyline. Only the self runs through all of it.
+
+### Step 3: Writing the first version
+
+After Lori, the working idea was "reclaiming a valued identity beyond the illness". It came from people such as Johnny Cook, Jo and Lori, who described themselves as more than a patient and accepted the illness as one part of who they are.
+
+### Step 4: Changing it when cases did not fit
+
+Lolly called her illness "an elaborate secret" [67, 1, 2]. Vincent claimed the right to call himself "non-schizophrenic" [15, 1, 1]. They had not accepted the illness as part of themselves, so the first version did not fit them. The cases were kept and the idea was widened to "reclaiming a self not defined by the illness". It now covered two forms:
+
+- the illness is one part of the self (Lori, Janice Jordan);
+- the illness is kept outside the self (Lolly, Vincent).
+
+In both forms, the person decides where the illness belongs.
+
+### Step 5: Choosing the final name
+
+The idea was renamed "Finding oneself again" because it is shorter and keeps the same meaning.
+
+- **Finding** shows that recovery is a process and that the person is active in it.
+- **Oneself** is what all four categories have in common.
+- **Again** means recognising and valuing oneself again. It does not always mean going back to the person before the illness. Lia, for example, felt she had "become a fighter" [39, 8, 6].
+
+### Step 6: Checking it against every case
+
+The core category was checked against all the cases, including the hardest ones. Larry put medication first [24, 5, 9], but he had also begun writing about his experiences [24, 3, 1]. Joshua was only starting to want change [16, 2, 10], and Ingrid still lacked a say [87, 3, 3]. They are at an earlier or limited point in the same storyline, so they fit without being left out.
+
+### Mind map
 
 ![](images/mind_map.png){width=11cm}
 

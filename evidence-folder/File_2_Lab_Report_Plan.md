@@ -114,7 +114,7 @@ No literature, theory or statistics in this section.
 #### Paragraph 8: Data saturation
 
 - **Main point:** Saturation was reached with Stuart.
-- **Evidence, source to be used:** Stuart [89, 8, 2]; selective coding (File 1).
+- **Evidence, source to be used:** Stuart [89, 8, 2]; data saturation (File 1).
 - **What the evidence says:** Stuart gave the last new code, *understanding the illness*. The cases read after him repeated codes that were already there.
 - **How this paragraph helps answer the question:** It shows that the answer rests on all the cases and that further reading had stopped changing the codes.
 
