@@ -16,7 +16,7 @@ Deliverables: Lab report (.docx, APA 7) and a coding evidence folder (grounded t
 - [x] Limitations do not mention sample size
 - [x] Discussion P5 present in full: Morgan (1998) cited for the mixed-methods design (Cell 4, quantitative follow-up); triangulation named and referenced (Noble & Heale, 2019); validated tool (QPR-15) named with how it tests the core category; both Morgan and Noble & Heale in the reference list
 - [x] APA 7 title page (bold title, no running head, no participation code); references on a new page; Australian spelling
-- [ ] Evidence folder: grounded theory analysis (done, for the author to review) and lab report plan (four bullets per paragraph; NOT YET WRITTEN); FAQ extras if required
+- [ ] Evidence folder: grounded theory analysis and lab report plan (four bullets per paragraph): both built in Word, 23 Dec 2026, for the author to review; FAQ extras if required
 - [x] Final version snapshotted in `draft/` and recorded in `draft/A2_notes.md`
 
 ## To do by hand

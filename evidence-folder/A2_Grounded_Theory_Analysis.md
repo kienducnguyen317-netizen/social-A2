@@ -7,6 +7,8 @@ Course: BESC1186 Social Psychology. Author: Vu Anh My (s4198378).
 ## 1. Case reading record
 
 ### 1.1 Case index
+**Note:** the class file's own case numbers and names are in section 1.1a. This first index is kept because the coding record uses its numbers.
+
 Cases are numbered by order of appearance in the class case file (decisions log, 19 December 2026). The file labels only one case ("Case Study 7: Tess' Story", page 14); the index places Tess at number 7, which confirms the numbering. Page numbers are the printed page numbers. Unnamed narrators are cited by case number, e.g. (Case 12, 24, 2, 1).
 
 Boundaries to note: Cases 14 and 15 may share an author (similar style), but each is a separate narrative with its own opening, so each is counted as a case. Cases 22 and 23 are two different cases (confirmed by the lecturer, 22 December 2026; an earlier version of this note said they might share an author). Counting them separately gives the 40 cases the file states.
@@ -168,7 +170,7 @@ Reading order: 3, 19, 31, 5, 7, 32, 1, 25, 39, 26, 24, 2, 27, 36, 22, 10, 28, 8,
 **Correction note (added 22 Dec 2026; the log and memos above are left as written).** The log marks reads 19 and 23 as "Few" and "No", and the memos after 25 to 40 cases place saturation at read 20. A later count of first appearances (21 Dec 2026, section 5) found two further new codes: "wanting change" at read 19 (Case 9) and "understanding the illness" at read 23 (Case 40, Stuart). The saturation point is therefore read 23, and it is saturation of codes, not theoretical saturation. One reading of a quote is also corrected: in Case 9, "This, I need to change" refers to the narrator's emotional numbness ("a callous covering my soul"), not to how she tells her story, so the wording in the read 19 row, and in Category D of section 3, should be read in that sense.
 
 ## 2. Open coding
-Per case read: key passages copied with the relevant words in **bold**, an annotation, and a code. Reference = Name (or Case), case number, page, paragraph on that page, first line of the quote within the paragraph. Paragraph and line numbers come from `output/tools/case_lines.py` (layout-based); check each against the PDF before it is quoted in the report. Batch 1 references were re-checked line by line on 19 Dec 2026 (three corrected).
+Per case read: key passages copied with the relevant words highlighted in bold, an annotation, and a code. Reference = Name (or Case), case number, page, paragraph on that page, first line of the quote within the paragraph. Paragraph and line numbers come from `output/tools/case_lines.py` (layout-based); check each against the PDF before it is quoted in the report. Batch 1 references were re-checked line by line on 19 Dec 2026 (three corrected).
 
 ### Read 1: Case 3 (pages 7-8)
 | Passage | Annotation | Code |
@@ -593,3 +595,26 @@ Across the 40 narratives, recovery was described less as the end of symptoms tha
 **Other factors placed in relation to the core category (for the Results' contextualising paragraph).** Medication, therapy, family support and spirituality appeared often, but narrators described them as enabling conditions, or as resources within the rebuilt identity, rather than as recovery itself.
 
 **Strongest illustrative quotes (shortlist for the Results; check each against the PDF before use).** Case 21, 49, 5, 1 ('am I a manic-depressive?' versus 'a man who suffers'); Janice Jordan, 4, 9, 2, 1 ("I am a person with schizophrenia. I am also a college graduate"); Case 24, 55, 3, 5 ("it is part of who I am"); Case 18, 39, 1, 1 ("to reconstruct myself"); Case 27, 59, 2, 5 ("I knew I could do better"); Tracey May, 31, 74, 3, 1 ("I was told I was hopeless"); Vinny, 8, 15, 1, 1 ("non-schizophrenic"); Case 32, 78, 6, 1 ("My recovery didn't begin until I was stabilized"); Tammy Lambert, 30, 71, 4, 1 (recovery as "meaning and purpose").
+
+**Quotes used in the final report (added 23 December 2026).** The report gives the name from the file heading and [page, paragraph, line]. Larry's quote was chosen while the report was being written; it comes from the same paragraph as his coded passages (section 2, read 33) and supports the same code.
+
+| Name | Quote | Reference | Open code | Category |
+|---|---|---|---|---|
+| Garry | "without the support of my loving wife, psychiatrist and medication I would not be where I am today" | [8, 3, 1] | Support network | B |
+| Patricia | "I chose recovery" | [74, 3, 4] | Choosing recovery | C |
+| Johnny Cook | "The pride and self - worth I feel is incredible" | [58, 9, 2] | Confidence through achievement | D |
+| Lori | "the Voices and Sights are a part of me" | [51, 4, 12] | Self-acceptance | D |
+| Pawel | "in no way could I accept the fact of my illness' presumed incurability" | [17, 9, 2] | Resisting imposed hopelessness | A |
+| Teddy | "I couldn't accept that role or identity" | [49, 3, 2] | Rejecting the label | A |
+| Clive | "There was no involvement in decision making" | [85, 1, 5] | Not being heard | A |
+| Toni | "My recovery didn't begin until I was stabilized on an atypical antipsychotic" | [78, 6, 1] | Finding the right medication | B |
+| Julie | "treats me like a human being" | [59, 5, 6] | Relational care | B |
+| Tess | "it takes as long as it takes" | [14, 3, 3] | Own pace / time | C |
+| Richard | "decided that I always will" | [80, 9, 3] | Taking charge | C |
+| Janice Jordan | "I am a person with schizophrenia. I am also a college graduate" | [9, 2, 1] | Self-acceptance; valued identity | D |
+| Lolly | "an elaborate secret" | [67, 1, 2] | Keeping illness outside the self | D |
+| Vincent | "right to call myself non-schizophrenic, at least to myself" | [15, 1, 1] | Keeping illness outside the self | D |
+| Larry | "true backbone of wellness" | [24, 5, 9] | Finding the right medication | B |
+| Reece | "coping with schizophrenia without meds is possible" | [23, 1, 2] | Self-directed recovery | C |
+| Ingrid | "I feel like I don't have a choice" | [87, 3, 3] | Not being involved in decisions | A |
+| Stuart | "The diagnosis was a relief" | [89, 8, 2] | Understanding the illness | None: the last new code, used for saturation |

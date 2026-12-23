@@ -5,7 +5,7 @@ One file for the whole drafting history. The detailed records (cite-audits, crit
 ## Current state
 
 - **Current version:** v13 (23 Dec 2026, corrected the same day), 1,960 counted words (limit 2,000).
-- **Stage:** refine finished. **Next:** the author completes the Word file; evidence-folder File 2.
+- **Stage:** refine finished. **Next:** the author completes the Word file and reviews evidence-folder Files 1 and 2.
 - **Waiting on the author:** review of v13. The author is completing the AI-assistance sentence, Canvas URL, school name and date without reminders.
 
 ---
