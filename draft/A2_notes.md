@@ -4,8 +4,8 @@ One file for the whole drafting history. The detailed records (cite-audits, crit
 
 ## Current state
 
-- **Current version:** v13 (23 Dec 2026, corrected the same day), 1,968 counted words (limit 2,000).
-- **Stage:** refine finished. **Next:** the author's review, then the Word build.
+- **Current version:** v13 (23 Dec 2026, corrected the same day), 1,960 counted words (limit 2,000).
+- **Stage:** refine finished. **Next:** the author completes the Word file; evidence-folder File 2.
 - **Waiting on the author:** review of v13. The author is completing the AI-assistance sentence, Canvas URL, school name and date without reminders.
 
 ---
@@ -28,7 +28,7 @@ Draft `draft/A2_draft_vN.md`. Records: <cite-audit / critique / stage 2 / trim f
 
 Draft `draft/A2_draft_v13.md`; record `draft/A2_refine_v13_changes.md`. Counted words: 1,976 (Abstract 134, Introduction 211, Method 245, Results 721, Discussion 665). Results rewritten around the narrators with codes in italics; quote format, source citations and reference list changed as the author asked. Open: the author's AI sentence (32 words spare).
 
-Minor edits (23 December 2026): narrators named as in the file's headings; Tess's paragraph number; "noted" for "suggested" in the Stuart et al. sentence. Then, at the author's request: 40 cases kept, Case 31 named Patricia, the four categories named in the Results opening (format of Kuek et al., 2024). Now 1,968 words. Audit: `draft/A2_cite_audit_v13.md`.
+Minor edits (23 December 2026): narrators named as in the file's headings; Tess's paragraph number; "noted" for "suggested" in the Stuart et al. sentence. Then, at the author's request: 40 cases kept, Case 31 named Patricia, the four categories named in the Results opening (format of Kuek et al., 2024). Built as `output/A2_lab_report_v13.docx`: 1,960 words (the Markdown counter reads 1,968 because it counts punctuation after italics). Audit: `draft/A2_cite_audit_v13.md`.
 
 ## v12: multi-strategy critique applied (22 December 2026)
 

@@ -1,6 +1,6 @@
 # v13: the author's review of v12 applied (23 December 2026)
 
-Draft `draft/A2_draft_v13.md` (1,968 counted words; 32 spare for the author's own AI sentence).
+Draft `draft/A2_draft_v13.md` (1,960 counted words; 40 spare for the author's own AI sentence).
 
 | Request | What was done |
 |---|---|

@@ -7,7 +7,7 @@ School of Science and Technology, RMIT University Vietnam [TO CONFIRM: school na
 BESC1186 Social Psychology
 Dr Rahul Sambaraju
 [TO FILL: submission date]
-Word count: [TO FILL after trim]
+Word count: 1,960 [TO CONFIRM: update after adding the AI sentence]
 
 ## Abstract
 

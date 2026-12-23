@@ -12,11 +12,11 @@ As at 23 December 2026. Due [TO FILL: due date and time as posted on Canvas].
 | Coding | All cases open-coded in random order (File 1); axial coding, mind map and selective coding drafted; saturation at Stuart (Case 40) |
 | Core category | Locked 20 Dec: "Finding oneself again" (CLAUDE.md, File 1 section 5) |
 | Research | Intro/Method filed 19 Dec (`docs/A2_research_return.md`, status extract); all 5 fetch-list items retrieved and read (20 Dec); Discussion research filed 20 Dec (research return, Section 4) |
-| Draft | v13, 23 Dec (`draft/A2_draft_v13.md`, 1,968 counted words of 2,000; 18 narrators quoted, 18 references). Corrected 23 Dec: case names; 40 cases kept. No Word build |
+| Draft | v13, 23 Dec (`draft/A2_draft_v13.md`, 1,960 counted words (in the .docx) of 2,000; 18 narrators quoted, 18 references). Corrected 23 Dec: case names; 40 cases kept |
 | Cite-audit | v2 audited 22 Dec: 36 of 43 source citations verified, 7 partial (corrected in v3), 0 locked; 2 case quotes misread, 6 with context to correct. v13 audited 23 Dec: 18 of 18 quotes correct (`draft/A2_cite_audit_v13.md`) |
 | Refine Phase A | Closed 22 Dec. All nine strategies run; P1 to P4 applied in v10 |
 | Refine Phase B | Done. v13 applies the author's review of v12 (`draft/A2_refine_v13_changes.md`) |
-| Word file | Formatted draft builds only; no submission build |
+| Word file | `output/A2_lab_report_v13.docx`, built 23 Dec, 11 pages. Four yellow markers and the AI sentence are left for the author. Once the author edits it, patch; do not rebuild |
 
 ## Author to do now
 0. The GitHub repository is public, although `SETUP.md` step 2 says it must be private.
@@ -25,4 +25,4 @@ As at 23 December 2026. Due [TO FILL: due date and time as posted on Canvas].
 3. Ask the tutor: two-file or five-file evidence folder; that no participation code is needed.
 
 ## Next session (start here)
-The author reviews v13. Build only when the author says so. Then the Word build (Stage 10 onwards in `docs/WORKFLOW.md`), with the word count confirmed in the .docx. Other open items in `docs/HANDOFF.md`.
+The author completes the Word file. Still to write: evidence-folder File 2 (lab report plan, research log, dated rough draft). Then the Word build (Stage 10 onwards in `docs/WORKFLOW.md`), with the word count confirmed in the .docx. Other open items in `docs/HANDOFF.md`.

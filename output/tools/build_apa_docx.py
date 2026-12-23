@@ -1,6 +1,6 @@
 """Build an APA 7 student-paper .docx (A4) from a draft Markdown file.
 
-Usage: python3 output/tools/build_apa_docx.py draft/A2_draft_vN.md output/<file>.docx [--draft]
+Usage: python3 output/tools/build_apa_docx.py draft/A2_draft_vN.md output/<file>.docx [--draft | --mark]
 
 Markdown conventions read:
 - First "# " heading = title (title page, and restated above the Introduction).
@@ -13,6 +13,7 @@ Markdown conventions read:
   are highlighted yellow with --draft.
 Layout: Times New Roman 12, double spacing, 1-inch margins, page number top right,
 first-line indent 0.5 inch (none in the Abstract), References on a new page with a 0.5 inch hanging indent.
+Straight quotation marks and apostrophes become curly. --mark highlights placeholders without the draft banner and footer.
 With --draft, "DRAFT - NOT FOR SUBMISSION" appears on the title page and in every footer.
 """
 import re
@@ -25,6 +26,7 @@ from docx.shared import Pt, Inches, Mm
 
 SRC, OUT = sys.argv[1], sys.argv[2]
 DRAFT = '--draft' in sys.argv
+MARK = DRAFT or '--mark' in sys.argv
 PH = re.compile(r'(\[(?:EVIDENCE NEEDED|TO CONFIRM|OPEN ITEM|Status|Cite-audit|TO FILL|Evidence log)[^\]]*\])')
 EMPH = re.compile(r'(\*[^*]+\*)')
 
@@ -66,14 +68,20 @@ if DRAFT:
     r.bold = True
 
 
+def curly(s):
+    s = re.sub(r'(^|[\s(\[*])"', r'\1“', s).replace('"', '”')
+    return re.sub(r"(^|[\s(\[“*])'", r'\1‘', s).replace("'", '’')
+
+
 def add_runs(p, text, bold=False):
+    text = curly(text)
     for part in PH.split(text):
         if not part:
             continue
         if PH.fullmatch(part):
             r = p.add_run(part)
             r.bold = bold
-            if DRAFT:
+            if MARK:
                 r.font.highlight_color = WD_COLOR_INDEX.YELLOW
             continue
         for seg in EMPH.split(part):
