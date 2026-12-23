@@ -6,11 +6,11 @@ As at 23 December 2026. Due [TO FILL: due date and time as posted on Canvas].
 |---|---|
 | Brief, rubric, FAQs, evidence-folder brief | In `brief/` with .txt extracts; rules in CLAUDE.md; conflicts in `docs/decisions_log.md` |
 | Exemplars | `brief/exemplars/`: Example 1 (domestic violence), Example 2 (homelessness), author's A1 |
-| Case data | `data/cases/A2_case_material_2026.pdf` (90 pages, reported as 40 cases; index in File 1, section 1.1a) + text extract |
+| Case data | `data/cases/A2_case_material_2026.pdf` (90 pages, reported as 40 cases; index in `docs/A2_full_coding_record.md`, section 1.1a) + text extract |
 | Sources in hand | Leedy & Ormrod (2005, OCR extract), Morgan (1998, OCR extract) in `sources/` |
 | Plan | v2 revised 21 Dec after the exemplar review (R31; genre model in plan Section 9); all 26 basic questions answered |
-| Coding | All cases open-coded in random order (File 1); axial coding, mind map and selective coding drafted; saturation at Stuart (Case 40) |
-| Core category | Locked 20 Dec: "Finding oneself again" (CLAUDE.md, File 1 section 5) |
+| Coding | All cases open-coded in random order (`docs/A2_full_coding_record.md`; short version for submission in evidence-folder File 1); axial coding, mind map and selective coding drafted; saturation at Stuart (Case 40) |
+| Core category | Locked 20 Dec: "Finding oneself again" (CLAUDE.md, full coding record section 5) |
 | Research | Intro/Method filed 19 Dec (`docs/A2_research_return.md`, status extract); all 5 fetch-list items retrieved and read (20 Dec); Discussion research filed 20 Dec (research return, Section 4) |
 | Draft | v13, 23 Dec (`draft/A2_draft_v13.md`, 1,960 counted words (in the .docx) of 2,000; 18 narrators quoted, 18 references). Corrected 23 Dec: case names; 40 cases kept |
 | Cite-audit | v2 audited 22 Dec: 36 of 43 source citations verified, 7 partial (corrected in v3), 0 locked; 2 case quotes misread, 6 with context to correct. v13 audited 23 Dec: 18 of 18 quotes correct (`draft/A2_cite_audit_v13.md`) |

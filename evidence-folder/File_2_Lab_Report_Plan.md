@@ -1,4 +1,4 @@
-# A2 Lab Report Plan (Evidence folder, File 2)
+# File 2: Lab Report Plan
 
 **Contents:** 1. Paragraph plan (Introduction, Results, Discussion) · 2. Research log · 3. Rough draft (dated)
 
@@ -48,7 +48,7 @@ No literature, theory or statistics in this section.
 #### Paragraph 1: The core category
 
 - **Main point:** The cases produced one core category, "Finding oneself again", formed by four categories.
-- **Evidence, source to be used:** Selective coding (File 1, section 5).
+- **Evidence, source to be used:** Selective coding (File 1).
 - **What the evidence says:** People described coming to recognise and value themselves again, as a person with roles, worth and a say in their own life, not only as a patient.
 - **How this paragraph helps answer the question:** It gives the answer first. It also says that cases were selected at random, with no inclusion or exclusion criteria.
 
@@ -114,7 +114,7 @@ No literature, theory or statistics in this section.
 #### Paragraph 8: Data saturation
 
 - **Main point:** Saturation was reached with Stuart.
-- **Evidence, source to be used:** Stuart [89, 8, 2]; reading log (File 1, section 1.3).
+- **Evidence, source to be used:** Stuart [89, 8, 2]; selective coding (File 1).
 - **What the evidence says:** Stuart gave the last new code, *understanding the illness*. The cases read after him repeated codes that were already there.
 - **How this paragraph helps answer the question:** It shows that the answer rests on all the cases and that further reading had stopped changing the codes.
 

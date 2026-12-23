@@ -1,0 +1,132 @@
+BESC1186 Assignment 2.2. Qualitative Lab Report
+----
+Criteria
+Ratings
+Points
+----
+Abstract
+HD
+Clearly and concisely addresses every required elements: problem statement, aim, participants/sample/procedure, results, discussion, and implications (including links to prior research and to intervention/prevention, limitations, and future research) , giving an accurate and complete summary of the whole report.
+5 to >4 pts
+D
+Addresses the majority of required elements clearly, with only minor gaps or slight imbalance in coverage; gives a mostly complete and accurate summary of the report.
+4 to >3.5 pts
+C
+Addresses some required elements but omits others or treats them unevenly (e.g. results or implications underdeveloped); the summary of the report is incomplete or somewhat unclear.
+3.5 to >3 pts
+P
+Addresses only a few required elements, is vague, or reads as disconnected from the report it summarises; several key components are missing.
+3 to >2.5 pts
+NN
+Missing key required elements almost entirely, misrepresents the report, or does not meet the task requirements
+2.5 to >0 pts
+Criterion Score/5 pts
+----
+Introduction
+HD
+Clearly establishes the significance of the topic with well-chosen background and statistics, offers concise well-referenced definitions, explains the value of qualitative over quantitative research, and ends with an explicitly stated aim; no extensive literature review of academic opinion is present.
+5 to >4 pts
+D
+Covers background, definitions, and rationale for qualitative research clearly, however some elements could be stronger; referencing and focus are mostly appropriate.
+4 to >3.5 pts
+C
+Covers most required elements but treatment is uneven or surface-level in places (e.g. definitions too brief, rationale for qualitative research underdeveloped, or aim only loosely stated).
+3.5 to >3 pts
+P
+Addresses only some required elements; background, definitions, or rationale for qualitative methodology are weak, vague, or largely missing, and/or the aim is unclear.
+3 to >2.5 pts
+NN
+Does not establish the background, definitions, or rationale for qualitative research, and/or the aim is missing; an extensive literature review may appear in place of the required content.
+2.5 to >0 pts
+Criterion Score/5 pts
+----
+Method
+HD
+Clearly specifies inclusion/exclusion criteria and the number of case studies analysed, identifies the case material and dataset source, and gives a precise account of the inductive/grounded theory procedure, coding, and how data saturation was determined.
+5 to >4 pts
+D
+Covers participants, materials, and procedure clearly, with only minor room for improvement in detail; grounded theory approach is evident.
+4 to >3.5 pts
+C
+Covers participants, materials, and procedure, but one or more elements are underdeveloped or unclear, such as vague inclusion/exclusion criteria or limited explanation of coding or data saturation.
+3.5 to >3 pts
+P
+Provides limited detail on participants, materials, or procedure; the inductive/grounded theory approach, coding, or data saturation are not sufficiently explained or largely absent.
+3 to >2.5 pts
+NN
+Participants, materials, and/or procedure are missing or unclear, and/or the description implies a standardised set of questions guided data collection rather than a grounded theory approach.
+2.5 to >0 pts
+Criterion Score/5 pts
+----
+Results
+HD
+Clearly demonstrates inductive reasoning moving from individual case observations to well-developed general themes; each theme is supported by well-chosen quotes or paraphrasing, correctly referenced with participant name, page, paragraph, and line number; explicitly explains how each piece of evidence supports its theme; and clearly explains how data saturation was achieved. Contains no discussion content.
+10 to >8 pts
+D
+Clearly presents themes derived through inductive reasoning, supported by relevant paraphrased material or quotes with mostly complete referencing details; the link between evidence and theme is explained, though may be brief in places; data saturation is addressed.
+8 to >7 pts
+C
+Presents themes with some evidence of inductive reasoning, though the process may be underdeveloped; quotes or paraphrasing are provided, however, referencing details are sometimes incomplete, and the explanation linking evidence to theme is surface-level; data saturation is mentioned yet not well explained.
+7 to >6 pts
+P
+Themes are presented with limited demonstration of inductive reasoning; evidence is poorly referenced, or weakly linked to themes; data saturation is inadequately addressed; some discussion content may be present in this section.
+6 to >5 pts
+NN
+Themes are not clearly derived from the case material, evidence or quotes are missing, irrelevant, or unreferenced, and data saturation is not addressed; discussion content may be included in place of results.
+5 to >0 pts
+Criterion Score/10 pts
+----
+Discussion
+HD
+Clearly summarises the theme(s) and thoughtfully compares them with previously published research; discusses specific implications for understanding and the problem in society; identifies genuine limitations of the qualitative approach; and proposes well-justified future research.
+10 to >8 pts
+D
+Summarises themes and compares them with prior research; discusses implications and limitations of the qualitative approach; suggests relevant future research including a mixed-methods angle; elements may be less developed than the others.
+8 to >7 pts
+C
+Summarises themes and makes some comparison with prior research, though the comparison may be superficial; implications, limitations, and/or future research directions are addressed only partially or generically.
+7 to >6 pts
+P
+Provides a limited summary of themes with little comparison to prior research; implications, limitations, and future research suggestions are vague, or largely missing.
+6 to >5 pts
+NN
+Does not meaningfully summarise or compare themes with prior research; implications, limitations, and future research are missing or not relevant to the study; may rely on participant numbers as the sole limitation.
+5 to >0 pts
+Criterion Score/10 pts
+----
+APA Formatting & Referencing, Original Work
+HD
+In-text citations and the reference list are fully correct and consistent with APA 7th edition; spelling and expression are clear and polished throughout
+5 to >4 pts
+D
+In-text citations and reference list are mostly correct with only minor APA errors; spelling and expression are generally clear with occasional room for improvement.
+4 to >3.5 pts
+C
+Several APA referencing errors and/or spelling and expression issues are present that affect readability, though citations and the reference list are largely complete.
+3.5 to >3 pts
+P
+Frequent referencing errors, missing reference list entries, and/or noticeable spelling and expression problems reduce clarity.
+3 to >2.5 pts
+NN
+Referencing and/or the reference list are largely incorrect or missing, incorrect referencing, or no evidence of drafting; no marks are awarded in this case.
+2.5 to >0 pts
+Criterion Score/5 pts
+----
+Coding Evidence Folder
+HD
+All two files are complete, correctly labelled, and submitted as required, with clear demonstration of process across each element.
+10 to >8 pts
+D
+All two files are submitted with only minor omissions in one or two elements (e.g. slightly underdeveloped coding steps or a paragraph plan missing one bullet point).
+8 to >7 pts
+C
+The two files are submitted, one or more elements are incomplete or only partially match requirements (e.g. mind map lacks sub-topics, or research log lacks reasoning for references).
+7 to >6 pts
+P
+Significant gaps across multiple elements, files missing key components, or evidence is minimal.
+6 to >5 pts
+NN
+No evidence of participation is submitted, or the files submitted do not adequately demonstrate process or working across the five required elements.
+5 to >0 pts
+Criterion Score/10 pts
+----

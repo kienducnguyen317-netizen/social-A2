@@ -13,7 +13,7 @@ if len(sys.argv) > 3:
     t = re.sub(r'```mermaid.*?```', lambda m: '![](%s){width=13cm}' % sys.argv[3], t, flags=re.S)
 with tempfile.TemporaryDirectory() as d:
     f = os.path.join(d, 'x.md'); open(f, 'w', encoding='utf-8').write(t)
-    subprocess.run(['pandoc', f, '-f', 'markdown+lists_without_preceding_blankline-implicit_figures-tex_math_dollars', '-o', out], check=True)
+    subprocess.run(['pandoc', f, '-f', 'markdown+lists_without_preceding_blankline-implicit_figures-tex_math_dollars', '-o', out, '--resource-path=' + (os.path.dirname(src) or '.')], check=True)
 doc = Document(out)
 for s in doc.sections:
     s.page_width, s.page_height = Mm(210), Mm(297)
@@ -35,6 +35,8 @@ for tb in doc.tables:
     w = W[len(head)]
     if head[0] == 'Case': w = [16, 22, 132]
     if head[0] == 'File number' : w = [26, 40, 30, 74]
+    if head[0] == 'Category': w = [34, 68, 68]
+    if head[0] == 'Highlighted text': w = [60, 70, 40]
     if head[0] == 'Section': w = [30, 140]
     pr = tb._tbl.tblPr
     for tag in ('w:tblW', 'w:tblLayout', 'w:tblBorders'):
@@ -58,5 +60,13 @@ for tb in doc.tables:
                     if i == 0: run.bold = True
                     elif head[0] == 'Passage' and j == 0 and run.bold: run.font.highlight_color = WD_COLOR_INDEX.YELLOW
 for p in doc.paragraphs:
+    if p.style.name == 'Block Text':
+        p.paragraph_format.keep_with_next = True
+        for run in p.runs:
+            if run.bold: run.font.highlight_color = WD_COLOR_INDEX.YELLOW
     if re.match(r'3\. Rough draft', p.text): p.paragraph_format.page_break_before = True
+for tb in doc.tables:
+    for row in tb.rows[:-1]:
+        for c in row.cells:
+            for p in c.paragraphs: p.paragraph_format.keep_with_next = len(tb.rows) < 8
 doc.save(out)
