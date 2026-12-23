@@ -40,3 +40,4 @@ Every draft and every refine step is saved here, so each change can be traced, c
 | v10 | 22 Dec 2026 | refine cycle 8 (N1 to N9) | 9,188 | `A2_refine_c8_stage2.md`; `A2_refine_c9_critique.md` (S5, S4, S1 on v10) |
 | v11 | 22 Dec 2026 | Phase B trim (P1 to P4 applied to v10 first; v10 now 9,284) | 1,991 | `A2_refine_v11_trim.md`; `A2_refine_v11_critique.md` (S1 to S9 on v11) |
 | v12 | 22 Dec 2026 | multi-strategy critique (Q1 to Q13) applied; Case 18 cut | 1,994 | `A2_refine_v12_stage2.md` |
+| v13 | 23 Dec 2026 | author's review of v12: case-centred Results, new quote format, no page numbers in citations | 1,976 | `A2_refine_v13_changes.md` |

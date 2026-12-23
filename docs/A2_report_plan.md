@@ -21,7 +21,7 @@ Status: v1, 19 December 2026 (report-planner). Lock each answer once the author 
 | 9 | Aim broad, no specific disorder named (FAQs) | Introduction | |
 | 10 | Method: selection strategy (read in order, random, or inclusion/exclusion) and number of cases analysed (not read); class-set URL; inductive reasoning; use of quotes; coding; Grounded Theory explained with references; data saturation defined with a reference (rubric, FAQs) | Method | |
 | 11 | No standardised set of questions guiding the coding (rubric) | Method | |
-| 12 | Results: one major theme (two at most); one sentence on case selection; inductive path shown; quotes or paraphrases with Name, case, page, paragraph, line; explicit link of each quote to the theme; what led to stopping (saturation); brief paragraph placing the theme among other recovery factors seen (rubric, FAQs) | Results | |
+| 12 | Results: one major theme (two at most); one sentence on case selection; inductive path shown; quotes or paraphrases with the narrator named in the sentence and [page, paragraph, line]; explicit link of each quote to the theme; what led to stopping (saturation); brief paragraph placing the theme among other recovery factors seen (rubric, FAQs) | Results | |
 | 13 | Results: no discussion, theory, literature or statistics/percentages (rubric, FAQs) | Results | |
 | 14 | Every case cited has at least one quote; never exclude a case for not fitting; broaden the theme instead (FAQs) | Results | |
 | 15 | Discussion: summary of theme; comparison with published research (concurrent validity); implications for understanding and supporting recovery; limitations of qualitative research, never sample size; future mixed-methods study (Morgan, 1998) with rationale (triangulation + reference) and a validated quantitative tool and how it tests the theme (rubric, FAQs) | Discussion | |
@@ -138,7 +138,7 @@ Literature on the theme is searched only after Stage 3 (CLAUDE.md, inductive int
 
 ## 7. Format rules
 
-- Referencing: APA 7th edition (overrides RMIT Harvard in report-instructions); Australian spelling. Case quotes cited as [Name, page, paragraph, line] (or [Case N, page, paragraph, line] where no name is given), as in Example 1; each quote introduced with its narrator and context; one form throughout; not in the reference list.
+- Referencing: APA 7th edition (overrides RMIT Harvard in report-instructions); Australian spelling. Case quotes cited as [page, paragraph, line] with the narrator (or Case N) named in the sentence, and source citations without page numbers (both changed by the author, 23 December 2026; page numbers in this plan are kept for checking only), as in Example 1; each quote introduced with its narrator and context; one form throughout; not in the reference list.
 - Page size A4; Times New Roman 12; double spacing (APA student paper); no table of contents, no heading numbers, no tables in the body.
 - Title page: bold title, name, student number, school, BESC1186 Social Psychology, tutor, date, word count. No running head, no participation code.
 
