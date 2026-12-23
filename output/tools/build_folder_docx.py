@@ -35,7 +35,8 @@ for tb in doc.tables:
     w = W[len(head)]
     if head[0] == 'Case': w = [24, 72, 44, 30]
     if head[0] == 'File number' : w = [26, 40, 30, 74]
-    if head[0] == 'Category': w = [34, 68, 68]
+    if head[0] == 'Category' and len(head) == 3: w = [34, 68, 68]
+    if head[0] == 'Later label': w = [85, 85]
     if head[0] == 'Highlighted text': w = [60, 70, 40]
     if head[0] == 'Section': w = [30, 140]
     pr = tb._tbl.tblPr
@@ -69,4 +70,9 @@ for tb in doc.tables:
     for row in tb.rows[:-1]:
         for c in row.cells:
             for p in c.paragraphs: p.paragraph_format.keep_with_next = len(tb.rows) < 8
+for tb in doc.tables:
+    e = tb._tbl.getprevious()
+    if e is not None and e.tag == qn('w:p') and len(tb.rows) < 8:
+        from docx.text.paragraph import Paragraph
+        Paragraph(e, doc).paragraph_format.keep_with_next = True
 doc.save(out)
