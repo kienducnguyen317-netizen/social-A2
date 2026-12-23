@@ -4,7 +4,20 @@ BESC1186 Social Psychology. Vu Anh My (s4198378).
 
 **Question:** How do people experiencing mental illness describe the process of recovery?
 
-The cases were read in random order and are listed in that order. The number beside each name is the case number printed in the class file, which has no Case 8 or Case 28. References are [page, paragraph, line].
+## Reading order
+
+All the cases in the class file were read, with no inclusion or exclusion criteria. A random number generator set the reading order before any case was read.
+
+**Why the order was randomised:** The class file asks students not to read the cases in order. It says the cases are already in a random order, but not how this was done. Using a number generator made the method clear and easy to explain.
+
+**How this helped the analysis:**
+
+- **Less bias:** Cases were not picked because they looked interesting or easy.
+- **A fairer test of saturation:** Similar cases may sit next to each other in the file. Reading them together could make codes repeat early, so saturation could seem to come too soon. A random order made this less likely.
+
+**What it did not change:** Every case was read, so the order did not affect which stories were included. It affected how the idea developed and where saturation was reached. Because cases were not chosen to follow up earlier findings, only saturation of codes is claimed, not full theoretical saturation.
+
+The cases are listed below in the order they were read. The number beside each name is the case number printed in the class file, which has no Case 8 or Case 28. References are [page, paragraph, line].
 
 ## 1. Open coding
 
