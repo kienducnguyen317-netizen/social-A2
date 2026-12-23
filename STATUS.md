@@ -25,4 +25,4 @@ As at 23 December 2026. Due [TO FILL: due date and time as posted on Canvas].
 3. Ask the tutor: two-file or five-file evidence folder; that no participation code is needed.
 
 ## Next session (start here)
-The author completes the Word file. Evidence folder: File 1 and File 2 built in Word (23 Dec 2026), for the author to review. Then the Word build (Stage 10 onwards in `docs/WORKFLOW.md`), with the word count confirmed in the .docx. Other open items in `docs/HANDOFF.md`.
+The author completes the Word file. Evidence folder: File 1 redrafted with two to three pieces of text per case; the author is reading the Markdown draft, build in Word only when they say "build". File 2 built in Word. Then the Word build (Stage 10 onwards in `docs/WORKFLOW.md`), with the word count confirmed in the .docx. Other open items in `docs/HANDOFF.md`.

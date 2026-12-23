@@ -33,7 +33,7 @@ W = {5: [22, 62, 24, 34, 28], 4: [16, 24, 40, 90], 3: [84, 48, 38], 2: [50, 120]
 for tb in doc.tables:
     head = [c.text for c in tb.rows[0].cells]
     w = W[len(head)]
-    if head[0] == 'Case': w = [16, 22, 132]
+    if head[0] == 'Case': w = [24, 72, 44, 30]
     if head[0] == 'File number' : w = [26, 40, 30, 74]
     if head[0] == 'Category': w = [34, 68, 68]
     if head[0] == 'Highlighted text': w = [60, 70, 40]
@@ -58,7 +58,7 @@ for tb in doc.tables:
                 for run in p.runs:
                     run.font.size = Pt(9.5)
                     if i == 0: run.bold = True
-                    elif head[0] == 'Passage' and j == 0 and run.bold: run.font.highlight_color = WD_COLOR_INDEX.YELLOW
+                    elif (head[0], j) in (('Passage', 0), ('Case', 1)) and run.bold: run.font.highlight_color = WD_COLOR_INDEX.YELLOW
 for p in doc.paragraphs:
     if p.style.name == 'Block Text':
         p.paragraph_format.keep_with_next = True
