@@ -1,6 +1,6 @@
 # v13: the author's review of v12 applied (23 December 2026)
 
-Draft `draft/A2_draft_v13.md` (1,976 counted words; 24 spare for the author's own AI sentence). `draft/A2_draft_v13_reading_copy.docx` is for reading only, not the submission build.
+Draft `draft/A2_draft_v13.md` (1,957 counted words; 43 spare for the author's own AI sentence).
 
 | Request | What was done |
 |---|---|
@@ -11,7 +11,7 @@ Draft `draft/A2_draft_v13.md` (1,976 counted words; 24 spare for the author's ow
 | State the code and its source, then saturation | Each quote gives its code in italics, as recorded in File 1; saturation closes the Results (Stuart, "understanding the illness") |
 | Follow Example 1 | Its order was followed (theme, definition, narrator, quote, link, saturation last); no wording was copied |
 | Follow the recent Grounded Theory article | NOT DONE: the file is not in the repository, the uploads or the connected Drive. The author needs to upload it |
-| Name Case 3 "Garry" | NOT DONE: no name appears for Case 3 (pp. 7-8), and "Garry" or "Gary" appears nowhere in the case file |
+| Name Case 3 "Garry" | DONE after correction: the file heads Case 3 "Garry's Story" in a graphic that the text extract lacks. The earlier statement that no name appears was wrong |
 | No page numbers in APA citations | Removed from all; author and year only. Page references stay in v12 and the plan as the checking record |
 | Reference list | Compared with the author's pattern, and 13 of 18 entries with Crossref (journal articles). Corrected: issue number added for Busetto et al.; "The British Journal of Psychiatry" (two entries); journal and volume italicised separately |
 

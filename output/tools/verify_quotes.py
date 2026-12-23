@@ -4,7 +4,9 @@ import pdfplumber
 from case_lines import page_paragraphs
 pdf=pdfplumber.open('data/cases/A2_case_material_2026.pdf')
 @functools.lru_cache(None)
-def paras(p): return page_paragraphs(pdf,p)
+def paras(p):
+    x=page_paragraphs(pdf,p)
+    return x[1:] if p==14 else x  # p. 14: the case heading is typed text, not a paragraph (all other headings are graphics)
 norm=lambda s: re.sub(r'[^a-z0-9 ]','',s.lower().replace('’',"'").replace("'",'')).split()
 t=open(sys.argv[1]).read()
 t=t[t.index('## Results'):t.index('## Discussion')]
@@ -41,13 +43,14 @@ print(n,'citations',bad,'problems')
 
 # Format since v13: [page, paragraph, line], so the narrator must be named in the text just before the quote,
 # and the page must belong to that narrator's case.
-R={1:"2-4",2:"5-6",3:"7-8",4:"9-11",5:"12",6:"13",7:"14",8:"15",9:"16",10:"17-22",11:"23",12:"24",13:"25-26",14:"27-29",15:"30-32",16:"33",17:"34-35",18:"36-39",19:"40-41",20:"42-47",21:"48-50",22:"51",23:"52",24:"53-55",25:"56-57",26:"58",27:"59-60",28:"61-67",29:"68-69",30:"70-72",31:"73-77",32:"78-79",33:"80",34:"81-82",35:"83-84",36:"85",37:"86",38:"87",39:"88",40:"89-90"}
-N={"Janice Jordan":4,"Tess":7,"Vinny":8,"Paweł":10,"Johnny Cook":26,"Tammy Lambert":30,"Tracey May":31,"Richard":33,"Ingrid":38,"Paul":39,"Stuart":40}
+# Names, numbers and pages are the printed headings of the class file (graphics, so absent from the text extract; no 8 or 28).
+C={1: ('Maurizio', '2-4'), 2: ('Alison', '5-6'), 3: ('Garry', '7-8'), 4: ('Janice', '9-11'), 5: ('Andrew', '12'), 6: ('Gerard', '13'), 7: ('Tess', '14'), 9: ('Vincent', '15'), 10: ('Joshua', '16'), 11: ('Pawel', '17-22'), 12: ('Reece', '23'), 13: ('Larry', '24'), 14: ('Angel', '25-26'), 15: ('Jimmy', '27-32'), 16: ('Gina', '33'), 17: ('Robert', '34-35'), 18: ('Lia', '36-39'), 19: ('Nathaniel', '40-41'), 20: ('Carolyn', '42-47'), 21: ('Teddy', '48-50'), 22: ('Lori', '51-52'), 23: ('Jo', '53-55'), 24: ('David', '56-57'), 25: ('Johnny', '58'), 26: ('Julie', '59-60'), 27: ('Lolly', '61-67'), 29: ('Randy S', '68-69'), 30: ('Tammy', '70-72'), 31: ('Patricia', '73-77'), 32: ('Toni', '78-79'), 33: ('Richard', '80'), 34: ('Jared', '81-82'), 35: ('Hick', '83-84'), 36: ('Clive', '85'), 37: ('Lindsay', '86'), 38: ('Ingrid', '87'), 39: ('Paul', '88'), 40: ('Stuart', '89-90')}
+N={n:pg for n,pg in C.values()}; N["Tracey May"]="73-77"
 miss=0
 for m in re.finditer(r'\[(\d+), (\d+), (\d+)\]',t):
-    pg=int(m.group(1)); before=t[:m.start()]
-    hits=[(x.start(),N.get(x.group(0)) or int(x.group(1))) for x in re.finditer(r'Case (\d+)|'+'|'.join(N),before)]
-    c=hits[-1][1] if hits else None
-    a,_,b=R.get(c,"0").partition('-'); b=b or a
-    if not int(a)<=pg<=int(b): print('NARRATOR',m.group(0),'last named case',c); miss+=1
+    pg=int(m.group(1)); hits=re.findall(r'\b('+'|'.join(sorted(N,key=len,reverse=True))+r')\b',t[:m.start()])
+    c=hits[-1] if hits else None
+    a,_,b=N.get(c,"0").partition('-'); b=b or a
+    if not int(a)<=pg<=int(b): print('NARRATOR',m.group(0),'last narrator named:',c); miss+=1
+    else: print('ok',c,m.group(0))
 print(miss,'narrator problems')

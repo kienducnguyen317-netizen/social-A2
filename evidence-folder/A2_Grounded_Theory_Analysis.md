@@ -54,6 +54,52 @@ Boundaries to note: Cases 14 and 15 may share an author (similar style), but eac
 | 39 | 88 | Paul |
 | 40 | 89-90 | Stuart |
 
+### 1.1a Correction to the case index (23 December 2026)
+The class file prints each case number and name as a graphic heading, which the text extract used for coding does not contain. The index in 1.1 was therefore built without them. The headings show **38 cases**, numbered 1 to 40 with no 8 or 28. Two stories had been split: Lori (pp. 51-52, coded as "22" and "23") and Jimmy (pp. 27-32, coded as "14" and "15"). The logs, memos and codes below keep the numbers used at the time; this table gives the file's own number and name for each. The report uses these names.
+
+The findings do not change. Stuart still gave the last new code, and he was the 23rd story read; the 15 stories read after him added none. The second parts of Lori's and Jimmy's stories, read after him, also added no new code. Tess's typed heading (p. 14) had been counted as paragraph 1, so her quotes move up one paragraph ("it takes as long as it takes" is 14, 3, 3). Case 31 is headed "Patricia's Story", but its introduction names the author as Tracey May.
+
+| File number | Name | Pages | Number used in the coding record below |
+|---|---|---|---|
+| 1 | Maurizio | 2-4 | 1 |
+| 2 | Alison | 5-6 | 2 |
+| 3 | Garry | 7-8 | 3 |
+| 4 | Janice | 9-11 | 4 |
+| 5 | Andrew | 12 | 5 |
+| 6 | Gerard | 13 | 6 |
+| 7 | Tess | 14 | 7 |
+| 9 | Vincent | 15 | 8 |
+| 10 | Joshua | 16 | 9 |
+| 11 | Pawel | 17-22 | 10 |
+| 12 | Reece | 23 | 11 |
+| 13 | Larry | 24 | 12 |
+| 14 | Angel | 25-26 | 13 |
+| 15 | Jimmy | 27-32 | 14 and 15 |
+| 16 | Gina | 33 | 16 |
+| 17 | Robert | 34-35 | 17 |
+| 18 | Lia | 36-39 | 18 |
+| 19 | Nathaniel | 40-41 | 19 |
+| 20 | Carolyn | 42-47 | 20 |
+| 21 | Teddy | 48-50 | 21 |
+| 22 | Lori | 51-52 | 22 and 23 |
+| 23 | Jo | 53-55 | 24 |
+| 24 | David | 56-57 | 25 |
+| 25 | Johnny | 58 | 26 |
+| 26 | Julie | 59-60 | 27 |
+| 27 | Lolly | 61-67 | 28 |
+| 29 | Randy S | 68-69 | 29 |
+| 30 | Tammy | 70-72 | 30 |
+| 31 | Patricia | 73-77 | 31 |
+| 32 | Toni | 78-79 | 32 |
+| 33 | Richard | 80 | 33 |
+| 34 | Jared | 81-82 | 34 |
+| 35 | Hick | 83-84 | 35 |
+| 36 | Clive | 85 | 36 |
+| 37 | Lindsay | 86 | 37 |
+| 38 | Ingrid | 87 | 38 |
+| 39 | Paul | 88 | 39 |
+| 40 | Stuart | 89-90 | 40 |
+
 ### 1.2 Selection method and reading order
 Cases were selected at random, without inclusion or exclusion criteria. The reading order was generated once, before any case was read, by shuffling case numbers 1 to 40 with Python's `random.Random(20261219).shuffle` (seed = date of the draw, 19 December 2026). Cases are read in this order until data saturation; the reading log records where reading stopped.
 
