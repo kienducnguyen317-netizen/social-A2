@@ -20,4 +20,4 @@ Each quote was matched to the PDF by script, and its paragraph and line counted 
 18 entries, 18 cited, none missing. No source page numbers in the text.
 
 ## For the author
-Case 31 is headed "Patricia's Story", but its introduction names the author as Tracey May. The draft uses Tracey May.
+Case 31 is cited as Patricia, as in its heading (author's decision).

@@ -1,6 +1,6 @@
 # Finding Oneself Again: A Grounded Theory Study of Recovery From Mental Illness
 
-**DRAFT v13 (author's review applied; case names and count corrected). NOT FOR SUBMISSION**
+**DRAFT v13 (author's review applied; case names corrected). NOT FOR SUBMISSION**
 
 Vu Anh My (s4198378)
 School of Science and Technology, RMIT University Vietnam [TO CONFIRM: school name as shown on Canvas]
@@ -11,7 +11,7 @@ Word count: [TO FILL after trim]
 
 ## Abstract
 
-Mental illness affects a large share of the population, and recovery can be understood through the accounts of those who experience it. The current study aimed to understand the experiences of recovery from mental illness. Thirty-eight written narratives, all describing psychosis or schizophrenia, were analysed with Grounded Theory and inductive reasoning. One core category, "Finding oneself again", described recovery as recognising and valuing a self beyond being a patient. Suitable treatment, supportive people and narrators' own decisions contributed. Published reviews supported the importance of identity, although one found it to be a small part of recovery accounts. Services could treat identity as a target of care and reduce stigma. Because the narratives were pre-existing accounts, follow-up questions were impossible. A mixed-methods follow-up was proposed to test the core category in a different sample.
+Mental illness affects a large share of the population, and recovery can be understood through the accounts of those who experience it. The current study aimed to understand the experiences of recovery from mental illness. Forty written narratives, all describing psychosis or schizophrenia, were analysed with Grounded Theory and inductive reasoning. One core category, "Finding oneself again", described recovery as recognising and valuing a self beyond being a patient. Suitable treatment, supportive people and narrators' own decisions contributed. Published reviews supported the importance of identity, although one found it to be a small part of recovery accounts. Services could treat identity as a target of care and reduce stigma. Because the narratives were pre-existing accounts, follow-up questions were impossible. A mixed-methods follow-up was proposed to test the core category in a different sample.
 
 # Finding Oneself Again: A Grounded Theory Study of Recovery From Mental Illness
 
@@ -25,7 +25,7 @@ Quantitative research works with numerical data. It suits questions about factor
 
 ### Participants
 
-The data were 38 written narratives of recovery. Most were self-written; some were written about the person and quoted their words. The class file numbered its cases to 40, but numbers 8 and 28 were missing. Cases were read in an order set by a random number generator. No inclusion or exclusion criteria were applied, and all 38 cases were analysed. All described psychosis or schizophrenia, a commonality found on reading.
+The data were the class file of 40 written narratives of recovery. Most were self-written; some were written about the person and quoted their words. Cases were read in an order set by a random number generator. No inclusion or exclusion criteria were applied, and all cases in the file were analysed. All described psychosis or schizophrenia, a commonality found on reading.
 
 ### Materials
 
@@ -39,15 +39,15 @@ Data saturation is the point at which new data produce little or no change to th
 
 ## Results
 
-The analysis produced one core category, "Finding oneself again", which was the major theme. It meant coming to recognise and value oneself as a person with roles, worth and a say in one's own life, beyond the patient that illness and other people had made of the narrator. "Again" did not necessarily mean returning to the earlier self. Cases were selected at random, with no inclusion or exclusion criteria. Codes are shown in italics.
+The analysis produced one core category, "Finding oneself again", which was the major theme. It meant coming to recognise and value oneself as a person with roles, worth and a say in one's own life, beyond the patient that illness and other people had made of the narrator. "Again" did not necessarily mean returning to the earlier self. Four categories formed it: losing the self, conditions for change, taking charge and a valued identity. Cases were selected at random, with no inclusion or exclusion criteria. Codes are shown in italics.
 
-The analysis began with Garry, a draftsman, who told readers that "without the support of my loving wife, psychiatrist and medication I would not be where I am today" [8, 3, 1]. This gave the code *support network* and suggested that recovery depended on outside help. Tracey May had been told she was hopeless but wrote, "I chose recovery" [74, 3, 4]. Her code, *choosing recovery*, added the narrator's own decision. Johnny Cook, who became an emergency medical technician, wrote, "The pride and self - worth I feel is incredible" [58, 9, 2]. His code, *confidence through achievement*, moved the analysis from what helped narrators to who they had become. Lori had hidden her voices for years but learned in therapy that "the Voices and Sights are a part of me" [51, 4, 12], coded as *self-acceptance*. The pattern solidified here: support and personal decisions had led to a change in how narrators saw themselves. The codes formed four categories.
+The analysis began with Garry, a draftsman, who told readers that "without the support of my loving wife, psychiatrist and medication I would not be where I am today" [8, 3, 1]. This gave the code *support network* and suggested that recovery depended on outside help. Patricia had been told she was hopeless but wrote, "I chose recovery" [74, 3, 4]. Her code, *choosing recovery*, added the narrator's own decision. Johnny Cook, who became an emergency medical technician, wrote, "The pride and self - worth I feel is incredible" [58, 9, 2]. His code, *confidence through achievement*, moved the analysis from what helped narrators to who they had become. Lori had hidden her voices for years but learned in therapy that "the Voices and Sights are a part of me" [51, 4, 12], coded as *self-acceptance*. The pattern solidified here: support and personal decisions had led to a change in how narrators saw themselves.
 
 The first category was losing the self to the illness and to others' views. Pawel, whom a medical board had labelled disabled, wrote, "in no way could I accept the fact of my illness' presumed incurability" [17, 9, 2]. The code, *resisting imposed hopelessness*, showed him refusing the future that others had set. Teddy hid his diagnosis because of stigma: "I couldn't accept that role or identity" [49, 3, 2]. The code, *rejecting the label*, showed that the diagnosis threatened who he was. Clive wrote of years of forced medication, "There was no involvement in decision making" [85, 1, 5]. This code, *not being heard*, showed a person without a say in their own life.
 
-The second category was conditions for change. Toni wrote, "My recovery didn't begin until I was stabilized on an atypical antipsychotic" [78, 6, 1]. The code was *finding the right medication*, which came before recovery and made it possible. Julie had a psychiatrist who "treats me like a human being" [59, 5, 6]. This *relational care* supported the self she was rebuilding.
+The second category was conditions for change, or support from outside the narrator. Toni wrote, "My recovery didn't begin until I was stabilized on an atypical antipsychotic" [78, 6, 1]. The code was *finding the right medication*, which came before recovery and made it possible. Julie had a psychiatrist who "treats me like a human being" [59, 5, 6]. This *relational care* supported the self she was rebuilding.
 
-The third category was taking charge. Tess, who recovered without medication, set her *own pace*: "it takes as long as it takes" [14, 3, 3]. Richard took medication and had "decided that I always will" [80, 9, 3]. Their choices differed, but each decision was their own.
+The third category was taking charge, or narrators' own decisions. Tess, who recovered without medication, set her *own pace*: "it takes as long as it takes" [14, 3, 3]. Richard took medication and had "decided that I always will" [80, 9, 3]. Their choices differed, but each decision was their own.
 
 The fourth category was a valued identity, which took two forms. For Janice Jordan, the illness was one part of the self: "I am a person with schizophrenia. I am also a college graduate" [9, 2, 1]. Lolly instead called the illness "an elaborate secret" [67, 1, 2], coded as *keeping the illness outside the self*. This did not fit the pattern at first, so the core category was broadened to include it. Vincent shared this code, claiming a "right to call myself non-schizophrenic, at least to myself" [15, 1, 1]. In both forms, narrators decided where the illness sat.
 

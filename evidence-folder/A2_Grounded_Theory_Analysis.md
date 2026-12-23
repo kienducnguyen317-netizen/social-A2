@@ -55,9 +55,9 @@ Boundaries to note: Cases 14 and 15 may share an author (similar style), but eac
 | 40 | 89-90 | Stuart |
 
 ### 1.1a Correction to the case index (23 December 2026)
-The class file prints each case number and name as a graphic heading, which the text extract used for coding does not contain. The index in 1.1 was therefore built without them. The headings show **38 cases**, numbered 1 to 40 with no 8 or 28. Two stories had been split: Lori (pp. 51-52, coded as "22" and "23") and Jimmy (pp. 27-32, coded as "14" and "15"). The logs, memos and codes below keep the numbers used at the time; this table gives the file's own number and name for each. The report uses these names.
+The class file prints each case number and name as a graphic heading, which the text extract used for coding does not contain. The index in 1.1 was therefore built without them. The file states 40 cases, and the report keeps that number; the headings run from 1 to 40 and skip 8 and 28. Two stories had been split: Lori (pp. 51-52, coded as "22" and "23") and Jimmy (pp. 27-32, coded as "14" and "15"). The logs, memos and codes below keep the numbers used at the time; this table gives the file's own number and name for each. The report uses these names.
 
-The findings do not change. Stuart still gave the last new code, and he was the 23rd story read; the 15 stories read after him added none. The second parts of Lori's and Jimmy's stories, read after him, also added no new code. Tess's typed heading (p. 14) had been counted as paragraph 1, so her quotes move up one paragraph ("it takes as long as it takes" is 14, 3, 3). Case 31 is headed "Patricia's Story", but its introduction names the author as Tracey May.
+The findings do not change. Stuart still gave the last new code, and he was the 23rd story read; the 15 stories read after him added none. The second parts of Lori's and Jimmy's stories, read after him, also added no new code. Tess's typed heading (p. 14) had been counted as paragraph 1, so her quotes move up one paragraph ("it takes as long as it takes" is 14, 3, 3). Case 31 is cited as Patricia, the name in its heading (its introduction names the author as Tracey May).
 
 | File number | Name | Pages | Number used in the coding record below |
 |---|---|---|---|

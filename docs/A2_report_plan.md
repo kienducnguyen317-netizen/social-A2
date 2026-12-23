@@ -6,7 +6,7 @@ Status: v1, 19 December 2026 (report-planner). Lock each answer once the author 
 
 **Layers run.** EMULATE (Example 1, domestic violence; Example 2, homelessness: past BESC1186 qualitative lab reports, grades unknown, FAQs say "varying quality"). SELF-REVIEW (author's A1, BESC1541 annotated bibliography, no marker feedback returned: every weakness below is `[inferred]`). Benchmark strength: moderate. Structure is well evidenced (two same-course exemplars match the rubric), but no verdict is confirmed by a grade or marker comment.
 
-**Correction, 23 December 2026:** the case file holds 38 cases, not 40, and gives every narrator a name. Case numbers and "40" below are the old coding numbers; use the table in File 1, section 1.1a.
+**Correction, 23 December 2026:** the case file gives every narrator a name, and its headings skip 8 and 28. The report keeps 40, the file's own number. Case numbers below are the old coding numbers; use the table in File 1, section 1.1a.
 
 ## 1. Requirement checklist
 

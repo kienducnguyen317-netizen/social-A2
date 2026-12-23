@@ -45,7 +45,7 @@ print(n,'citations',bad,'problems')
 # and the page must belong to that narrator's case.
 # Names, numbers and pages are the printed headings of the class file (graphics, so absent from the text extract; no 8 or 28).
 C={1: ('Maurizio', '2-4'), 2: ('Alison', '5-6'), 3: ('Garry', '7-8'), 4: ('Janice', '9-11'), 5: ('Andrew', '12'), 6: ('Gerard', '13'), 7: ('Tess', '14'), 9: ('Vincent', '15'), 10: ('Joshua', '16'), 11: ('Pawel', '17-22'), 12: ('Reece', '23'), 13: ('Larry', '24'), 14: ('Angel', '25-26'), 15: ('Jimmy', '27-32'), 16: ('Gina', '33'), 17: ('Robert', '34-35'), 18: ('Lia', '36-39'), 19: ('Nathaniel', '40-41'), 20: ('Carolyn', '42-47'), 21: ('Teddy', '48-50'), 22: ('Lori', '51-52'), 23: ('Jo', '53-55'), 24: ('David', '56-57'), 25: ('Johnny', '58'), 26: ('Julie', '59-60'), 27: ('Lolly', '61-67'), 29: ('Randy S', '68-69'), 30: ('Tammy', '70-72'), 31: ('Patricia', '73-77'), 32: ('Toni', '78-79'), 33: ('Richard', '80'), 34: ('Jared', '81-82'), 35: ('Hick', '83-84'), 36: ('Clive', '85'), 37: ('Lindsay', '86'), 38: ('Ingrid', '87'), 39: ('Paul', '88'), 40: ('Stuart', '89-90')}
-N={n:pg for n,pg in C.values()}; N["Tracey May"]="73-77"
+N={n:pg for n,pg in C.values()}; 
 miss=0
 for m in re.finditer(r'\[(\d+), (\d+), (\d+)\]',t):
     pg=int(m.group(1)); hits=re.findall(r'\b('+'|'.join(sorted(N,key=len,reverse=True))+r')\b',t[:m.start()])
