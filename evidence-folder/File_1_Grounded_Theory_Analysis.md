@@ -8,7 +8,7 @@ BESC1186 Social Psychology. Vu Anh My (s4198378).
 
 All the cases in the class file were read, with no inclusion or exclusion criteria. A random number generator set the reading order before any case was read.
 
-**Why the order was randomised:** The class file asks students not to read the cases in order. It says the cases are already in a random order, but not how this was done. Using a number generator made the method clear and easy to explain.
+**Why the order was randomised:** The class file says the cases are presented in a random order, but not how this was done. A number generator was used so that the reading order could be clearly explained.
 
 **How this helped the analysis:**
 
